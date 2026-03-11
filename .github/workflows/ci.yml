@@ -1,0 +1,167 @@
+name: ci
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+jobs:
+  test-fast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+
+      - name: Run fast tests (Surefire only)
+        run: ./mvnw -q test
+
+  verify-full:
+    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'push' || (github.event_name == 'pull_request' && (github.base_ref == 'main' || github.base_ref == 'master')) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    needs: test-fast
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: crawler_ci
+          POSTGRES_USER: crawler
+          POSTGRES_PASSWORD: crawler
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U crawler -d crawler_ci"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=5
+    env:
+      CRAWLER_ADMIN_DATASETS_SOURCE: db_only
+      CI_POSTGRES_URL: jdbc:postgresql://localhost:5432/crawler_ci
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+
+      - name: Print integration mode
+        run: |
+          echo "[ci] integration_mode=verify"
+          echo "[ci] admin.datasets.source=${CRAWLER_ADMIN_DATASETS_SOURCE}"
+          echo "[ci] postgres.service.url=${CI_POSTGRES_URL}"
+
+      - name: Run full verify (Surefire + Failsafe)
+        shell: bash
+        run: |
+          set -euo pipefail
+          ./mvnw -q verify | tee verify.log
+
+      - name: Print IT metrics summary
+        if: always()
+        shell: bash
+        run: |
+          echo "[ci] IT metrics lines:"
+          grep -E "\[it-metrics\]" verify.log || echo "[ci] no [it-metrics] lines found"
+
+      - name: Assert integration mode is db_only
+        shell: bash
+        run: |
+          set -euo pipefail
+          grep -E "\[it-metrics\].*mode=db_only" verify.log > /dev/null
+          echo "[ci] assert ok: found [it-metrics] with mode=db_only"
+
+      - name: Upload verify log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verify-log
+          path: verify.log
+
+  dataset-pipeline-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    needs: test-fast
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+
+      - name: Validate dataset contract files
+        run: |
+          test -f datasets/schema/dataset.schema.json
+          test -f datasets/schema/COMPATIBILITY.md
+          test -f datasets/dataset-v0001.jsonl
+          test -f datasets/golden/golden-set.schema.json
+          test -f datasets/golden/golden-set-v0001.jsonl
+
+      - name: Run Discover pipeline on fixed benchmark dataset
+        run: |
+          mkdir -p datasets-ci/discover reports-ci/discover
+          ./mvnw -B -q -DskipTests exec:java \
+            -Dexec.mainClass=tools.dataset.DatasetPipelineRunner \
+            -Dexec.args="--input datasets/dataset-v0001.jsonl --out datasets-ci/discover/dataset-v0002.jsonl --reports reports-ci/discover/ --mode DISCOVER --gate-min-unique-urls 1"
+
+      - name: Run Compatible pipeline on fixed benchmark dataset
+        run: |
+          mkdir -p datasets-ci/compatible reports-ci/compatible
+          ./mvnw -B -q -DskipTests exec:java \
+            -Dexec.mainClass=tools.dataset.DatasetPipelineRunner \
+            -Dexec.args="--input datasets/dataset-v0001.jsonl --out datasets-ci/compatible/dataset-v0002.jsonl --reports reports-ci/compatible/ --mode COMPATIBLE --golden datasets/golden/golden-set-v0001.jsonl --gate-min-unique-urls 1 --gate-golden-min-f1-brand 0.70 --gate-golden-max-fpr-brand 0.35 --gate-golden-min-accuracy-content-type 0.85 --gate-golden-min-coverage 0.90 --compatible-min-confidence 0.75"
+
+      - name: Run Golden Evaluation (Compatible)
+        run: |
+          ./mvnw -B -q -DskipTests exec:java \
+            -Dexec.mainClass=tools.dataset.evaluation.GoldenEvaluationRunner \
+            -Dexec.args="--dataset datasets-ci/compatible/dataset-v0002.jsonl --golden datasets/golden/golden-set-v0001.jsonl --out reports-ci/compatible/ --min-f1-brand 0.70 --max-fpr-brand 0.35 --min-accuracy-content-type 0.85 --min-coverage 0.90"
+
+      - name: Assert quality gates passed
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          reports = [
+              Path("reports-ci/discover/dataset-v0002.report.json"),
+              Path("reports-ci/compatible/dataset-v0002.report.json"),
+          ]
+          for report in reports:
+              if not report.exists():
+                  raise SystemExit(f"Missing report file: {report}")
+              data = json.loads(report.read_text(encoding="utf-8"))
+              passed = bool(data.get("gate", {}).get("passed"))
+              if not passed:
+                  failures = data.get("gate", {}).get("failures", [])
+                  raise SystemExit(f"Dataset quality gate failed in CI for {report}: {failures}")
+          print("Discover and Compatible quality gates passed.")
+          PY
+
+      - name: Upload dataset reports artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: dataset-pipeline-reports
+          path: |
+            reports-ci/**/*.json
+            datasets-ci/**/*.json
+            datasets-ci/**/*.jsonl
+            datasets-ci/**/v*/**

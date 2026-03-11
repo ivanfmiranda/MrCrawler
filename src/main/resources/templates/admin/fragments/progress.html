@@ -1,0 +1,39 @@
+<div th:fragment="content" xmlns:th="http://www.thymeleaf.org">
+    <div class="row g-2 small">
+        <div class="col-6 col-lg-3">
+            <div><strong>Status</strong></div>
+            <div th:text="${live != null ? live.status : run.status}">RUNNING</div>
+        </div>
+        <div class="col-6 col-lg-3">
+            <div><strong>Fetched</strong></div>
+            <div th:text="${live != null ? live.fetched : run.pagesFetched}">0</div>
+        </div>
+        <div class="col-6 col-lg-2">
+            <div><strong>OK/Fail</strong></div>
+            <div th:text="${live != null ? (live.fetchedOk + ' / ' + live.fetchedFail) : '-'}">-</div>
+        </div>
+        <div class="col-6 col-lg-2">
+            <div><strong>Chunks</strong></div>
+            <div th:text="${live != null ? live.chunksWritten : run.chunksWritten}">0</div>
+        </div>
+        <div class="col-6 col-lg-2">
+            <div><strong>Queue</strong></div>
+            <div th:text="${live != null ? live.queueDepth : '-'}">-</div>
+        </div>
+        <div class="col-6 col-lg-3">
+            <div><strong>Speed (pages/min)</strong></div>
+            <div th:text="${live != null ? #numbers.formatDecimal(live.pagesPerMinute, 1, 2) : '-'}">-</div>
+        </div>
+        <div class="col-6 col-lg-3">
+            <div><strong>ETA (seconds)</strong></div>
+            <div th:text="${live != null ? live.etaSeconds : '-'}">-</div>
+        </div>
+        <div class="col-6 col-lg-3">
+            <div><strong>Updated</strong></div>
+            <div th:text="${live != null ? live.updatedAt : run.finishedAt}">-</div>
+        </div>
+        <div class="col-12" th:if="${live != null and live.error != null}">
+            <div class="alert alert-warning py-1 mb-0" th:text="${live.error}">error</div>
+        </div>
+    </div>
+</div>

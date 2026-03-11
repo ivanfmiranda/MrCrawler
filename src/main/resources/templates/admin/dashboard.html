@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #eef1f5; }
+        .hac-nav { min-height: 100vh; background: #2f3b52; color: #fff; }
+        .hac-nav a { color: #dce3ef; text-decoration: none; display: block; padding: .55rem .75rem; border-radius: .25rem; }
+        .hac-nav a:hover { background: #3a4863; color: #fff; }
+        .panel { background: #fff; border: 1px solid #d8dee8; border-radius: .25rem; }
+    </style>
+</head>
+<body>
+<div class="container-fluid">
+    <div class="row">
+        <aside class="col-12 col-md-2 p-3 hac-nav">
+            <h6 class="text-uppercase">HAC Lite</h6>
+            <a th:href="@{/admin}">Dashboard</a>
+            <a th:href="@{/admin/runs}">Runs</a>
+            <a th:href="@{/admin/crawl}">Start Crawl</a>
+            <a th:href="@{/admin/datasets}">Datasets</a>
+            <a th:href="@{/admin/legacy}">Legacy UI</a>
+        </aside>
+        <main class="col-12 col-md-10 p-3">
+            <h4 class="mb-3">Dashboard</h4>
+            <div th:replace="~{admin/fragments/instance-banner :: content}"></div>
+            <div class="row g-3 mb-3">
+                <div class="col-6 col-lg-3">
+                    <div class="panel p-3">
+                        <small class="text-muted">Datasets</small>
+                        <div class="h3 mb-0" th:text="${summary.datasets}">0</div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="panel p-3">
+                        <small class="text-muted">Runs Running</small>
+                        <div class="h3 mb-0" th:text="${summary.runsRunning}">0</div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="panel p-3">
+                        <small class="text-muted">Queue Queued</small>
+                        <div class="h3 mb-0" th:text="${summary.queueQueued}">0</div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="panel p-3">
+                        <small class="text-muted">Queue Dead Letter</small>
+                        <div class="h3 mb-0" th:text="${summary.queueDeadLetter}">0</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel p-3 mb-3">
+                <h6 class="mb-2">Current Run</h6>
+                <div th:if="${currentRun == null}" class="text-muted">No active run.</div>
+                <div th:if="${currentRun != null}" class="row g-2">
+                    <div class="col-12 col-lg-3"><strong th:text="${currentRun.datasetName}">dataset</strong> <span th:text="|v${currentRun.datasetVersion}|">v1</span></div>
+                    <div class="col-6 col-lg-2">Fetched: <span th:text="${currentRun.fetched}">0</span></div>
+                    <div class="col-6 col-lg-2">Chunks: <span th:text="${currentRun.chunksWritten}">0</span></div>
+                    <div class="col-6 col-lg-2">Queue: <span th:text="${currentRun.queueDepth}">0</span></div>
+                    <div class="col-6 col-lg-2">ETA(s): <span th:text="${currentRun.etaSeconds}">-</span></div>
+                    <div class="col-12 col-lg-1">
+                        <a class="btn btn-sm btn-outline-primary w-100" th:href="@{|/admin/runs/${currentRun.runId}|}">Open</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel p-3">
+                <h6 class="mb-2">Recent Runs</h6>
+                <div class="table-responsive">
+                    <table class="table table-sm align-middle mb-0">
+                        <thead>
+                        <tr>
+                            <th>Run</th>
+                            <th>Dataset</th>
+                            <th>Status</th>
+                            <th>Fetched</th>
+                            <th>Chunks</th>
+                            <th>Started</th>
+                            <th></th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr th:if="${#lists.isEmpty(recentRuns)}">
+                            <td colspan="7" class="text-muted">No runs found.</td>
+                        </tr>
+                        <tr th:each="r : ${recentRuns}">
+                            <td><code th:text="${r.runId}">run</code></td>
+                            <td th:text="|${r.datasetName} v${r.datasetVersion}|">dataset</td>
+                            <td th:text="${r.status}">RUNNING</td>
+                            <td th:text="${r.pagesFetched}">0</td>
+                            <td th:text="${r.chunksWritten}">0</td>
+                            <td th:text="${r.startedAt}">-</td>
+                            <td><a class="btn btn-sm btn-outline-primary" th:href="@{|/admin/runs/${r.runId}|}">Open</a></td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>
+</body>
+</html>

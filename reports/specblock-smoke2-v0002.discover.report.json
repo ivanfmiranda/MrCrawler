@@ -1,0 +1,342 @@
+{
+  "generatedAt" : "2026-02-26T00:49:22.015628200Z",
+  "inputPath" : "datasets\\specblock-smoke2.jsonl",
+  "outputPath" : "datasets\\specblock-smoke2-v0002.discover.jsonl",
+  "totalLines" : 3,
+  "parsedLines" : 3,
+  "invalidLines" : 0,
+  "keptRows" : 3,
+  "removedRows" : 0,
+  "outputDatasetVersion" : 2,
+  "baselineReport" : "reports\\specblock-smoke2.report.json",
+  "filterReport" : "reports\\specblock-smoke2-v0002.discover.filter-report.json",
+  "contentTypeDistributionBeforeFilter" : {
+    "PRODUCT" : 3,
+    "CATEGORY" : 0,
+    "ARTICLE" : 0,
+    "NAV" : 0,
+    "FOOTER" : 0,
+    "LEGAL" : 0,
+    "CART_CHECKOUT" : 0,
+    "NOISE" : 0,
+    "UNKNOWN" : 0
+  },
+  "contentTypeDistributionAfterFilter" : {
+    "PRODUCT" : 3,
+    "CATEGORY" : 0,
+    "ARTICLE" : 0,
+    "NAV" : 0,
+    "FOOTER" : 0,
+    "LEGAL" : 0,
+    "CART_CHECKOUT" : 0,
+    "NOISE" : 0,
+    "UNKNOWN" : 0
+  },
+  "contentTypeSamples" : {
+    "PRODUCT" : [ {
+      "qualityScore" : 0.9,
+      "id" : "spec2-1",
+      "preview" : "Produto SKU A2058850123 R$ 299,90 compatível 2016 2017<div class='specifications'><table><tr><th>Altura</th><td>10 cm</td></tr><tr><th>Largura</th><td>5 cm</td></tr><tr><th>Comprimento</th><td>20 cm</td></tr><tr><th>Peso...",
+      "url" : "https://example.com/p1"
+    }, {
+      "qualityScore" : 0.9,
+      "id" : "spec2-2",
+      "preview" : "R$ 450,00 Código ABC-1234 Aplicação Audi A3 2015 a 2018<section id='caracteristicas'><ul><li>Medidas: 15x7x6 cm</li><li>Peso: 850 g</li><li>Referência: ABC-1234</li><li>GTIN: 123456789012</li></ul></section>",
+      "url" : "https://example.com/p2"
+    }, {
+      "qualityScore" : 0.7,
+      "id" : "spec2-3",
+      "preview" : "Produto Filtro de ar com aplicação para Honda Civic 2012 2016 SKU FLT778 R$ 79,90",
+      "url" : "https://example.com/p3"
+    } ],
+    "CATEGORY" : [ ],
+    "ARTICLE" : [ ],
+    "NAV" : [ ],
+    "FOOTER" : [ ],
+    "LEGAL" : [ ],
+    "CART_CHECKOUT" : [ ],
+    "NOISE" : [ ],
+    "UNKNOWN" : [ ]
+  },
+  "qualityScoreHistogramBeforeFilter" : {
+    "0.0-0.2" : 0,
+    "0.2-0.4" : 0,
+    "0.4-0.6" : 0,
+    "0.6-0.8" : 1,
+    "0.8-1.0" : 2
+  },
+  "qualityScoreHistogramAfterFilter" : {
+    "0.0-0.2" : 0,
+    "0.2-0.4" : 0,
+    "0.4-0.6" : 0,
+    "0.6-0.8" : 1,
+    "0.8-1.0" : 2
+  },
+  "averageQualityScoreBeforeFilter" : 0.8333333333333334,
+  "averageQualityScoreAfterFilter" : 0.8333333333333334,
+  "averageQualityScoreProduct" : 0.8333333333333334,
+  "productRate" : 1.0,
+  "targets" : [ "generic-catalog" ],
+  "topChunksHighQuality" : [ {
+    "id" : "spec2-2",
+    "qualityScore" : 0.9,
+    "contentType" : "PRODUCT",
+    "url" : "https://example.com/p2",
+    "preview" : "R$ 450,00 Código ABC-1234 Aplicação Audi A3 2015 a 2018<section id='caracteristicas'><ul><li>Medidas: 15x7x6 cm</li><li>Peso: 850 g</li><li>Referência: ABC-1234</li><li>GTIN: 123456789012</li></ul></section>"
+  }, {
+    "id" : "spec2-1",
+    "qualityScore" : 0.9,
+    "contentType" : "PRODUCT",
+    "url" : "https://example.com/p1",
+    "preview" : "Produto SKU A2058850123 R$ 299,90 compatível 2016 2017<div class='specifications'><table><tr><th>Altura</th><td>10 cm</td></tr><tr><th>Largura</th><td>5 cm</td></tr><tr><th>Comprimento</th><td>20 cm</td></tr><tr><th>Peso..."
+  }, {
+    "id" : "spec2-3",
+    "qualityScore" : 0.7,
+    "contentType" : "PRODUCT",
+    "url" : "https://example.com/p3",
+    "preview" : "Produto Filtro de ar com aplicação para Honda Civic 2012 2016 SKU FLT778 R$ 79,90"
+  } ],
+  "topChunksLowQuality" : [ {
+    "id" : "spec2-3",
+    "qualityScore" : 0.7,
+    "contentType" : "PRODUCT",
+    "url" : "https://example.com/p3",
+    "preview" : "Produto Filtro de ar com aplicação para Honda Civic 2012 2016 SKU FLT778 R$ 79,90"
+  }, {
+    "id" : "spec2-1",
+    "qualityScore" : 0.9,
+    "contentType" : "PRODUCT",
+    "url" : "https://example.com/p1",
+    "preview" : "Produto SKU A2058850123 R$ 299,90 compatível 2016 2017<div class='specifications'><table><tr><th>Altura</th><td>10 cm</td></tr><tr><th>Largura</th><td>5 cm</td></tr><tr><th>Comprimento</th><td>20 cm</td></tr><tr><th>Peso..."
+  }, {
+    "id" : "spec2-2",
+    "qualityScore" : 0.9,
+    "contentType" : "PRODUCT",
+    "url" : "https://example.com/p2",
+    "preview" : "R$ 450,00 Código ABC-1234 Aplicação Audi A3 2015 a 2018<section id='caracteristicas'><ul><li>Medidas: 15x7x6 cm</li><li>Peso: 850 g</li><li>Referência: ABC-1234</li><li>GTIN: 123456789012</li></ul></section>"
+  } ],
+  "topRemovedReasons" : { },
+  "brandCoverage" : [ {
+    "brand" : "audi",
+    "chunks" : 1,
+    "rateWithinProduct" : 0.3333333333333333
+  }, {
+    "brand" : "bmw",
+    "chunks" : 1,
+    "rateWithinProduct" : 0.3333333333333333
+  }, {
+    "brand" : "honda",
+    "chunks" : 1,
+    "rateWithinProduct" : 0.3333333333333333
+  } ],
+  "signalsCoverage" : {
+    "usefulCodeRate" : 1.0,
+    "productRowsWithCompleteDimensions" : 2,
+    "completeDimensionsRate" : 0.6666666666666666,
+    "estimatedDimensionsRate" : 0.0,
+    "productRowsAfterFilter" : 3,
+    "coverage" : 1.0,
+    "productRows" : 3,
+    "productRowsWithEstimatedDimensions" : 0,
+    "productRowsWithUsefulCodes" : 3,
+    "productRowsWithBrandOrYear" : 3
+  },
+  "signalExtractionDebug" : {
+    "sampleLimit" : 80,
+    "candidateLimitPerProduct" : 10,
+    "sampledProducts" : 3,
+    "codeStrategyHits" : {
+      "spec_table" : 13,
+      "regex_text" : 2
+    },
+    "dimensionStrategyHits" : {
+      "spec_table" : 20
+    },
+    "topCodeCandidates" : {
+      "123456789012 | spec_table | html-main" : 2,
+      "7894900011517 | spec_table | html-main" : 1,
+      "A2058850123 | regex_text | html-main" : 1,
+      "A2058850123 | spec_table | html-main" : 1,
+      "ABC1234 | spec_table | html-main" : 1,
+      "FLT778 | regex_text | plain-text" : 1
+    },
+    "topDimensionCandidates" : {
+      "heightMm=100mm | spec_table | html-main" : 1,
+      "heightMm=60mm | spec_table | html-main" : 1,
+      "lengthMm=150mm | spec_table | html-main" : 1,
+      "lengthMm=200mm | spec_table | html-main" : 1,
+      "weightG=1200g | spec_table | html-main" : 1,
+      "weightG=850g | spec_table | html-main" : 1,
+      "widthMm=50mm | spec_table | html-main" : 1,
+      "widthMm=70mm | spec_table | html-main" : 1
+    },
+    "samplesByProduct" : [ {
+      "id" : "spec2-1",
+      "url" : "https://example.com/p1",
+      "title" : "Pastilha de freio BMW",
+      "codeCandidates" : [ {
+        "rawCandidate" : "7894900011517",
+        "normalizedValue" : "7894900011517",
+        "type" : "EAN",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.99,
+        "provenance" : "spec_block:labeled_EAN"
+      }, {
+        "rawCandidate" : "A2058850123",
+        "normalizedValue" : "A2058850123",
+        "type" : "OEM",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.96,
+        "provenance" : "spec_block:labeled_OEM"
+      }, {
+        "rawCandidate" : "A2058850123",
+        "normalizedValue" : "A2058850123",
+        "type" : "OEM",
+        "strategy" : "regex_text",
+        "source" : "html-main",
+        "confidence" : 0.84,
+        "provenance" : "inferred_part_number"
+      } ],
+      "dimensionCandidates" : [ {
+        "rawCandidate" : "Altura 10 cm Largura 5 cm Comprimento 20 cm Peso 1,2 kg EAN 7894900011517 OEM A2058850123",
+        "normalizedValue" : "100mm",
+        "field" : "heightMm",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.97
+      }, {
+        "rawCandidate" : "Altura 10 cm Largura 5 cm Comprimento 20 cm Peso 1,2 kg EAN 7894900011517 OEM A2058850123",
+        "normalizedValue" : "200mm",
+        "field" : "lengthMm",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.97
+      }, {
+        "rawCandidate" : "Altura 10 cm Largura 5 cm Comprimento 20 cm Peso 1,2 kg EAN 7894900011517 OEM A2058850123",
+        "normalizedValue" : "50mm",
+        "field" : "widthMm",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.97
+      }, {
+        "rawCandidate" : "Altura 10 cm Largura 5 cm Comprimento 20 cm Peso 1,2 kg EAN 7894900011517 OEM A2058850123",
+        "normalizedValue" : "1200g",
+        "field" : "weightG",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.96
+      } ]
+    }, {
+      "id" : "spec2-2",
+      "url" : "https://example.com/p2",
+      "title" : "Amortecedor Audi",
+      "codeCandidates" : [ {
+        "rawCandidate" : "123456789012",
+        "normalizedValue" : "123456789012",
+        "type" : "EAN",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.99,
+        "provenance" : "spec_block:labeled_GTIN"
+      }, {
+        "rawCandidate" : "123456789012",
+        "normalizedValue" : "123456789012",
+        "type" : "EAN",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.98,
+        "provenance" : "labeled:ean"
+      }, {
+        "rawCandidate" : "ABC-1234",
+        "normalizedValue" : "ABC1234",
+        "type" : "CROSS_REF",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.96,
+        "provenance" : "spec_block:labeled_REFERENCIA"
+      } ],
+      "dimensionCandidates" : [ {
+        "rawCandidate" : "Medidas: 15x7x6 cm Peso: 850 g Referência: ABC-1234 GTIN: 123456789012",
+        "normalizedValue" : "850g",
+        "field" : "weightG",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.96
+      }, {
+        "rawCandidate" : "15x7x6 cm",
+        "normalizedValue" : "60mm",
+        "field" : "heightMm",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.95
+      }, {
+        "rawCandidate" : "15x7x6 cm",
+        "normalizedValue" : "150mm",
+        "field" : "lengthMm",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.95
+      }, {
+        "rawCandidate" : "15x7x6 cm",
+        "normalizedValue" : "70mm",
+        "field" : "widthMm",
+        "strategy" : "spec_table",
+        "source" : "html-main",
+        "confidence" : 0.95
+      } ]
+    }, {
+      "id" : "spec2-3",
+      "url" : "https://example.com/p3",
+      "title" : "Filtro de ar",
+      "codeCandidates" : [ {
+        "rawCandidate" : "FLT778",
+        "normalizedValue" : "FLT778",
+        "type" : "OEM",
+        "strategy" : "regex_text",
+        "source" : "plain-text",
+        "confidence" : 0.84,
+        "provenance" : "inferred_part_number"
+      } ],
+      "dimensionCandidates" : [ ]
+    } ]
+  },
+  "gate" : {
+    "metrics" : {
+      "totalRows" : 3,
+      "noiseRows" : 0,
+      "noiseRate" : 0.0,
+      "placeholderRows" : 0,
+      "placeholderRate" : 0.0,
+      "averageScore" : 0.8333333333333334,
+      "uniqueUrls" : 3,
+      "productRows" : 3,
+      "productRowsWithCompleteDimensions" : 2,
+      "productRowsWithUsefulCodes" : 3,
+      "productRowsWithEstimatedDimensions" : 0,
+      "completeDimensionsRate" : 0.6666666666666666,
+      "usefulCodeRate" : 1.0,
+      "estimatedDimensionsRate" : 0.0,
+      "targets" : [ "generic-catalog" ],
+      "thresholds" : {
+        "maxNoiseRate" : 0.2,
+        "minAverageScore" : 0.0,
+        "maxPlaceholderRate" : 0.05,
+        "minUniqueUrls" : 2,
+        "failOnLowUniqueUrls" : false,
+        "minMarketplaceMlCompleteDimensionsRate" : 1.0,
+        "minMarketplaceMlUsefulCodeRate" : 0.0,
+        "warnOnMarketplaceMlEstimatedDimensions" : true,
+        "minGoldenF1Brand" : null,
+        "maxGoldenFalsePositiveRateBrand" : null,
+        "minGoldenAccuracyContentType" : null,
+        "minGoldenCoverage" : null
+      },
+      "goldenEvaluationEnabled" : false
+    },
+    "failures" : [ ],
+    "passed" : true,
+    "warnings" : [ ]
+  }
+}

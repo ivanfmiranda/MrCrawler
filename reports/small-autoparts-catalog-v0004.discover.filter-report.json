@@ -1,0 +1,13 @@
+{
+  "generatedAt" : "2026-02-26T00:40:51.600824700Z",
+  "inputPath" : "datasets\\small-autoparts-catalog.jsonl",
+  "outputPath" : "datasets\\small-autoparts-catalog-v0004.discover.jsonl",
+  "totalRows" : 12,
+  "keptRows" : 12,
+  "removedRows" : 0,
+  "invalidRows" : 0,
+  "removedRate" : 0.0,
+  "removedByReason" : { },
+  "topRemovedReasons" : { },
+  "samples" : [ ]
+}

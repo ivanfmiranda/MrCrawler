@@ -1,0 +1,5 @@
+﻿{
+  "seedsFile": "datasets/seeds/demo-seeds.txt",
+  "minutes": 2,
+  "outFile": "datasets/dataset-latest.jsonl"
+}

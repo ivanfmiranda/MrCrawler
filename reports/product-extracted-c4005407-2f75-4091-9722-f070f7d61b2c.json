@@ -1,0 +1,46 @@
+{
+  "runId" : "c4005407-2f75-4091-9722-f070f7d61b2c",
+  "generatedAt" : "2026-02-26T14:45:24.321126Z",
+  "allOutputPath" : "datasets/smoke-product-now-v0001.product.all.jsonl",
+  "readyOutputPath" : "datasets/smoke-product-now-v0001.product.ready.marketplace-ml.jsonl",
+  "rowsAll" : 4,
+  "rowsReady" : 4,
+  "readyRate" : 1.0,
+  "samples" : [ {
+    "id" : "prod_197abc9d912feee6d4d28fd0",
+    "url" : "http://127.0.0.1:8765/produto/amortecedor-cofap-honda-civic.html",
+    "title" : "Amortecedor Dianteiro Cofap Honda Civic",
+    "brand" : "COFAP",
+    "qualityScore" : 1.0,
+    "readyMarketplaceMl" : true,
+    "codesCount" : 2,
+    "evidenceCount" : 17
+  }, {
+    "id" : "prod_8901e90e2e68b5c3c7d8c835",
+    "url" : "http://127.0.0.1:8765/produto/disco-freio-bosch-honda-city.html",
+    "title" : "Disco de Freio Bosch Honda City",
+    "brand" : "",
+    "qualityScore" : 0.86,
+    "readyMarketplaceMl" : true,
+    "codesCount" : 1,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_cf9d1a17ebae0b96c3122d00",
+    "url" : "http://127.0.0.1:8765/produto/filtro-oleo-tecfil-honda-fit.html",
+    "title" : "Filtro de Oleo Tecfil Honda Fit",
+    "brand" : "TECFIL",
+    "qualityScore" : 1.0,
+    "readyMarketplaceMl" : true,
+    "codesCount" : 3,
+    "evidenceCount" : 11
+  }, {
+    "id" : "prod_3c797391a7b0df7a57adcb5d",
+    "url" : "http://127.0.0.1:8765/produto/pastilha-trw-honda-civic.html",
+    "title" : "Pastilha de Freio TRW Honda Civic",
+    "brand" : "TRW",
+    "qualityScore" : 1.0,
+    "readyMarketplaceMl" : true,
+    "codesCount" : 2,
+    "evidenceCount" : 11
+  } ]
+}

@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: catalog-consumer
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5434/catalog_consumer}
+    username: ${SPRING_DATASOURCE_USERNAME:catalog}
+    password: ${SPRING_DATASOURCE_PASSWORD:catalog}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: false
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+
+server:
+  port: ${CATALOG_SERVER_PORT:8082}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: always
+
+catalog:
+  import:
+    async-thread-pool-size: ${CATALOG_IMPORT_POOL_SIZE:2}
+    exports-dir: ${CATALOG_EXPORTS_DIR:exports/catalog-consumer}
+    persist-raw-records: ${CATALOG_PERSIST_RAW:true}
+  llm:
+    enabled: ${CATALOG_LLM_ENABLED:false}
+    timeout-ms: ${CATALOG_LLM_TIMEOUT_MS:3000}
+    budget-per-minute: ${CATALOG_LLM_BUDGET_PER_MINUTE:25}

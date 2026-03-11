@@ -1,0 +1,10 @@
+{
+  "runId" : "01782398-a778-4034-8b8b-7b42b909e953",
+  "generatedAt" : "2026-02-26T21:49:05.610438800Z",
+  "allOutputPath" : "datasets/golive2p-v0001.product.all.jsonl",
+  "readyOutputPath" : "datasets/golive2p-v0001.product.ready.marketplace-ml.jsonl",
+  "rowsAll" : 0,
+  "rowsReady" : 0,
+  "readyRate" : 0.0,
+  "samples" : [ ]
+}

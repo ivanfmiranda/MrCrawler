@@ -1,0 +1,1091 @@
+{
+  "runId" : "b379193e-a263-46e8-80d4-3ea6965d76ca",
+  "generatedAt" : "2026-03-03T21:14:59.993566600Z",
+  "allOutputPath" : "datasets/nu-v0003.product.all.jsonl",
+  "readyOutputPath" : "datasets/nu-v0003.product.ready.marketplace-ml.jsonl",
+  "rowsAll" : 719,
+  "rowsReady" : 0,
+  "readyRate" : 0.0,
+  "gateTerms" : [ "012210", "020121l5p", "020201f2", "020201g5p", "0limpar", "10005estoque", "1005b034", "1005b210", "1005c290", "100853estoque", "102175estoque", "1025a332", "1028a076", "103039estoque", "103171estoque", "103287estoque", "103947estoque", "104159estoque", "104653estoque", "105049estoque", "1052a470", "1052a471", "106339estoque", "106765estoque", "109903estoque", "111713estoque", "111719estoque", "111807estoque", "112963estoque", "113073estoque", "1130a228", "113361estoque", "114861estoque", "115967estoque", "116017estoque", "116031estoque", "116295estoque", "116299estoque", "116525estoque", "116539estoque", "116861estoque", "116867estoque", "116919estoque", "117235estoque", "117267estoque", "117327estoque", "117611estoque", "117637estoque", "117891estoque", "118049estoque", "118055estoque", "118275estoque", "118759estoque", "118801estoque", "118807estoque", "118947estoque", "119001estoque", "119121estoque", "119183estoque", "119201estoque", "119317estoque", "119463estoque", "119619estoque", "120061estoque", "120529estoque", "120753estoque", "121271estoque", "121517estoque", "121713estoque", "123457estoque", "123563estoque", "123647estoque", "123915estoque", "124015estoque", "124037estoque", "124081estoque", "124083estoque", "124177estoque", "124181estoque", "124809estoque", "125165estoque", "125599estoque", "125755estoque", "125759estoque", "125979estoque", "126183estoque", "126189estoque", "126191estoque", "126241estoque", "126311estoque", "126331estoque", "127467estoque", "128045estoque", "128755estoque", "12calota", "12interiorbot", "12porta", "131717estoque", "131725estoque", "131745estoque", "131763estoque", "132849estoque", "134103estoque", "136261estoque", "139413estoque", "139575estoque", "139677estoque", "139769estoque", "139789estoque", "139977estoque", "139983estoque", "140335estoque", "140727estoque", "140781estoque", "140855estoque", "140903estoque", "140947estoque", "140983estoque", "140997estoque", "141027estoque", "141239estoque", "141465estoque", "141701estoque", "144875estoque", "1465a528", "147697estoque", "152693estoque", "1540a390", "1555a189", "1555a391", "159519estoque", "161669estoque", "162757estoque", "163451estoque", "164787estoque", "164935estoque", "166003estoque", "166049estoque", "166055estoque", "166061estoque", "166885estoque", "167171estoque", "167173estoque", "167451estoque", "167475estoque", "167701estoque", "167813estoque", "168601estoque", "1718a026", "1760a549", "1770a198", "1800a117", "1800a388", "1822a068", "1860a793", "1933estoque", "1997", "1998", "1999", "2000", "2001", "2001a", "2002", "2003", "2004", "2005", "2006", "2007", "2008", "2009", "2010", "2011", "2012", "2013", "2014", "2015", "2016", "2017", "2018", "2019", "201estoque", "2020", "20mr657140", "2223estoque", "2701a144", "2755estoque", "2920a103", "2927estoque", "3101estoque", "3501a107", "3715a645", "3715a646", "3815a215", "4140a144", "4237estoque", "4800a074", "4b11", "4d56", "4g63", "4g93", "5370a072", "5725a033", "5837a005", "5837a006", "5837a009", "5839a024", "586004f310", "5902a017", "6102a887", "6400c961", "6400c962", "6400c963", "6405a078", "6410b223bb", "6410c443", "6410c444", "6430a269xa", "6971a177ha", "6b31", "7222a537", "7222a538", "7222a750", "7222b131xd", "722b399xb", "722b400xb", "7230a455xb", "7230b190xa", "7405a057", "7405a075zz", "74485", "7450a771", "7632a107", "7801a493", "7801a752", "7812a292", "7813a019", "7813a218", "7841a011", "78827w040p", "8000a103", "8002a203xa", "8060a053zz", "8100c752", "8103estoque", "8301c138", "8301c347", "8301c944", "8301d067", "8457estoque", "8600a523", "8602a006", "8602a045", "8608a221", "8608a319", "8614a247", "8619a118", "8631a908", "8720a146", "abertura", "abs", "absorber", "ac compressor honda civic", "acabamento", "acendedor", "aerofolio", "agua", "airbag", "airbag volante", "airtrek", "alargador", "alca", "alerta", "alguns", "alma", "alternador", "alternador automotivo", "alto", "amassados", "amortecedor", "amortecedor dianteiro", "amortecedor honda civic", "amortecedor lancer", "amortecedor traseiro", "android", "aplique", "apoio", "aqui", "arm", "aro", "arranhoes", "assembly", "assoalho", "asx", "atuador", "atuador embreagem", "auto", "automatica", "automotiva", "automotive", "automotive part number oem", "automotivo", "autoparts", "autopecas", "avulsa", "axial", "azul", "b86314f000", "banco", "bandeja", "bandeja suspensao", "barra", "barra axial direcao", "barra estabilizadora", "bateria", "bateria automotiva", "bearing", "belt", "bico", "bico injetor", "bico injetor honda fit", "bico injetor lancer", "bieleta", "bieleta estabilizadora", "bobina", "bobina de ignicao", "bobina ignicao honda civic", "bobina ignicao lancer", "bolsa", "bomba", "bomba d agua automotiva", "bomba de combustivel", "borracha", "bosch", "bosch brake pads", "bot", "botao", "botao vidro eletrico", "braco", "brake", "brake pad honda civic", "brake pad kit", "brake pad mitsubishi lancer", "brasil", "bucha", "bucha bandeja", "ca330013", "ca510425", "cabe", "cabecote", "cabine", "cabo", "cabo freio mao", "caixa", "caixa direcao eletrica", "caixa direcao hidraulica", "calota", "cambio", "camera", "camera re automotiva", "cano", "capa", "capo", "capo automotivo", "car", "car ac compressor", "car radiator assembly", "car shock absorber", "cardan", "carro", "carter", "carter motor", "cavalete", "central", "central airbag", "central multimidia android", "chave", "chicote", "chicote eletrico motor", "choque", "churrasqueira", "cigarros", "cilindro", "cilindro mestre freio", "cinto", "cinza", "city", "civic", "clarion", "cobertura", "code", "codigo", "coil", "coluna", "com", "comando", "combustivel", "como", "completo", "compressor", "compressor ar condicionado automotivo", "compressor ar honda hrv", "compressor ar lancer", "condensador", "condensador ar condicionado", "condicionado", "contem", "control", "control arm mitsubishi asx", "control arm suspension", "correia", "correia dentada", "coxim", "coxim amortecedor", "coxim cambio", "cromado", "cross", "crv", "cubo", "cubo roda", "dakar", "defletor", "denso", "denso ignition coil", "dentada", "descricao", "detalhes", "diant", "dianteira", "dianteiro", "diesel", "difusor", "dire", "direcao", "direita", "direito", "disco", "disco embreagem", "disco freio honda crv", "disco freio pajero", "disco freio solido", "disco freio ventilado", "dot4", "ean", "eclipse", "eixo", "eletrica", "eletrico", "eletronica", "eletroventilador", "eletroventilador automotivo", "emblema", "emblema carro", "embreagem", "encontra", "encosto", "engine", "engine ignition coil", "entrada", "entrega", "enviamos", "espelho", "esq", "esquerda", "esquerdo", "estabilizadora", "estacionamento", "estepe", "evaporador", "evaporador ar condicionado", "evaporadora", "evo", "evolution", "expansao", "falante", "farol", "farol honda civic g10", "farol lancer", "farol led automotivo", "fase", "ferramentas", "filtro", "filtro cabine", "fit", "fluido", "fluido freio dot4", "forro", "forro porta automotivo", "fotos", "freio", "friso", "frontal", "fuel", "fuel injector honda fit", "fuel injector oem", "full", "furos", "fusivel", "fusivel automotivo", "g10", "galant", "honda", "volante", "lancer", "traseiro", "part", "number", "oem", "suspensao", "injetor", "ignicao", "pads", "vidro", "pad", "kit", "mitsubishi", "mao", "hidraulica", "radiator", "shock", "motor", "multimidia", "mestre", "hrv", "suspension", "roda", "ignition", "pajero", "solido", "ventilado", "led", "porta", "injector", "932b1100", "939axg22", "939axh1b", "service2026", "freios", "401702", "valeo", "402102", "403403", "rolamento", "079806", "luz", "seta", "cibie", "085392", "115400", "115401", "a0028303758", "115403", "115404", "115407", "115409", "115411", "115414", "115415", "2728000q0b", "27280ax100", "27280ax360", "272813793r", "115417", "2d0698525", "2d0698525a", "a0024205820", "jogo", "sapata", "128901", "170000", "02b01226", "lonas", "tambor", "panela", "219940", "g4002012", "g4202004", "g4202007", "g4202008", "g4402007", "g4402012", "g4402017", "g4802016", "g4802017", "sist", "fte", "clutch", "actuation", "2300038", "plato", "232508", "232513", "232516", "232520", "232540", "232543", "232550", "232610", "reparo", "2500019", "2500228", "2500428", "2501800", "interruptor", "original", "251105", "251206", "cinta", "251646", "251648", "6q0959653a", "251658", "255673295r", "251675", "255671336r", "255678545r", "251677", "255677302r", "251680", "255674917r", "251681", "5q0953569a", "251713", "4motion", "6q0959653b", "251756", "2q0959653", "6c0959653", "251765", "86ab7548ab", "92wt7548aa", "263603", "265172", "265254", "265315", "265529", "266121", "266658", "266923", "916s2c00", "279612", "279675", "pastilha", "3w0698451", "3w0698451b", "3w0698451j", "3w5698451b", "4b3698451", "4b3698451a", "4e0698451", "4e4698451", "4e4698451a", "4f0698451", "4f0698451c", "4f0698451f", "4f0698451g", "4f0698451h", "7h0698451a", "pastilhas", "essential", "301004", "440608h385", "44060am485", "44060eg00k", "44060eg085", "d4060045va", "d40603dn1a", "d4060eg50c", "d4m60eg50c", "301009", "9s512k021aa", "301015", "301018", "301031", "301041", "servo", "3300025", "3300125", "3300225", "3300925", "3500438", "e626892601", "e6268926010", "3500738", "a0002900911", "3501038", "3501223", "b712430", "402402", "402407", "402408", "4200700", "1s517a512ab", "97kb7a512af", "97kb7a512ag", "4200900", "a1242950213", "a1242950313", "a2012950313", "4201100", "509699c", "regulador", "ventilador", "parte", "interna", "500895", "271504162r", "500897", "livre", "501423", "501443", "501525", "501527", "04c903024a", "4c903024a", "501528", "6zl351028191", "interrup", "pressao", "condic", "508665", "509421c", "509787c", "valvula", "508705", "508833", "elemento", "ajuste", "borboleta", "mistura", "509228", "27761ax010", "erence710355regulador", "509355", "509409", "509510", "509511", "a2118350047", "secador", "509529", "509782c", "modulo", "509841", "509842", "509843", "509851", "a2038300472", "509867", "509885", "resistencia", "509898", "509913", "509918", "515039", "1k0959263a", "515074", "515077", "515079", "515084", "515093", "700858r", "700872c", "521113", "2s6519710aa", "521125", "521126", "521127", "521128", "521129", "521130", "3d0820803t", "7l6820803c", "7l6820803f", "7l6820803j", "7l6820803k", "7l6820803m", "7l6820803q", "7l6820803t", "7l6820808", "7p0820803d", "core", "flex", "559416", "4f0260805ae", "8e0260805ag", "8k0260805l", "8kd260805", "l4f0260805ae", "559528", "883100k110", "883100k111", "883100k112", "883100k113", "883100k114", "origins", "new", "technology", "559612", "562767", "564171", "d4060mb40c", "564240", "2e0609537", "2e0698525", "2e0698525d", "a9064200320", "a9104202600", "564267", "spare", "588002", "588003", "614556", "614577", "06h121026ab", "06h121026af", "06h121026ba", "06h121026cf", "06h121026cq", "06h121026cs", "06h121026dd", "06h121026de", "6h121026ab", "6h121026af", "6h121026ba", "6h121026cf", "6h121026cq", "6h121026dd", "614594", "a0008303002", "a0032306911", "690032", "2e0820803f", "2e0820803h", "2e0820803j", "7e0820803a", "690204", "6r0820803a", "6rd820803", "6rd820803d", "6rf820803c", "6rf820803d", "6rf820803e", "690226", "698078", "698079", "698081", "698082", "essential698146", "essential698149", "essential698173", "essential698203", "essential698235", "essential698255", "essential698276", "essential698279", "essential698512", "essential698657", "protect698541", "698488", "essential698488", "698512", "699190", "6tt004a", "trocador", "calor", "quente", "700884", "2q0907511d", "3c0907511c", "3c0907511s", "5q0907511h", "715276", "5q0907511d", "5wa907511b", "715278", "5q0898511d", "5q0898511f", "715279", "5q0898511b", "5q0898511g", "5wa898511", "715280", "715281", "5q0819031", "5q0819031b", "715303", "5q0907543a", "sensor", "temperatura", "715308", "271153553r", "715345", "800578", "800579", "b30116", "b30116410a", "b30116410b", "b30216410", "ky0116", "mb30116", "mb30216410", "802334", "803076", "803120", "312500d151", "312500h020", "803777", "a0018302820", "811076", "3c0819031", "3c0819031a", "811500", "811503", "811504", "2e0819017c", "a0038358901", "811521", "7h1819031", "811524", "a9065000554", "812502", "815971", "277231636r", "818927", "028105264g", "028105264k", "038105264d", "038105264e", "038105264h", "038105264j", "06a105264a", "06a105264k", "06a105264m", "28105264g", "28105264k", "38105264d", "38105264h", "38105264j", "6a105264m", "adaptacao", "kit4p", "conversion", "826317", "1c146477cb", "1c146477cc", "1c146477cd", "1c146477ce", "835000", "835001", "835008", "a6110300605", "a6110301705", "a6110301905", "a6110302005", "module", "835013", "038105266ac", "03g105266at", "03g105266bh", "03g105266n", "38105266ac", "3g105266at", "3g105266bh", "3g105266n", "conversao", "embraiagem", "alta", "eficiencia", "hec", "835026", "01e141165c", "02a141165a", "02a141165b", "02a141165c", "02a141165d", "02a141165e", "02a141165g", "02a141165m", "03g105264c", "03g105264d", "03g105264g", "03g105266ac", "03g105266al", "03g105266ba", "03g105266bm", "03g141015g", "03g141015k", "03g141015n", "03g141015nx", "03g141016", "03l141015p", "1e141165c", "2a141165a", "2a141165g", "2a141165m", "3l141015p", "835035", "123007043r", "single", "mass", "flywheel", "836004", "dual", "836017", "836018", "836047", "836048", "836049", "a2700300305", "a2700301500", "836087", "836132", "reparacao", "840322", "maquina", "850056", "850057", "850062", "850063", "850068", "850069", "850312", "850313", "850318", "850319", "indicador", "desgaste", "lona", "optipack", "882301", "1s0919275", "1s0919275b", "1s0919275c", "1s0919275cbt5", "1s0919275cg2l", "1s0919275cgru", "1s0919275e", "1s0919275gru", "284376606r", "28438jz03b", "284420026r", "284423020r", "2h0919275", "2h0919275agru", "3c0919275r", "3c0919275s", "4h0919275", "5kd919275b", "5kd919275bgru", "8934105010c0", "968902s000", "968902s0009p", "968902s000aa3", "968902s000abt", "968902s000ca", "968902s000d7u", "968902s000e5b", "968902s000hw2", "968902s000j3u", "968902s000ud", "968902s000vu2", "968902s000wbb", "890000", "5q0919275a", "5q0919275agru", "5q0919275c", "5q0919275cg2x", "5q0919275cgru", "5q0919275cv7w", "a0009053307", "890007", "5q0919297a", "5q0919297agru", "5q0919297b", "5q0919297bgru", "a0009055604", "890010", "284420002r", "284423121r", "284423174r", "284425023r", "284425617r", "284425707r", "284425718r", "284426226r", "284428783r", "890015", "284370553r", "284370724r", "284371104r", "284371818r", "284373419r", "284374843r", "284379705r", "28438jz01b", "284420001r", "284420753r", "890016", "5a04c97", "5q0919275", "5q0919275b", "5q0919275bg2x", "5q0919275bgru", "5q0919275gru", "66205a04c97", "a0009055504", "a0009059300", "c976620", "890019", "890057", "principal", "087565", "neblina", "600282", "2948085z00", "escravo", "1100023", "1100024", "a0022501815", "1100026", "0802caa04380n", "3057000q0d", "3057000q0e", "3057000q0l", "3057000qaa", "3057000qac", "802caa04380n", "1100027", "2s617a564ca", "2s617a564cb", "8v217a564ac", "8v217a564ad", "bc0116530", "bc0216530", "c40216", "c40216530", "c40216530a", "dk4917", "1100028", "0a5141671h", "0a5141671l", "0a5141671n", "0a5141671s", "a5141671h", "a5141671l", "a5141671n", "a5141671s", "1100029", "1100030", "3m517a564ea", "3s717a564ag", "1100031", "3m517a564be", "3m517a564bf", "3m517a564bh", "jc0116", "jc0116530", "1100032", "1100033", "2100018", "2100036", "2100118", "2100122", "n1011009929", "2100126", "2100216", "2100218", "2100220", "3051061100z", "a0012957406", "2100222", "2100228", "2502300", "2503200", "3100021", "3100023", "a0002958807", "a0002958907", "3100025", "a0022952507", "3100033", "3100120", "3100121", "02cbc9674", "3100123", "3100126", "3100138", "5q0721261", "5q0721261d", "5q0721261k", "5q0721261n", "6q0721261a", "6q0721261d", "6q0721261f", "6qe721261", "6qe721261a", "6qe721261f", "3100219", "3504200", "3505500", "400685", "400686", "400687", "400688", "400689", "400690", "400691", "400692", "400693", "acionamento", "4101705", "4101718", "4101805", "4101817", "4102218", "4102320", "4102518", "4102618", "4102718", "4103018", "4202400", "4202500", "4202600", "4202700", "kit3p", "003433", "836016", "comercialbl1970a3", "d12138333", "d15708779", "9010554", "b4y033", "b4y03328za", "b4y03328zb", "b6ys33", "b6ys3328z", "b6ys3328za", "b6ys3328zb", "comercialbl2804a1", "d17288952", "9010994", "2amv4386aa", "2amv4386ab", "68052386aa", "68052387aa", "comercialbl2647a1", "d14988698", "v2012386aa", "9011037", "a0114200018", "a0114200118", "comercialr22050d105", "r22050d105", "9210001", "171611051b", "171611053a", "171611053b", "comercialr1408j1", "9210021", "861611051a", "861611053a", "comercialr15013g1", "r15013g1", "9210022", "comercialbl1749a4", "9500030", "5hp19fl", "5hp19fla", "6hp26a61", "6hp28af", "8hp45xhis", "8hp55ahis", "8hp55fl", "8hp70his", "8hp70xhis", "8hp75ph", "8hp75xhis", "8hp75xph", "8hp90his", "oleos", "kits", "troca", "oleo", "para", "automoveis", "passageiros", "veiculos", "comerciais", "leves", "mudanca", "ligeiros", "oils", "and", "oil", "change", "for", "passenger", "cars", "light", "commercial", "vehicles", "absorbers", "dampers", "steering", "chassis", "parts", "safety", "systems", "elringklinger", "components", "amortecedores", "pecas", "gerenciamento", "lubrificantes", "caminhoes", "onibus", "sistemas", "seguranca", "controle", "componentes", "metal", "sistema", "transmissao", "travoes", "inclui61", "carros", "passeio", "mantenha", "realidade", "genuinas", "que", "devo", "procurar", "reposicao", "usados", "конфигураторы", "products", "lcv", "adas", "smart", "advanced", "driver", "assistance", "axles", "produces12", "braking", "disc", "drum", "clutches", "driveline", "configurators", "reliability", "performance", "choose", "lubricants", "trucks", "buses", "tools", "equipment", "configuradores", "seguridad", "vehiculos", "comerciales", "transmisiones", "camiones", "autobuses", "3200referencias", "freno", "aceites", "aceite", "turismos", "ligeros", "transmision", "servicio", "pasajeros", "automoviles", "livianos", "producten", "voor", "lichte", "bedrijfswagens", "bestelwagens", "koppelingen", "personenauto", "configuratoren", "elevadores", "vidros", "gestao", "produtos", "para30", "reconversao", "aftermarket", "novas", "lemforder", "eletricos", "alinhamento", "das", "rodas", "emissao", "ruidos", "nos", "eletro", "hidraulicos", "margem", "xzs149resumimos", "montagem", "correta", "dos", "foles", "identificar", "danos", "informacoes", "sobre", "instalacao", "colunas", "eletricas", "caixas", "bombas", "assistida", "hidraulicas", "xzs108", "ephs", "jkr104", "polo", "polias", "flanges", "adaptadores", "principio", "funcionamento", "remover", "voltar", "fixar", "substituicao", "transversal", "coxins", "orientacoes", "oficinas", "uma", "partida", "apoios", "substituir", "num", "ford", "focus", "cremalheira", "volkswagen", "passat", "bmw", "serie", "oscilante", "конфігуратори", "pieces", "rechange", "pour", "ateliers", "automobiles", "maghreb", "workshop", "accessories", "large", "selection", "workshops", "accessoires", "atelier", "recambios", "talleres", "accesorios", "ricambi", "per", "srl2026", "gama", "larga", "accesorii", "pentru", "service", "uri", "continental", "actuators", "locking", "aquactrl", "windshield", "wipers", "hvac", "blower", "sensors", "management", "instrumentation", "tires", "engineering", "solutions", "flexfuelsensorspdf266", "knocksensorspdf343", "rolamentos", "precisao", "calculo", "consultoria", "tribologica", "recondicionamento", "rotor", "outros", "130x240", "vagoes", "mercadorias", "locomotivas", "maquinaria", "construcao", "pasta", "papel", "producao", "processos", "metalurgicos", "electric", "motors", "industrial", "lev", "bicicletas", "desportos", "motociclos", "especiais", "solucoes", "unidades", "auxiliares", "transmissoes", "003347", "003434", "003495", "006724", "006730", "006731", "006742", "006745", "006798", "comercial32000", "p45t41", "lampada", "longo", "alcance", "032000", "comercial32001", "032001", "comercial32003", "032003", "comercial32005", "032005", "comercial32007", "p43t38", "032007", "comercial32008", "032008", "comercial32009", "032009", "comercial32011", "032011", "936a1000", "936a1001", "comercial32013", "032013", "comercial32014", "032014", "comercial32101", "032101", "comercial32103", "032103", "comercial32105", "032105", "comercial32107", "032107", "comercial32109", "032109", "comercial32111", "032111", "comercial32116", "032116", "comercial32122", "032122", "comercial32201", "032201", "comercial32203", "032203", "comercial32205", "032205", "comercial32207", "032207", "comercial32209", "032209", "comercial32211", "032211", "comercial32213", "032213", "comercial32215", "032215", "comercial32217", "placa", "032217", "comercial32219", "032219", "comercial32221", "032221", "comercial32223", "032223", "comercial32700", "blue", "effect", "032700", "comercial32702", "032702", "811500h050", "043000", "811100h050", "043001", "811500h030", "043004", "811100h030", "043005", "6q1941007aj", "6q1941007ak", "6q1941007an", "6q1941007aq", "6q1941007ar", "6q1941007at", "6q1941007bd", "6qe941007b", "043012", "6q1941008aj", "6q1941008ak", "6q1941008an", "6q1941008aq", "6q1941008ar", "6q1941008at", "6q1941008bd", "6qe941008b", "043013", "043051", "043052", "043238", "lanterna", "traseira", "043278", "261544a00c", "261544a00d", "261544a00g", "3550062j01", "3550063j03", "3550063j04", "ne0151", "fogstar", "043352", "043357", "043358", "043363", "043364", "2652500q0a", "043401", "2652000q0a", "043402", "043599", "043600", "043633", "043634", "8t0941699", "8t0941699a", "8t0941699b", "8t0941699e", "8t0941699j", "043652", "8t0941700", "8t0941700e", "043653", "1k8945095e", "1k8945095g", "1k8945095h", "1k8945095m", "1k8945095r", "043662", "043683", "1c0941699e", "043689", "1c0941700e", "043690", "7l5941699c", "7l5941699d", "7l6941699g", "043727", "043894", "043895", "043896", "043897", "painel", "043950", "043951", "045232", "045233", "047445", "047446", "047712", "fixacao", "069580", "305026f900", "305026f901", "305026f90a", "comercial79937", "079937", "comercial85807", "085807", "086383", "086384", "094446", "251104", "251109", "251154", "96049667zl", "251158", "96063790zl", "251162", "251203", "251210", "251212", "402031", "402403", "493822", "924801j63a", "92480ed00a", "92600cj700", "92600cj70a", "92600cj70b", "92600cj70c", "92600cj71b", "92600cj73d", "92600cj73e", "559601", "021903119g", "022903119a", "022903119c", "022903119d", "028903119am", "038903119a", "038903119b", "038903119s", "038903119t", "06b903119a", "06f903119a", "6m2110344ba", "95vw10344ca", "588001", "650440d0", "698045", "comercialf838774v", "f838774v", "698059", "comercialf654576k", "f654576k", "698144", "698146", "698149", "698173", "698203", "698235", "2789100q0a", "b729800qaa", "698255", "698276", "698279", "comercialf661308x", "f661308x", "698328", "665663jd", "698329", "f661075w", "698364", "1h0820803d", "1h0820803dx", "1h0820803e", "1h0820805d", "7m0820803d", "7m0820803p", "95nw19d629cb", "95nw19d629cc", "w01h0830803d", "699115", "2763000q0h", "2763000qab", "2763000qac", "r1080033", "699143", "803118", "803131", "803167", "038105266a", "038105266ab", "038105266ak", "038105266am", "038105266an", "038105266d", "058105266c", "058105266f", "058105266g", "058105266h", "06b105266a", "38105266a", "38105266am", "38105266an", "58105266h", "6b105266a", "835040", "835068", "835069", "836046", "0ck325110c", "0ck325110g", "0ck325110h", "0ck325110j", "0ck325110n", "0ck325110p", "0ck325110q", "0ck325110r", "comercials2ag85", "855521", "05098063aa", "05098064aa", "5098063aa", "5098064aa", "5098064ab", "5098064ac", "a2034210512", "a203421051264", "a2104211212", "a2104211512", "a2104212212", "k05098063aa", "k05098064aa", "k05098064ab", "k05098064ac", "9071016", "1k0615301aj", "5qf615301a", "5qn615301", "9071257", "9071387", "8200655249s", "9071388", "424934s", "9071389", "402016551r", "432023663r", "432025945r", "432029079r", "9071390", "432005338r", "9071391", "4320600q0d", "4320600qab", "4320600qac", "4320600qad", "4320600qae", "9071392", "432004943r", "7701207898s", "9071393", "402020003r", "402022291r", "432000015r", "432022434r", "432027112r", "432028192r", "9071397", "2d0609525", "2d0698525b", "9100065", "sapatas", "9100181", "867698511ax", "9110000", "1h0698511bx", "9110001", "9110002", "867698511x", "9110003", "1h0698511x", "9110004", "9110011", "1h0685511ax", "1h0698511ax", "5j0698511", "6c0698520", "6r0698520x", "9110012", "9110017", "9110019", "9190000", "05019407aa", "4877433af", "4877433ag", "9190001", "9190002", "1e0126251", "1e0126251a", "1e0226251", "1e0226251a", "96fb1113bb", "96fb1113bc", "96fb1126dc", "98fb1113ba", "9190004", "a1684230201", "a1684230401", "9190005", "9190006", "9190007", "9190008", "9190009", "9190010", "171611051a", "331611051a", "6n0611053", "6q0611053c", "6qe611053", "r17029a1", "9210003", "1h0611053", "6q0611053b", "r19079a1", "v03795053", "9210004", "r19082a1", "9210005", "1h0611053b", "r14013a1", "v03795520", "9210009", "1j0611053", "357611053b", "3a0611053", "5c0611053", "5c0611053a", "6u0611053", "comercialr200052", "9210014", "comercialr15016", "orm225", "9210023", "1h0611053a", "r15026a1", "v03795391", "9210024", "6r1611019", "6r1611019a", "comercialh229115", "9220013", "comercial430e", "flexivel", "9240260", "a1234200285", "9250176", "a2034200285", "9250185", "pinca", "9290400", "a0014205683", "a2014200383", "9290401", "4401100q0c", "4401100q0j", "4401100q1d", "440111516r", "440113887r", "440114638r", "440115485r", "440118711r", "9291373", "4400100q0d", "4400100q0k", "4400100q1d", "440010814r", "440013425r", "440013972r", "440014373r", "440016059r", "9291374", "1j0615105d", "1j0615123", "1j0615123a", "1k0615123a", "1k0615123d", "9291573", "1j0615106d", "1j0615124", "1j0615124a", "1k0615124a", "1k0615124d", "9291589", "juntas", "9323535", "9323557", "luva", "guia", "9334339", "0k20a3325z", "81ab2l526aa", "88ab2l526aa", "9334542", "6q0927803a", "6q0927803b", "velocidade", "9400013", "6q0927804a", "6q0927804b", "9400014", "7h0927803", "9400015", "7h0927804", "9400016", "9400150", "9400203", "a1695401617", "9410135", "4g0615121b", "8k0615121", "8t0907637", "9410141", "8v0615437", "9410156", "cubix", "vehicle", "motion", "coordinator", "marine", "technologien", "edrive", "platform", "select", "highly", "efficient", "drives", "adaptive", "damping", "rear", "axle", "continuous", "cdc", "more", "driving", "fun", "competence", "software", "proai", "supercomputer", "the", "source", "intelligence", "product", "fahrwerk", "der", "zukunft", "one", "construction", "machinery", "highlights", "efficiency", "innovation", "est", "electronic", "unit", "intelligent", "trailer", "program", "co2", "reduction", "optitire", "collision", "mitigation", "system", "cetrax", "ecolife", "coachline", "lite", "comp", "scroll", "hybrid", "transmissions", "totalcommand", "rail", "powershift", "transmission", "ecoworld", "repowering", "drive", "powerline", "test", "lord", "winds", "gearbox", "wind", "turbines", "thrive", "utilitarios", "motorsports", "race", "embreagens", "servicos", "camioes", "autocarros", "travagem", "embraiagens", "assistencia", "vericulos", "fan", "brakes", "thermostats", "from", "turbochargers", "turbocharger", "gasoline", "engines", "group", "ecoboost", "technologies", "all", "engenharia", "agricola", "tecnologia", "fluidos", "pneumatica", "va509699", "va509787", "va700858", "va700872", "active", "kinematics", "akc", "maximum", "torsionally", "stiff", "pneumastar", "forklift", "material", "handling", "applications", "home", "ergopower" ],
+  "samples" : [ {
+    "id" : "prod_787885fe33d1c9fe0b02d2c9",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/401702",
+    "title" : "Fluido de freios + 401702 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_d88a3cb4ce2a11cfc6c9420c",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/402102",
+    "title" : "Fluido de freios + 402102 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_fe9929eeda81694f2e737196",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/403403",
+    "title" : "Fluido de freios + 403403 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_a7d618c39118e550a8f0f45f",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/079806",
+    "title" : "Rolamento da embreagem + 079806 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_601ec27bfc6f54140f3492bf",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/085392.",
+    "title" : "Luz de seta CIBIE + 085392. - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_a4c97c87c19c456ff869ab5f",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/115400",
+    "title" : "Evaporador, ar condicionado + 115400 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_924a3cd8716daf28323e1181",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/115401",
+    "title" : "Evaporador, ar condicionado + 115401 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_ced4c77e553e2f8502b55e73",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/115403",
+    "title" : "Evaporador, ar condicionado + 115403 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_fae5b3afa387c8983776bc96",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/115404",
+    "title" : "Evaporador, ar condicionado + 115404 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_0ef8697a8f35254ee64a4908",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/115407",
+    "title" : "Evaporador, ar condicionado + 115407 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_2ee13747667110b9da9736d7",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/115409",
+    "title" : "Evaporador, ar condicionado + 115409 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_4e3aa679cffa4f963747f1e9",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/115411",
+    "title" : "Evaporador, ar condicionado + 115411 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_384bde9aea40a3067da0d978",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/115414",
+    "title" : "Evaporador, ar condicionado + 115414 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_6fd68bb241fadb8fef2df006",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/115415",
+    "title" : "Evaporador, ar condicionado + 115415 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_80afe8474a5fecc17c6ae416",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/115417",
+    "title" : "Evaporador, ar condicionado + 115417 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 6,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_531c67de33934bddeda485d7",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/128901",
+    "title" : "Jogo de sapata de freio, freio de estacionamento + 128901 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_09f87399a4347584d70d84d2",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/170000",
+    "title" : "Luz de seta + 170000 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_012697b6f53d29b0c844af0b",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/219940",
+    "title" : "Jogo de Lonas, tambor/panela de freio + 219940 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_025b257dfb6a2e41a19f9eb4",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/2300038",
+    "title" : "Sist. de comando da embreagem FTE CLUTCH ACTUATION + 2300038 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 11,
+    "evidenceCount" : 14
+  }, {
+    "id" : "prod_efba1def7155c60898f34533",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/232508.",
+    "title" : "Platô da embreagem + 232508. - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 1,
+    "evidenceCount" : 4
+  }, {
+    "id" : "prod_47f8e64bcfe0483a3c8afd9e",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/232513.",
+    "title" : "Platô da embreagem + 232513. - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 1,
+    "evidenceCount" : 4
+  }, {
+    "id" : "prod_a8827167280dea1c99f07003",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/232516.",
+    "title" : "Platô da embreagem + 232516. - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 1,
+    "evidenceCount" : 4
+  }, {
+    "id" : "prod_bb128cc7d809788a68a65e2e",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/232520.",
+    "title" : "Rolamento da embreagem + 232520. - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 1,
+    "evidenceCount" : 4
+  }, {
+    "id" : "prod_15862e9661c1fbd02ac827c3",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/232540.",
+    "title" : "Disco de embreagem + 232540. - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 1,
+    "evidenceCount" : 4
+  }, {
+    "id" : "prod_3c921f1536465526ba45f86f",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/232543.",
+    "title" : "Platô da embreagem + 232543. - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 1,
+    "evidenceCount" : 4
+  }, {
+    "id" : "prod_5251784c47d5d7455ff54341",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/232550.",
+    "title" : "Platô da embreagem + 232550. - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 1,
+    "evidenceCount" : 4
+  }, {
+    "id" : "prod_710cae2023666e4532a8a62e",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/232610.",
+    "title" : "Platô da embreagem + 232610. - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 1,
+    "evidenceCount" : 4
+  }, {
+    "id" : "prod_af449417ef25865c1506fba9",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/2500019",
+    "title" : "Kit Reparo, Cilindro Mestre da Embreagem FTE CLUTCH ACTUATION + 2500019 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_9f71318acd4282c729b84bf5",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/2500228",
+    "title" : "Kit Reparo, Cilindro Mestre da Embreagem FTE CLUTCH ACTUATION + 2500228 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_02b417ecc4ca74e157833e39",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/2500428",
+    "title" : "Kit Reparo, Cilindro Mestre da Embreagem FTE CLUTCH ACTUATION + 2500428 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_027885afaa6dc7df407c0fc5",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/2501800",
+    "title" : "Kit Reparo, Cilindro Mestre da Embreagem FTE CLUTCH ACTUATION + 2501800 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_9e3fa7a576079724e9729b6f",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/251105",
+    "title" : "Interruptor de direção ORIGINAL PART + 251105 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_8c4e1e1b678cc1d2c3e6ce1d",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/251206",
+    "title" : "Interruptor de direção + 251206 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_b91a39d11b4d4bcd2d53906c",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/251646",
+    "title" : "Cinta do Airbag ORIGINAL PART + 251646 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_55b8c3e21e25729979385599",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/251648",
+    "title" : "Cinta do Airbag ORIGINAL PART + 251648 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_33fef4ea4db304bb354eac27",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/251658",
+    "title" : "Cinta do Airbag + 251658 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_73e00b2cd3ca780838f30575",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/251675",
+    "title" : "Cinta do Airbag ORIGINAL PART + 251675 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_23809800609f75ea41606e75",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/251677",
+    "title" : "Cinta do Airbag ORIGINAL PART + 251677 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_7bce169e30a6c262e94f4e17",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/251680",
+    "title" : "Cinta do Airbag ORIGINAL PART + 251680 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_fa44a39a9b48d8a3d6719c32",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/251681",
+    "title" : "Cinta do Airbag ORIGINAL PART + 251681 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_cf2f7ba27f13c7fd1daacac1",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/251713",
+    "title" : "Cinta do Airbag ORIGINAL PART + 251713 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_85a84fbda43b81b2269652fa",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/251756",
+    "title" : "Cinta do Airbag + 251756 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_e07a74e19e3900f69cee79a7",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/251765",
+    "title" : "Cinta do Airbag + 251765 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_fea075a6067a2d022854eaa4",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/263603",
+    "title" : "Rolamento da embreagem + 263603 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_5228ec799edb9a0e8047ad98",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/265172",
+    "title" : "Rolamento da embreagem + 265172 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_b258ba6ebb1583f719eea0a6",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/265254",
+    "title" : "Rolamento da embreagem + 265254 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_c85c7e62110aba9954dcb4c9",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/265315",
+    "title" : "Rolamento da embreagem + 265315 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_f5b976b66a967e0ae3232f1b",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/265529",
+    "title" : "Disco de embreagem + 265529 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_747c5003ca1895085c217e9a",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/266121",
+    "title" : "Rolamento da embreagem + 266121 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_8ed64ce93d7b6d496887781b",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/266658",
+    "title" : "Platô da embreagem + 266658 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_127d270091d311f9dd6f5949",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/266923",
+    "title" : "Platô da embreagem + 266923 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_cfa8a832ba136ecc82dbf5fd",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/279612",
+    "title" : "Rolamento da embreagem + 279612 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_6c04f53ece211f10e997fcce",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/279675",
+    "title" : "Rolamento da embreagem + 279675 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_992b6f351abab64413a28a70",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/301004",
+    "title" : "Jogo de Pastilhas de Freio, freio a disco ESSENTIAL + 301004 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 17,
+    "evidenceCount" : 20
+  }, {
+    "id" : "prod_06ee74a10bb550d27f00a66d",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/301009",
+    "title" : "Jogo de Pastilhas de Freio, freio a disco ESSENTIAL + 301009 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 10,
+    "evidenceCount" : 13
+  }, {
+    "id" : "prod_c5514337ffc71e8cf7f8fee8",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/301015",
+    "title" : "Jogo de Pastilhas de Freio, freio a disco ESSENTIAL + 301015 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_4ed4d2c62ef07a38d7047b7f",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/301018",
+    "title" : "Jogo de Pastilhas de Freio, freio a disco ESSENTIAL + 301018 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_c4bb6052ab20468cf383566d",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/301031",
+    "title" : "Jogo de Pastilhas de Freio, freio a disco ESSENTIAL + 301031 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_a864c45a210cf923e1adc31c",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/301041",
+    "title" : "Jogo de Pastilhas de Freio, freio a disco ESSENTIAL + 301041 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_e8b302fbc4c09fa5ecc54440",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/3300025",
+    "title" : "Servo-embreagem FTE CLUTCH ACTUATION + 3300025 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_2d9f063bddff12c6ca1144fa",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/3300125",
+    "title" : "Servo-embreagem FTE CLUTCH ACTUATION + 3300125 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_77e76077ba42c7b6d5aa6726",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/3300225",
+    "title" : "Servo-embreagem FTE CLUTCH ACTUATION + 3300225 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_39cb02191c9c6d8a6c68ab95",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/3300925",
+    "title" : "Servo-embreagem FTE CLUTCH ACTUATION + 3300925 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_4f065c568d68a1af7121726b",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/3500438",
+    "title" : "Kit Reparo, Cilindro Servo da Embreagem FTE CLUTCH ACTUATION + 3500438 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_e50b351ed9d8a513527aacf9",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/3500738",
+    "title" : "Kit Reparo, Cilindro Servo da Embreagem FTE CLUTCH ACTUATION + 3500738 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_da2a9a579bc22b8d9dbb375b",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/3501038",
+    "title" : "Kit Reparo, Cilindro Servo da Embreagem FTE CLUTCH ACTUATION + 3501038 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_65f23e871589d4d47a5a2e2c",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/3501223",
+    "title" : "Kit Reparo, Cilindro Servo da Embreagem FTE CLUTCH ACTUATION + 3501223 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_20638ee513c3f4019f287618",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/402402",
+    "title" : "Fluido de freios + 402402 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 6,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_842bd7be3f45f225dcc4db18",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/402407",
+    "title" : "Fluido de freios + 402407 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_f757dfa8d67d0c86ac4e03a9",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/402408",
+    "title" : "Fluido de freios + 402408 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_17b7577f5a02dc69437cb8d4",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/4200700",
+    "title" : "Cabo de embreagem FTE CLUTCH ACTUATION + 4200700 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_928e29fe5242e49fa9a18b93",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/4200900",
+    "title" : "Cabo de embreagem FTE CLUTCH ACTUATION + 4200900 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_e4a5a19872ba6f81e18c4786",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/4201100",
+    "title" : "Cabo de embreagem FTE CLUTCH ACTUATION + 4201100 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_4b1eeab9e45c13b8e0ac70b0",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/500895",
+    "title" : "Regulador, ventilador da parte interna + 500895 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_5d4a4e797d2428718b8731ab",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/500897",
+    "title" : "Regulador, ventilador da parte interna + 500897 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_b5fc70cb1c8f5f736f2f6452",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/501423",
+    "title" : "Roda livre do Alternador + 501423 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_16e2356360f4e366922ee0ec",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/501443",
+    "title" : "Roda livre do Alternador + 501443 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_bce2c3a9226d137186f0cce3",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/501525",
+    "title" : "Roda livre do Alternador + 501525 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_b387b88adf9bed31531082ce",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/501527",
+    "title" : "Roda livre do Alternador + 501527 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_de185e7294f73d489518708c",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/501528",
+    "title" : "Roda livre do Alternador + 501528 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_36fc839422ad2c39af57342f",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/508665",
+    "title" : "Interrup. de pressão, ar condic. + 508665 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_af62069b1f67ed7bdf3e3070",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/508705",
+    "title" : "Válvula de expansão, ar condic. + 508705 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_194fbde7b54025cb26be1581",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/508833",
+    "title" : "Válvula de expansão, ar condic. + 508833 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_5c0df390df854c452737a251",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509228",
+    "title" : "Elemento de ajuste, borboleta de mistura + 509228 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_b85c2d890a2810d86ad4f8c2",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509355",
+    "title" : "Regulador, ventilador da parte interna + 509355 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_e1be3e437322ae3472157391",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509409",
+    "title" : "Válvula de expansão, ar condic. + 509409 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_9e1e7340b3d5c369a0b8a15a",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509421C",
+    "title" : "Válvula de expansão, ar condic. + 509421C - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_4d22f96119af30c0c5679886",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509510",
+    "title" : "Regulador, ventilador da parte interna + 509510 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_87084a793df8100bb8490ac9",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509511",
+    "title" : "Válvula de expansão, ar condic. + 509511 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_26898448e673757264501235",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509529",
+    "title" : "Secador, ar condicionado + 509529 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_356d2c7452d9ccc6358f177b",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509782C",
+    "title" : "Módulo de comando, ar condicionado + 509782C - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_2a2004eed0e69654f872c8f2",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509841",
+    "title" : "Válvula de expansão, ar condic. + 509841 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_785d72a97f25e32038fff94e",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509842",
+    "title" : "Válvula de expansão, ar condic. + 509842 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_72dba0566c854ef83fb69292",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509843",
+    "title" : "Válvula de expansão, ar condic. + 509843 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_a71f768b93c0e425232b4014",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509851",
+    "title" : "Válvula de expansão, ar condic. + 509851 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_88a3579e94304efcbb6bb0bd",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509867",
+    "title" : "Interrup. de pressão, ar condic. + 509867 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_2bd3ac90f02433d14537c61c",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509885",
+    "title" : "Regulador, ventilador da parte interna + 509885 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_872823720814409fb0ee3f22",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509898",
+    "title" : "Resistência, ventilador da parte interna + 509898 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_066085e11b5a13d9af9f6728",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509913",
+    "title" : "Resistência, ventilador da parte interna + 509913 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_3c37784251d81e098d282582",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/509918",
+    "title" : "Regulador, ventilador da parte interna + 509918 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_f0908d83f5dac84ade1b487c",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/515039",
+    "title" : "Regulador, ventilador da parte interna + 515039 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_e17fd23801d9c2d7acdc9f0d",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/515074",
+    "title" : "Resistência, ventilador da parte interna + 515074 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_37a2ec220937ef033395f85d",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/515077",
+    "title" : "Regulador, ventilador da parte interna + 515077 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_c2490d29856132fec8a0c4ab",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/515079",
+    "title" : "Resistência, ventilador da parte interna + 515079 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_78f8d6af4b26075f57ae1e82",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/515084",
+    "title" : "Resistência, ventilador da parte interna + 515084 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_c0614e5074458ac7652073c7",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/515093",
+    "title" : "Regulador, ventilador da parte interna + 515093 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_462cbde5a63b96adfc7df4ba",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/521113",
+    "title" : "Condensador, ar condicionado + 521113 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_976b713b3899f345a1de6f2a",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/521125",
+    "title" : "Condensador, ar condicionado + 521125 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_555a90325a35731e4613e271",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/521126",
+    "title" : "Condensador, ar condicionado + 521126 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_5e3a62cd90d279a9f440c544",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/521127",
+    "title" : "Condensador, ar condicionado + 521127 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_c6e6c5acf6c954272ee78556",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/521128",
+    "title" : "Condensador, ar condicionado + 521128 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_042d2538f1b78fa916df1bba",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/521129",
+    "title" : "Condensador, ar condicionado + 521129 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_2a5b39b86a406452903e502a",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/521130",
+    "title" : "Condensador, ar condicionado + 521130 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_8199caa3b20ee71fb4f9e7dd",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/559416",
+    "title" : "Compressor, ar condicionado VALEO CORE-FLEX + 559416 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 12,
+    "evidenceCount" : 15
+  }, {
+    "id" : "prod_24b7a436ab56383bcab0b858",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/559528",
+    "title" : "Compressor, ar condicionado VALEO CORE-FLEX + 559528 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 7,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_3dcf418f3358b04c6a09da79",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/559612",
+    "title" : "Compressor, ar condicionado VALEO ORIGINS NEW OE TECHNOLOGY + 559612 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 7,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_97057549e2112fb62853aa6d",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/562767",
+    "title" : "Jogo de sapata de freio, freio de estacionamento + 562767 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_d19857b146069201202e384e",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/564171",
+    "title" : "Jogo de sapata de freio, freio de estacionamento + 564171 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_fc0689e8e3072e4cbe4c1f83",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/564240",
+    "title" : "Jogo de sapata de freio, freio de estacionamento + 564240 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_f1f91f70e2a70a7431ee49ae",
+    "url" : "https://www.valeoservice.com.br/pt-br/techassist/supplier/21/product/564267",
+    "title" : "Jogo de sapata de freio, freio de estacionamento + 564267 - Valeo",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 7,
+    "evidenceCount" : 10
+  } ]
+}

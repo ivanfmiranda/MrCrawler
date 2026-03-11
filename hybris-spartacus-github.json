@@ -1,0 +1,17 @@
+﻿{
+  "terms": ["spartacus","occ","endpoint","adapter","facade","interceptor","checkout","cart","cms","smartedit","routing","auth","token","refresh"],
+  "seeds": [
+    "https://github.com/SAP/spartacus",
+    "https://github.com/SAP/spartacus/tree/develop/docs",
+    "https://github.com/SAP/spartacus/tree/develop/projects"
+  ],
+  "maxPages": 200,
+  "maxDepth": 2,
+  "sameHostOnly": true,
+  "delayMs": 250,
+  "chunkSize": 1100,
+  "chunkOverlap": 150,
+  "minChunkChars": 120,
+  "allowedPathPrefixes": ["/SAP/spartacus"],
+  "outputPath": "hybris-spartacus-github.jsonl"
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Catalog Consumer</title>
+    <style>
+        body { font-family: Segoe UI, sans-serif; margin: 24px; background: #f7f8fb; color: #222; }
+        h1, h2 { margin-bottom: 8px; }
+        .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 14px; margin-bottom: 16px; }
+        form input, form select { margin: 4px; padding: 6px; }
+        table { width: 100%; border-collapse: collapse; font-size: 14px; }
+        th, td { border-bottom: 1px solid #e5e7eb; text-align: left; padding: 8px; vertical-align: top; }
+        .muted { color: #555; font-size: 12px; }
+    </style>
+</head>
+<body>
+<h1>Catalog Consumer</h1>
+<div class="card">
+    <h2>Import Dataset</h2>
+    <form method="post" action="/import-form">
+        <input type="text" name="inputPath" placeholder="datasets/small-autoparts-catalog-v0005.discover.jsonl" size="70" required/>
+        <input type="text" name="datasetName" placeholder="auto-parts-catalog" value="auto-parts-catalog" required/>
+        <input type="number" name="datasetVersion" value="3" min="1" required/>
+        <select name="mode">
+            <option value="DISCOVER">DISCOVER</option>
+            <option value="CATALOG">CATALOG</option>
+        </select>
+        <input type="text" name="target" value="marketplace-ml"/>
+        <input type="number" name="sampleLimit" value="0" min="0"/>
+        <button type="submit">Start Import</button>
+    </form>
+</div>
+
+<div class="card">
+    <h2>Latest Metrics</h2>
+    <div>Total parts: <b th:text="${metrics.totalParts}">0</b></div>
+    <div>Passed parts: <b th:text="${metrics.passedParts}">0</b></div>
+    <div>Failed parts: <b th:text="${metrics.failedParts}">0</b></div>
+    <div>Complete dimensions rate: <b th:text="${#numbers.formatDecimal(metrics.completeDimensionsRate * 100, 1, 2)} + '%'">0%</b></div>
+    <div>Useful code rate: <b th:text="${#numbers.formatDecimal(metrics.usefulCodeRate * 100, 1, 2)} + '%'">0%</b></div>
+    <div>Product ready rate: <b th:text="${#numbers.formatDecimal(metrics.productReadyRate * 100, 1, 2)} + '%'">0%</b></div>
+</div>
+
+<div class="card">
+    <h2>Runs</h2>
+    <table>
+        <thead>
+        <tr>
+            <th>Run Id</th>
+            <th>Status</th>
+            <th>Rows In</th>
+            <th>Rows Out</th>
+            <th>Started</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="run : ${runs}">
+            <td th:text="${run.id}">id</td>
+            <td th:text="${run.status}">status</td>
+            <td th:text="${run.recordsParsed}">0</td>
+            <td th:text="${run.rowsOutReady + ' / ' + run.rowsOutAll}">0 / 0</td>
+            <td th:text="${run.startedAt}">time</td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="card">
+    <h2>Search Parts</h2>
+    <form method="get" action="/">
+        <input type="text" name="q" th:value="${query}" placeholder="brand, code, category"/>
+        <button type="submit">Search</button>
+    </form>
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Brand</th>
+            <th>Category</th>
+            <th>Score</th>
+            <th>Ready ML</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="part : ${parts}">
+            <td th:text="${part.id}">id</td>
+            <td th:text="${part.canonicalName}">name</td>
+            <td th:text="${part.brand}">brand</td>
+            <td th:text="${part.category}">category</td>
+            <td th:text="${#numbers.formatDecimal(part.globalConfidence, 1, 3)}">0.0</td>
+            <td th:text="${part.readyMl}">false</td>
+        </tr>
+        </tbody>
+    </table>
+    <div class="muted">API: /api/import, /api/parts, /api/parts/{id}, /api/parts/{id}/evidence, /api/metrics/latest</div>
+</div>
+</body>
+</html>

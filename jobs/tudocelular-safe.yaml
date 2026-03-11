@@ -1,0 +1,54 @@
+job:
+  name: tudocelular-safe
+  allowedDomains:
+    - tudocelular.com
+  request:
+    datasetName: tudocelular
+    terms: ["review", "ficha técnica", "especificações", "hands-on"]
+    seeds:
+      - "https://www.tudocelular.com/"
+    outputPath: "datasets/{dataset}-{version}.jsonl"
+    outputPathVersioned: true
+    sameHostOnly: true
+    useSitemaps: true
+    maxSitemapUrls: 50000
+    maxPages: 25000
+    maxPagesPerHost: 25000
+    maxBytesPerHost: 3000000000
+    maxDepth: 8
+    maxDepthPerHost: 8
+    delayMs: 700
+    maxBackoffMs: 180000
+    maxRetries: 3
+    retryFastDelayMs: 1200
+    retrySlowDelayMs: 7000
+    retryOnForbidden: false
+    progressLogEvery: 25
+    extractors: ["html-main"]
+    dropQueryParameters: true
+    allowedQueryParameters: ["id", "lang"]
+    allowedPathPrefixes: ["/celulares", "/review", "/noticias", "/compare"]
+    blockedPathPrefixes: ["/search", "/tag", "/tags", "/login", "/account", "/cookie", "/consent"]
+    blockedPathRegexes:
+      - ".*/page/[2-9][0-9]*(/.*)?$"
+      - ".*/(busca|search)/.*"
+    pathBucketLimits:
+      "/celulares": 12000
+      "/review": 8000
+      "/noticias": 5000
+      "/compare": 500
+    minChunkChars: 320
+    chunkSize: 900
+    chunkOverlap: 150
+    enforceQualityGate: true
+    minQualityScore: 0.38
+    persistState: true
+    stateDir: ".crawler-state/tudocelular"
+    resumeCrawl: true
+    frontierSnapshotEnabled: true
+    frontierSnapshotPath: ".crawler-state/tudocelular/frontier-state.json.gz"
+    frontierSnapshotEveryUrls: 100
+    frontierSnapshotEverySeconds: 30
+    storeRawPages: true
+    rawStorageDir: "raw-pages"
+    rawStorageCompress: true

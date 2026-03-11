@@ -1,0 +1,14 @@
+﻿{
+  "terms": ["sap", "commerce", "cloud", "hybris"],
+  "seeds": [
+    "https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/20125f0eca6340dba918bda360e3cdfa/280fc217b07d49c8b64cb4398ded3c7c.html"
+  ],
+  "maxPages": 5,
+  "maxDepth": 0,
+  "sameHostOnly": true,
+  "delayMs": 350,
+  "chunkSize": 1000,
+  "chunkOverlap": 150,
+  "minChunkChars": 50,
+  "outputPath": "saphelp-single.jsonl"
+}

@@ -1,0 +1,50 @@
+{
+  "datasetVersion" : 2,
+  "evaluatedExamples" : 60,
+  "goldenExamples" : 60,
+  "missingExamples" : 0,
+  "missingIds" : [ ],
+  "metrics" : {
+    "precisionBrand" : 0.9629629629629629,
+    "recallBrand" : 0.8666666666666667,
+    "f1Brand" : 0.912280701754386,
+    "falsePositiveRateBrand" : 0.03333333333333333,
+    "precisionYear" : 0.775,
+    "recallYear" : 1.0,
+    "f1Year" : 0.8732394366197184,
+    "precisionPart" : 0.7346938775510204,
+    "recallPart" : 1.0,
+    "f1Part" : 0.8470588235294119,
+    "accuracyContentType" : 1.0,
+    "coverage" : 1.0
+  },
+  "counters" : {
+    "brand" : {
+      "tp" : 26,
+      "fp" : 1,
+      "fn" : 4,
+      "tn" : 29,
+      "forbiddenHits" : 1
+    },
+    "year" : {
+      "tp" : 31,
+      "fp" : 9,
+      "fn" : 0,
+      "tn" : 20
+    },
+    "partKeyword" : {
+      "tp" : 36,
+      "fp" : 13,
+      "fn" : 0,
+      "tn" : 11
+    },
+    "contentType" : {
+      "correct" : 60,
+      "total" : 60
+    }
+  },
+  "timestamp" : "2026-02-25T19:01:13.355700100Z",
+  "pipelineConfigHash" : "c6789c77f9f924c73aa4980a6140f69f36a15f639767b070412949f255b928e7",
+  "datasetPath" : "datasets\\dataset-v0002.jsonl",
+  "goldenPath" : "datasets\\golden\\golden-set-v0001.jsonl"
+}

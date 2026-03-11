@@ -1,0 +1,10 @@
+{
+  "runId" : "73498b64-2d48-45f0-b9c4-8d5b291b7d47",
+  "generatedAt" : "2026-02-26T14:42:43.222279800Z",
+  "allOutputPath" : "datasets/smoke-product-local.product.all.jsonl",
+  "readyOutputPath" : "datasets/smoke-product-local.product.ready.marketplace-ml.jsonl",
+  "rowsAll" : 0,
+  "rowsReady" : 0,
+  "readyRate" : 0.0,
+  "samples" : [ ]
+}

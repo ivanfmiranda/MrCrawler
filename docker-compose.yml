@@ -1,0 +1,84 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: crawler
+      POSTGRES_USER: crawler
+      POSTGRES_PASSWORD: crawler
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  api:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      - postgres
+    environment:
+      SPRING_PROFILES_ACTIVE: safe-prod
+      SERVER_PORT: 8080
+      CRAWLER_WORKER_ROLE: api
+      CRAWLER_METADATA_ENABLED: "true"
+      CRAWLER_METADATA_JDBC_URL: jdbc:postgresql://postgres:5432/crawler
+      CRAWLER_METADATA_USERNAME: crawler
+      CRAWLER_METADATA_PASSWORD: crawler
+      CRAWLER_ACCESS_CONTROL_ENABLED: "true"
+      CRAWLER_ACCESS_CONTROL_ADMIN_TOKEN: change-me-admin-token
+      CRAWLER_PORTAL_ENABLED: "true"
+      CRAWLER_RAW_STORAGE_DIR: /data/raw-pages
+      CRAWLER_EXPORT_DIR: /data/exports
+    ports:
+      - "8080:8080"
+    volumes:
+      - crawler_data:/data
+
+  worker:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      - postgres
+    environment:
+      SPRING_PROFILES_ACTIVE: safe-prod
+      SERVER_PORT: 8081
+      CRAWLER_WORKER_ROLE: worker
+      CRAWLER_METADATA_ENABLED: "true"
+      CRAWLER_METADATA_JDBC_URL: jdbc:postgresql://postgres:5432/crawler
+      CRAWLER_METADATA_USERNAME: crawler
+      CRAWLER_METADATA_PASSWORD: crawler
+      CRAWLER_ACCESS_CONTROL_ENABLED: "true"
+      CRAWLER_ACCESS_CONTROL_ADMIN_TOKEN: change-me-admin-token
+      CRAWLER_RAW_STORAGE_DIR: /data/raw-pages
+      CRAWLER_EXPORT_DIR: /data/exports
+    ports:
+      - "8081:8081"
+    volumes:
+      - crawler_data:/data
+
+  prometheus:
+    image: prom/prometheus:v2.54.1
+    restart: unless-stopped
+    depends_on:
+      - api
+    volumes:
+      - ./ops/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./ops/prometheus-alerts.yml:/etc/prometheus/alerts.yml:ro
+    ports:
+      - "9090:9090"
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+
+  grafana:
+    image: grafana/grafana:11.2.2
+    restart: unless-stopped
+    depends_on:
+      - prometheus
+    ports:
+      - "3000:3000"
+
+volumes:
+  pgdata:
+  crawler_data:

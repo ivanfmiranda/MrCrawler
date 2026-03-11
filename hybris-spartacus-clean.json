@@ -1,0 +1,18 @@
+﻿{
+  "terms": ["spartacus","occ","endpoint","adapter","facade","interceptor","checkout","cart","auth","token","refresh","cms","smartedit"],
+  "seeds": [
+    "https://github.com/SAP/spartacus/tree/develop/docs",
+    "https://github.com/SAP/spartacus/blob/develop/README.md",
+    "https://github.com/SAP/spartacus/blob/develop/docs/architecture/architecture.md",
+    "https://github.com/SAP/spartacus/blob/develop/docs/connecting-to-commerce/occ.md"
+  ],
+  "maxPages": 200,
+  "maxDepth": 3,
+  "sameHostOnly": true,
+  "delayMs": 200,
+  "chunkSize": 1100,
+  "chunkOverlap": 150,
+  "minChunkChars": 200,
+  "allowedPathPrefixes": ["/SAP/spartacus/blob", "/SAP/spartacus/tree"],
+  "outputPath": "hybris-spartacus-clean.jsonl"
+}

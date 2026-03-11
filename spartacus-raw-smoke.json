@@ -1,0 +1,15 @@
+﻿{
+  "terms": ["spartacus","composable","storefront","commerce","occ","endpoint","adapter","checkout","cart","auth","token","cms"],
+  "seeds": [
+    "https://raw.githubusercontent.com/SAP/spartacus/develop/docs/README.md",
+    "https://raw.githubusercontent.com/SAP/spartacus/develop/README.md"
+  ],
+  "maxPages": 20,
+  "maxDepth": 1,
+  "sameHostOnly": true,
+  "delayMs": 150,
+  "chunkSize": 1100,
+  "chunkOverlap": 150,
+  "minChunkChars": 120,
+  "outputPath": "spartacus-raw-smoke.jsonl"
+}

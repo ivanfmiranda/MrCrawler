@@ -1,0 +1,53 @@
+{
+  "groups": [
+    {
+      "name": "catalog.import",
+      "type": "com.autocrawler.catalogconsumer.config.CatalogImportProperties",
+      "sourceType": "com.autocrawler.catalogconsumer.config.CatalogImportProperties"
+    },
+    {
+      "name": "catalog.llm",
+      "type": "com.autocrawler.catalogconsumer.config.CatalogLlmProperties",
+      "sourceType": "com.autocrawler.catalogconsumer.config.CatalogLlmProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "catalog.import.async-thread-pool-size",
+      "type": "java.lang.Integer",
+      "sourceType": "com.autocrawler.catalogconsumer.config.CatalogImportProperties",
+      "defaultValue": 2
+    },
+    {
+      "name": "catalog.import.exports-dir",
+      "type": "java.lang.String",
+      "sourceType": "com.autocrawler.catalogconsumer.config.CatalogImportProperties",
+      "defaultValue": "exports\/catalog-consumer"
+    },
+    {
+      "name": "catalog.import.persist-raw-records",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.autocrawler.catalogconsumer.config.CatalogImportProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "catalog.llm.budget-per-minute",
+      "type": "java.lang.Integer",
+      "sourceType": "com.autocrawler.catalogconsumer.config.CatalogLlmProperties",
+      "defaultValue": 25
+    },
+    {
+      "name": "catalog.llm.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.autocrawler.catalogconsumer.config.CatalogLlmProperties",
+      "defaultValue": false
+    },
+    {
+      "name": "catalog.llm.timeout-ms",
+      "type": "java.lang.Integer",
+      "sourceType": "com.autocrawler.catalogconsumer.config.CatalogLlmProperties",
+      "defaultValue": 3000
+    }
+  ],
+  "hints": []
+}

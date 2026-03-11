@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dataset Portal</title>
+    <style>
+        :root {
+            --bg: #f5f7fb;
+            --panel: #ffffff;
+            --ink: #111827;
+            --muted: #5b6475;
+            --line: #d9dfeb;
+            --brand: #0f766e;
+            --brand-2: #0a4f4a;
+            --warn: #9f1239;
+            --ok: #166534;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            color: var(--ink);
+            background:
+                radial-gradient(circle at 90% 10%, #c7f9e7 0%, transparent 35%),
+                radial-gradient(circle at 10% 90%, #cde7ff 0%, transparent 30%),
+                var(--bg);
+            font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+        }
+        .wrap {
+            max-width: 1100px;
+            margin: 24px auto;
+            padding: 0 16px 32px;
+        }
+        .hero {
+            background: linear-gradient(130deg, #0f766e 0%, #0a4f4a 100%);
+            border-radius: 14px;
+            color: #f5fffd;
+            padding: 20px 22px;
+            box-shadow: 0 10px 30px rgba(8, 64, 60, 0.2);
+        }
+        .hero h1 {
+            margin: 0 0 6px 0;
+            font-size: 1.5rem;
+        }
+        .hero p {
+            margin: 0;
+            opacity: 0.92;
+        }
+        .grid {
+            margin-top: 16px;
+            display: grid;
+            gap: 14px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+        .card {
+            background: var(--panel);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px;
+            box-shadow: 0 8px 22px rgba(40, 50, 70, 0.06);
+        }
+        .card h2 {
+            margin: 0 0 10px;
+            font-size: 1rem;
+        }
+        .row {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+        label {
+            font-size: 0.84rem;
+            color: var(--muted);
+            display: block;
+            margin-bottom: 4px;
+        }
+        input, select, button, textarea {
+            font: inherit;
+        }
+        input, select, textarea {
+            width: 100%;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 9px 10px;
+            background: #fff;
+        }
+        .col {
+            flex: 1 1 180px;
+        }
+        button {
+            border: 0;
+            border-radius: 8px;
+            padding: 9px 12px;
+            cursor: pointer;
+            background: var(--brand);
+            color: #fff;
+            font-weight: 600;
+        }
+        button.secondary {
+            background: #1f2937;
+        }
+        button.ghost {
+            background: #eef2f8;
+            color: #182031;
+        }
+        .muted {
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+        .status {
+            margin-top: 8px;
+            font-size: 0.88rem;
+            min-height: 1.2em;
+        }
+        .ok {
+            color: var(--ok);
+        }
+        .err {
+            color: var(--warn);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.84rem;
+        }
+        th, td {
+            border-bottom: 1px solid var(--line);
+            text-align: left;
+            padding: 7px 5px;
+            vertical-align: top;
+        }
+        th {
+            color: var(--muted);
+            font-weight: 600;
+        }
+        pre {
+            max-height: 240px;
+            overflow: auto;
+            background: #0b1220;
+            color: #dce6ff;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 0.78rem;
+        }
+        .hidden {
+            display: none;
+        }
+        .pill {
+            display: inline-block;
+            border-radius: 999px;
+            padding: 3px 8px;
+            font-size: 0.74rem;
+            background: #e2f6f3;
+            color: #0a4f4a;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <div class="hero">
+        <h1>Self-Service Dataset Portal</h1>
+        <p>Onboarding em 3 passos: criar key, testar search, gerar export.</p>
+    </div>
+
+    <div class="grid">
+        <section class="card">
+            <h2>1) Login por Magic Link</h2>
+            <div class="row">
+                <div class="col">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="voce@empresa.com" />
+                </div>
+                <div class="col" style="flex:0 0 auto;align-self:end;">
+                    <button id="requestLinkBtn">Request Link</button>
+                </div>
+            </div>
+            <div class="status" id="authStatus"></div>
+            <div class="row hidden" id="previewRow">
+                <div class="col">
+                    <label for="previewLink">Preview Link (dev)</label>
+                    <input id="previewLink" type="text" readonly />
+                </div>
+                <div class="col" style="flex:0 0 auto;align-self:end;">
+                    <button class="secondary" id="consumeBtn">Consume</button>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <label for="token">Token (opcional)</label>
+                    <input id="token" type="text" placeholder="ml_xxx" />
+                </div>
+                <div class="col" style="flex:0 0 auto;align-self:end;">
+                    <button class="ghost" id="meBtn">Check Session</button>
+                    <button class="ghost" id="logoutBtn">Logout</button>
+                </div>
+            </div>
+            <div class="muted">Status: <span id="sessionBadge">not-authenticated</span></div>
+        </section>
+
+        <section class="card hidden" id="usageCard">
+            <h2>Uso Hoje</h2>
+            <div id="usageBox" class="muted">Sem dados.</div>
+        </section>
+    </div>
+
+    <div class="grid hidden" id="portalGrid">
+        <section class="card">
+            <h2>2) API Keys</h2>
+            <div class="row">
+                <div class="col">
+                    <label for="keyName">Name</label>
+                    <input id="keyName" type="text" placeholder="main" />
+                </div>
+                <div class="col">
+                    <label for="keyPlan">Plan</label>
+                    <select id="keyPlan"></select>
+                </div>
+                <div class="col" style="flex:0 0 auto;align-self:end;">
+                    <button id="createKeyBtn">Create Key</button>
+                </div>
+            </div>
+            <div class="status" id="keyStatus"></div>
+            <pre id="issuedKey" class="hidden"></pre>
+            <div style="overflow:auto;max-height:280px;">
+                <table>
+                    <thead>
+                    <tr><th>Key</th><th>Plan</th><th>Status</th><th>Actions</th></tr>
+                    </thead>
+                    <tbody id="keysTbody"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Datasets + Playground</h2>
+            <div class="row">
+                <div class="col">
+                    <label for="datasetSel">Dataset</label>
+                    <select id="datasetSel"></select>
+                </div>
+                <div class="col">
+                    <label for="versionSel">Version</label>
+                    <select id="versionSel"></select>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <label for="searchQ">Search query</label>
+                    <input id="searchQ" type="text" placeholder="snapdragon 8 gen 2" />
+                </div>
+                <div class="col" style="flex:0 0 auto;align-self:end;">
+                    <button id="searchBtn">Run Search</button>
+                </div>
+            </div>
+            <div class="status" id="searchStatus"></div>
+            <pre id="searchResults">[]</pre>
+        </section>
+    </div>
+
+    <div class="grid hidden" id="exportGrid">
+        <section class="card">
+            <h2>3) Exports</h2>
+            <div class="row">
+                <div class="col">
+                    <label for="exportKeyId">Key Id</label>
+                    <input id="exportKeyId" type="text" placeholder="copie da tabela de keys" />
+                </div>
+                <div class="col">
+                    <label for="exportFormat">Format</label>
+                    <select id="exportFormat">
+                        <option value="jsonl">jsonl</option>
+                        <option value="parquet">parquet</option>
+                    </select>
+                </div>
+                <div class="col" style="flex:0 0 auto;align-self:end;">
+                    <button id="requestExportBtn">Request Export</button>
+                </div>
+            </div>
+            <div class="status" id="exportStatus"></div>
+            <div style="overflow:auto;max-height:320px;">
+                <table>
+                    <thead>
+                    <tr><th>ID</th><th>Dataset</th><th>Status</th><th>Download</th></tr>
+                    </thead>
+                    <tbody id="exportsTbody"></tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <div class="grid hidden" id="adminGrid">
+        <section class="card">
+            <h2>Admin Ops (RBAC)</h2>
+            <div class="row">
+                <div class="col" style="flex:0 0 auto;align-self:end;">
+                    <button class="secondary" id="adminRefreshBtn">Refresh Admin Data</button>
+                </div>
+            </div>
+            <div class="status" id="adminStatus"></div>
+            <pre id="adminSummaryBox">{}</pre>
+            <pre id="adminRunsBox">[]</pre>
+            <pre id="adminDeadLetterBox">[]</pre>
+        </section>
+    </div>
+</div>
+
+<script>
+    const state = {
+        owner: "",
+        datasets: [],
+        csrfToken: "",
+        role: "",
+        tenantId: "",
+        globalAdmin: false
+    };
+
+    const authStatus = document.getElementById("authStatus");
+    const keyStatus = document.getElementById("keyStatus");
+    const searchStatus = document.getElementById("searchStatus");
+    const exportStatus = document.getElementById("exportStatus");
+    const adminStatus = document.getElementById("adminStatus");
+
+    async function api(url, options = {}) {
+        const method = (options.method || "GET").toUpperCase();
+        const headers = {"Content-Type": "application/json", ...(options.headers || {})};
+        if (method !== "GET" && method !== "HEAD" && state.csrfToken) {
+            headers["X-CSRF-Token"] = state.csrfToken;
+        }
+        const response = await fetch(url, {
+            credentials: "include",
+            headers,
+            ...options
+        });
+        const contentType = response.headers.get("content-type") || "";
+        const body = contentType.includes("application/json") ? await response.json() : await response.text();
+        if (!response.ok) {
+            const message = (body && body.error) ? body.error : `HTTP ${response.status}`;
+            throw new Error(message);
+        }
+        return body;
+    }
+
+    function status(el, msg, ok = true) {
+        el.textContent = msg || "";
+        el.className = `status ${ok ? "ok" : "err"}`;
+    }
+
+    function setAuthenticated(session) {
+        const authenticated = !!(session && session.authenticated);
+        const role = authenticated ? (session.role || "") : "";
+        const tenantId = authenticated ? (session.tenantId || "") : "";
+        const globalAdmin = authenticated ? !!session.globalAdmin : false;
+        document.getElementById("sessionBadge").textContent = authenticated
+            ? `${session.owner} | role=${role || "tenant_user"}${tenantId ? " | tenant=" + tenantId : ""} | ${session.sessionExpiresAt}`
+            : "not-authenticated";
+        document.getElementById("portalGrid").classList.toggle("hidden", !authenticated);
+        document.getElementById("exportGrid").classList.toggle("hidden", !authenticated);
+        document.getElementById("usageCard").classList.toggle("hidden", !authenticated);
+        document.getElementById("adminGrid").classList.toggle("hidden", !(authenticated && (globalAdmin || role === "global_admin" || role === "tenant_admin")));
+        state.owner = authenticated ? session.owner : "";
+        state.csrfToken = authenticated ? (session.csrfToken || "") : "";
+        state.role = role;
+        state.tenantId = tenantId;
+        state.globalAdmin = globalAdmin;
+    }
+
+    async function loadSession() {
+        try {
+            const me = await api("/portal/me");
+            setAuthenticated(me);
+            status(authStatus, "Authenticated.", true);
+            await loadPortalData();
+        } catch (e) {
+            setAuthenticated(null);
+            status(authStatus, e.message, false);
+        }
+    }
+
+    async function requestLink() {
+        const email = document.getElementById("email").value.trim();
+        try {
+            const out = await api("/portal/auth/request-link", {
+                method: "POST",
+                body: JSON.stringify({email})
+            });
+            status(authStatus, `Magic link sent (${out.delivery}).`, true);
+            if (out.previewLink) {
+                document.getElementById("previewLink").value = out.previewLink;
+                document.getElementById("token").value = (out.previewLink.split("token=")[1] || "").trim();
+                document.getElementById("previewRow").classList.remove("hidden");
+            }
+        } catch (e) {
+            status(authStatus, e.message, false);
+        }
+    }
+
+    async function consumeLink() {
+        const token = document.getElementById("token").value.trim();
+        if (!token) {
+            status(authStatus, "Token is required.", false);
+            return;
+        }
+        try {
+            const session = await api("/portal/auth/consume", {
+                method: "POST",
+                body: JSON.stringify({token})
+            });
+            setAuthenticated(session);
+            status(authStatus, "Session created.", true);
+            await loadPortalData();
+        } catch (e) {
+            status(authStatus, e.message, false);
+        }
+    }
+
+    async function logout() {
+        try {
+            await api("/portal/auth/logout", {method: "POST"});
+        } finally {
+            setAuthenticated(null);
+            status(authStatus, "Logged out.", true);
+        }
+    }
+
+    async function loadPlans() {
+        const plans = await api("/portal/plans");
+        const select = document.getElementById("keyPlan");
+        select.innerHTML = "";
+        plans.forEach(p => {
+            const opt = document.createElement("option");
+            opt.value = p.planId;
+            opt.textContent = `${p.displayName} (${p.planId})`;
+            select.appendChild(opt);
+        });
+    }
+
+    async function loadUsage() {
+        const usage = await api("/portal/usage/today");
+        document.getElementById("usageBox").innerHTML = `
+            <span class="pill">${usage.usageDate}</span><br/>
+            requests: <strong>${usage.totalRequests}</strong><br/>
+            bytes out: <strong>${usage.totalBytesOut}</strong><br/>
+            exports: <strong>${usage.totalExportRequests}</strong>
+        `;
+    }
+
+    async function loadKeys() {
+        const keys = await api("/portal/keys");
+        const tbody = document.getElementById("keysTbody");
+        tbody.innerHTML = "";
+        keys.forEach(k => {
+            const tr = document.createElement("tr");
+            tr.innerHTML = `
+                <td><code>${k.keyId}</code><br/><span class="muted">${k.keyPrefix}</span></td>
+                <td>${k.plan}</td>
+                <td>${k.enabled ? "enabled" : "revoked"}</td>
+                <td>
+                    <button class="ghost" data-act="rotate" data-id="${k.keyId}">Rotate</button>
+                    <button class="ghost" data-act="revoke" data-id="${k.keyId}">Revoke</button>
+                </td>`;
+            tbody.appendChild(tr);
+        });
+        tbody.querySelectorAll("button[data-act]").forEach(btn => {
+            btn.addEventListener("click", async () => {
+                const keyId = btn.getAttribute("data-id");
+                const action = btn.getAttribute("data-act");
+                try {
+                    if (action === "rotate") {
+                        const out = await api(`/portal/keys/${keyId}/rotate`, {method: "POST"});
+                        const issued = document.getElementById("issuedKey");
+                        issued.textContent = JSON.stringify(out, null, 2);
+                        issued.classList.remove("hidden");
+                        status(keyStatus, "Key rotated.", true);
+                    } else {
+                        await api(`/portal/keys/${keyId}/revoke`, {method: "POST"});
+                        status(keyStatus, "Key revoked.", true);
+                    }
+                    await loadKeys();
+                } catch (e) {
+                    status(keyStatus, e.message, false);
+                }
+            });
+        });
+    }
+
+    async function createKey() {
+        const payload = {
+            name: document.getElementById("keyName").value.trim(),
+            plan: document.getElementById("keyPlan").value
+        };
+        try {
+            const out = await api("/portal/keys", {
+                method: "POST",
+                body: JSON.stringify(payload)
+            });
+            const issued = document.getElementById("issuedKey");
+            issued.textContent = JSON.stringify(out, null, 2);
+            issued.classList.remove("hidden");
+            status(keyStatus, "Key created.", true);
+            document.getElementById("exportKeyId").value = out.keyId;
+            await loadKeys();
+            await loadUsage();
+        } catch (e) {
+            status(keyStatus, e.message, false);
+        }
+    }
+
+    async function loadDatasets() {
+        const datasets = await api("/portal/datasets");
+        state.datasets = datasets;
+        const sel = document.getElementById("datasetSel");
+        sel.innerHTML = "";
+        datasets.forEach(d => {
+            const opt = document.createElement("option");
+            opt.value = d.datasetName;
+            opt.textContent = `${d.datasetName} (${d.visibility || "public"})`;
+            sel.appendChild(opt);
+        });
+        if (datasets.length > 0) {
+            await loadVersions(datasets[0].datasetName);
+        } else {
+            document.getElementById("versionSel").innerHTML = "";
+        }
+    }
+
+    async function loadVersions(datasetName) {
+        if (!datasetName) return;
+        const versions = await api(`/portal/datasets/${encodeURIComponent(datasetName)}/versions`);
+        const sel = document.getElementById("versionSel");
+        sel.innerHTML = "";
+        versions.forEach(v => {
+            const opt = document.createElement("option");
+            opt.value = v.datasetVersion;
+            opt.textContent = `v${v.datasetVersion} (${v.publishStatus || "draft"})`;
+            sel.appendChild(opt);
+        });
+    }
+
+    async function runSearch() {
+        const dataset = document.getElementById("datasetSel").value;
+        const version = document.getElementById("versionSel").value;
+        const q = document.getElementById("searchQ").value.trim();
+        if (!dataset || !version) {
+            status(searchStatus, "Select dataset/version first.", false);
+            return;
+        }
+        try {
+            const out = await api(`/portal/datasets/${encodeURIComponent(dataset)}/versions/${version}/search?q=${encodeURIComponent(q)}&limit=20&offset=0`);
+            document.getElementById("searchResults").textContent = JSON.stringify(out, null, 2);
+            status(searchStatus, `Found ${out.length} hits.`, true);
+            await loadUsage();
+        } catch (e) {
+            status(searchStatus, e.message, false);
+        }
+    }
+
+    async function requestExport() {
+        const keyId = document.getElementById("exportKeyId").value.trim();
+        const datasetName = document.getElementById("datasetSel").value;
+        const datasetVersion = parseInt(document.getElementById("versionSel").value, 10);
+        const format = document.getElementById("exportFormat").value;
+        if (!keyId || !datasetName || !datasetVersion) {
+            status(exportStatus, "Key, dataset and version are required.", false);
+            return;
+        }
+        try {
+            const out = await api("/portal/exports", {
+                method: "POST",
+                body: JSON.stringify({keyId, datasetName, datasetVersion, format})
+            });
+            status(exportStatus, `Export ${out.status} (${out.exportId}).`, true);
+            await loadExports();
+            await loadUsage();
+        } catch (e) {
+            status(exportStatus, e.message, false);
+        }
+    }
+
+    async function loadExports() {
+        const jobs = await api("/portal/exports?limit=50");
+        const tbody = document.getElementById("exportsTbody");
+        tbody.innerHTML = "";
+        jobs.forEach(j => {
+            const download = j.downloadUrl ? `<a href="${j.downloadUrl}" target="_blank" rel="noopener">download</a>` : "-";
+            const tr = document.createElement("tr");
+            tr.innerHTML = `<td><code>${j.exportId}</code></td><td>${j.datasetName} v${j.datasetVersion}</td><td>${j.status}</td><td>${download}</td>`;
+            tbody.appendChild(tr);
+        });
+    }
+
+    async function loadAdminData() {
+        if (!(state.globalAdmin || state.role === "global_admin" || state.role === "tenant_admin")) {
+            return;
+        }
+        try {
+            const [summary, runs, dlq] = await Promise.all([
+                api("/portal/admin/summary"),
+                api("/portal/admin/runs?limit=50"),
+                api("/portal/admin/queue/dead-letter?limit=50")
+            ]);
+            document.getElementById("adminSummaryBox").textContent = JSON.stringify(summary, null, 2);
+            document.getElementById("adminRunsBox").textContent = JSON.stringify(runs, null, 2);
+            document.getElementById("adminDeadLetterBox").textContent = JSON.stringify(dlq, null, 2);
+            status(adminStatus, "Admin data loaded.", true);
+        } catch (e) {
+            status(adminStatus, e.message, false);
+        }
+    }
+
+    async function loadPortalData() {
+        await Promise.all([loadPlans(), loadUsage(), loadKeys(), loadDatasets(), loadExports()]);
+        await loadAdminData();
+    }
+
+    document.getElementById("requestLinkBtn").addEventListener("click", requestLink);
+    document.getElementById("consumeBtn").addEventListener("click", consumeLink);
+    document.getElementById("meBtn").addEventListener("click", loadSession);
+    document.getElementById("logoutBtn").addEventListener("click", logout);
+    document.getElementById("createKeyBtn").addEventListener("click", createKey);
+    document.getElementById("searchBtn").addEventListener("click", runSearch);
+    document.getElementById("requestExportBtn").addEventListener("click", requestExport);
+    document.getElementById("datasetSel").addEventListener("change", e => loadVersions(e.target.value));
+    document.getElementById("adminRefreshBtn").addEventListener("click", loadAdminData);
+
+    loadSession();
+
+    const urlToken = new URLSearchParams(window.location.search).get("token");
+    if (urlToken) {
+        document.getElementById("token").value = urlToken;
+    }
+</script>
+</body>
+</html>

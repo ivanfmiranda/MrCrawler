@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Start Crawl</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #eef1f5; }
+        .hac-nav { min-height: 100vh; background: #2f3b52; color: #fff; }
+        .hac-nav a { color: #dce3ef; text-decoration: none; display: block; padding: .55rem .75rem; border-radius: .25rem; }
+        .hac-nav a:hover { background: #3a4863; color: #fff; }
+        .panel { background: #fff; border: 1px solid #d8dee8; border-radius: .25rem; }
+    </style>
+</head>
+<body>
+<div class="container-fluid">
+    <div class="row">
+        <aside class="col-12 col-md-2 p-3 hac-nav">
+            <h6 class="text-uppercase">HAC Lite</h6>
+            <a th:href="@{/admin}">Dashboard</a>
+            <a th:href="@{/admin/runs}">Runs</a>
+            <a th:href="@{/admin/crawl}">Start Crawl</a>
+            <a th:href="@{/admin/datasets}">Datasets</a>
+        </aside>
+        <main class="col-12 col-md-10 p-3">
+            <h4 class="mb-3">Start Crawl</h4>
+            <div th:replace="~{admin/fragments/instance-banner :: content}"></div>
+            <div th:if="${error}" class="alert alert-danger py-2" th:text="${error}">Erro ao iniciar crawl.</div>
+            <div th:if="${message}"
+                 class="alert py-2"
+                 th:classappend="${messageType == 'success'} ? 'alert-success' : (${messageType == 'warning'} ? 'alert-warning' : 'alert-info')"
+                 th:text="${message}">Mensagem.</div>
+
+            <div class="panel p-3 mb-3">
+                <form class="row g-2 align-items-end" method="get" th:action="@{/admin/crawl}">
+                    <div class="col-12 col-lg-8">
+                        <label class="form-label">Saved Configurations</label>
+                        <select class="form-select form-select-sm" name="configId">
+                            <option value="">Select a saved config...</option>
+                            <option th:each="c : ${crawlConfigs}"
+                                    th:value="${c.configId}"
+                                    th:selected="${selectedConfigId == c.configId}"
+                                    th:text="${c.label()}">preset</option>
+                        </select>
+                    </div>
+                    <div class="col-12 col-lg-2">
+                        <button type="submit" class="btn btn-outline-primary btn-sm w-100">Load Config</button>
+                    </div>
+                    <div class="col-12 col-lg-2">
+                        <a class="btn btn-outline-secondary btn-sm w-100" th:href="@{/admin/crawl}">Reset</a>
+                    </div>
+                </form>
+            </div>
+
+            <div class="panel p-3">
+                <form th:action="@{/admin/crawl}" method="post" th:object="${form}">
+                    <div class="row g-3">
+                        <div class="col-12 col-lg-8">
+                            <label class="form-label">Save Current Config As</label>
+                            <input class="form-control form-control-sm" type="text" name="configName"
+                                   th:value="${configName}"
+                                   placeholder="ex: autopecas-fast-discover">
+                        </div>
+                        <div class="col-12 col-lg-4 d-flex align-items-end">
+                            <button type="submit"
+                                    class="btn btn-outline-success btn-sm w-100"
+                                    th:formaction="@{/admin/crawl/configs/save}"
+                                    formnovalidate>
+                                Save Config
+                            </button>
+                        </div>
+                        <div class="col-12 col-lg-6">
+                            <label class="form-label">Dataset Name</label>
+                            <input class="form-control form-control-sm" th:field="*{datasetName}">
+                        </div>
+                        <div class="col-12 col-lg-6">
+                            <label class="form-label">Dataset Owner</label>
+                            <input class="form-control form-control-sm" th:field="*{datasetOwner}">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Terms (comma/newline)</label>
+                            <textarea class="form-control form-control-sm" rows="4" th:field="*{terms}" required></textarea>
+                        </div>
+                        <div class="col-12 col-lg-4 form-check">
+                            <input class="form-check-input" type="checkbox" th:field="*{includeTermBank}">
+                            <label class="form-check-label">includeTermBank</label>
+                        </div>
+                        <div class="col-12" th:if="${termBankTerms != null and !#lists.isEmpty(termBankTerms)}">
+                            <label class="form-label">Accumulated Terms Bank</label>
+                            <textarea class="form-control form-control-sm" rows="4" readonly
+                                      th:text="${#strings.listJoin(termBankTerms, '\n')}"></textarea>
+                            <div class="form-text">Termos acumulados do request e dos gates de produto.</div>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Seeds (one per line)</label>
+                            <textarea class="form-control form-control-sm" rows="6" th:field="*{seeds}" required
+                                      placeholder="https://www.exemplo.com"></textarea>
+                            <div class="form-text">Sem seed valida a run nao inicia.</div>
+                        </div>
+                        <div class="col-12 col-lg-4">
+                            <label class="form-label">maxPages</label>
+                            <input class="form-control form-control-sm" type="number" min="1" th:field="*{maxPages}">
+                        </div>
+                        <div class="col-12 col-lg-4">
+                            <label class="form-label">maxDepth</label>
+                            <input class="form-control form-control-sm" type="number" min="0" th:field="*{maxDepth}">
+                        </div>
+                        <div class="col-12 col-lg-4">
+                            <label class="form-label">delayMs</label>
+                            <input class="form-control form-control-sm" type="number" min="0" th:field="*{delayMs}">
+                        </div>
+                        <div class="col-12 col-lg-4">
+                            <label class="form-label">maxRetries</label>
+                            <input class="form-control form-control-sm" type="number" min="0" th:field="*{maxRetries}">
+                        </div>
+                        <div class="col-12 col-lg-4">
+                            <label class="form-label">crawlMode</label>
+                            <select class="form-select form-select-sm" th:field="*{crawlMode}">
+                                <option value="DISCOVER">DISCOVER (Chunk)</option>
+                                <option value="PRODUCT_DETAIL">PRODUCT_DETAIL (Discover + Detail)</option>
+                            </select>
+                        </div>
+                        <div class="col-12 col-lg-4">
+                            <label class="form-label">maxProductCandidates</label>
+                            <input class="form-control form-control-sm" type="number" min="1" th:field="*{maxProductCandidates}">
+                        </div>
+                        <div class="col-12 col-lg-4">
+                            <label class="form-label">maxProductDetails</label>
+                            <input class="form-control form-control-sm" type="number" min="1" th:field="*{maxProductDetails}">
+                        </div>
+                        <div class="col-12 col-lg-8">
+                            <label class="form-label">Extractors</label>
+                            <input class="form-control form-control-sm" th:field="*{extractors}" placeholder="plain-text, html-main">
+                        </div>
+                        <div class="col-12 col-lg-6">
+                            <label class="form-label">crawlProfile</label>
+                            <input class="form-control form-control-sm" th:field="*{crawlProfile}" placeholder="default">
+                        </div>
+                        <div class="col-12 col-lg-6">
+                            <label class="form-label">target</label>
+                            <input class="form-control form-control-sm" th:field="*{target}" placeholder="generic">
+                        </div>
+                        <div class="col-12 col-lg-6">
+                            <label class="form-label">datasetKey (optional)</label>
+                            <input class="form-control form-control-sm" th:field="*{datasetKey}" placeholder="dataset:profile:target:mode">
+                        </div>
+                        <div class="col-12 col-lg-6">
+                            <label class="form-label">stateNamespaceMode</label>
+                            <select class="form-select form-select-sm" th:field="*{stateNamespaceMode}">
+                                <option value="DATASET">DATASET</option>
+                                <option value="SEED_HASH">SEED_HASH</option>
+                                <option value="EPHEMERAL">EPHEMERAL</option>
+                            </select>
+                        </div>
+                        <div class="col-12 col-lg-8">
+                            <label class="form-label">stateDir (advanced)</label>
+                            <input class="form-control form-control-sm" th:field="*{stateDir}" placeholder=".crawler-state/datasets/my-dataset-key">
+                        </div>
+                        <div class="col-12 col-lg-2 form-check">
+                            <input class="form-check-input" type="checkbox" th:field="*{persistState}">
+                            <label class="form-check-label">persistState</label>
+                        </div>
+                        <div class="col-12 col-lg-2 form-check">
+                            <input class="form-check-input" type="checkbox" th:field="*{resumeCrawl}">
+                            <label class="form-check-label">resumeCrawl</label>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Allowed Path Prefixes</label>
+                            <textarea class="form-control form-control-sm" rows="3" th:field="*{allowedPathPrefixes}"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Blocked Path Prefixes</label>
+                            <textarea class="form-control form-control-sm" rows="3" th:field="*{blockedPathPrefixes}"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Output Path</label>
+                            <input class="form-control form-control-sm" th:field="*{outputPath}">
+                        </div>
+                        <div class="col-12 col-lg-4 form-check">
+                            <input class="form-check-input" type="checkbox" th:field="*{sameHostOnly}">
+                            <label class="form-check-label">sameHostOnly</label>
+                        </div>
+                        <div class="col-12 col-lg-4 form-check">
+                            <input class="form-check-input" type="checkbox" th:field="*{useSitemaps}">
+                            <label class="form-check-label">useSitemaps</label>
+                        </div>
+                        <div class="col-12 col-lg-4 form-check">
+                            <input class="form-check-input" type="checkbox" th:field="*{enforceQualityGate}">
+                            <label class="form-check-label">enforceQualityGate</label>
+                        </div>
+                    </div>
+                    <div class="mt-3">
+                        <button type="submit" class="btn btn-primary btn-sm">Start Crawl (Async)</button>
+                        <a class="btn btn-outline-secondary btn-sm" th:href="@{/admin/runs}">Back to Runs</a>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+</div>
+</body>
+</html>

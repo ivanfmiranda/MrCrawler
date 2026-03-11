@@ -1,0 +1,10 @@
+{
+  "runId" : "5af72876-5a32-4afc-8964-77d05d0880bb",
+  "generatedAt" : "2026-02-26T22:30:03.095625500Z",
+  "allOutputPath" : "datasets/dataset-version-v0001.product.all.jsonl",
+  "readyOutputPath" : "datasets/dataset-version-v0001.product.ready.marketplace-ml.jsonl",
+  "rowsAll" : 0,
+  "rowsReady" : 0,
+  "readyRate" : 0.0,
+  "samples" : [ ]
+}

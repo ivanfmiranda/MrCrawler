@@ -1,0 +1,77 @@
+{
+  "generatedAt" : "2026-02-26T00:48:48.845853900Z",
+  "inputPath" : "datasets\\specblock-smoke.jsonl",
+  "totalLines" : 3,
+  "parsedLines" : 3,
+  "invalidLines" : 0,
+  "uniqueUrls" : 3,
+  "chunkLength" : {
+    "max" : 289,
+    "min" : 43,
+    "avg" : 161.33333333333334
+  },
+  "chunkLengthDistribution" : {
+    "0-119" : 1,
+    "120-239" : 1,
+    "240-399" : 1,
+    "400-799" : 0,
+    "800-1199" : 0,
+    "1200+" : 0
+  },
+  "topFieldsPresent" : {
+    "chunk" : 3,
+    "datasetVersion" : 3,
+    "id" : 3,
+    "terms" : 3,
+    "title" : 3,
+    "url" : 3
+  },
+  "topTerms" : {
+    "amortecedor" : 1,
+    "filtro" : 1,
+    "freio" : 1,
+    "pastilha" : 1
+  },
+  "topTokens" : {
+    "div" : 2,
+    "peso" : 2,
+    "section" : 2,
+    "table" : 2,
+    "123456789012" : 1,
+    "15x7x6" : 1,
+    "7894900011517" : 1,
+    "850" : 1,
+    "a2058850123" : 1,
+    "abc-1234" : 1,
+    "altura" : 1,
+    "caracteristicas" : 1,
+    "class" : 1,
+    "com" : 1,
+    "comprimento" : 1,
+    "ean" : 1,
+    "envio" : 1,
+    "filtro" : 1,
+    "garantia" : 1,
+    "gtin" : 1,
+    "largura" : 1,
+    "medidas" : 1,
+    "oem" : 1,
+    "premium" : 1,
+    "rapido" : 1,
+    "referencia" : 1,
+    "specifications" : 1
+  },
+  "suspicious" : {
+    "byReason" : {
+      "very_short" : 1
+    },
+    "chunks" : 1,
+    "rate" : 0.3333333333333333,
+    "samples" : [ {
+      "preview" : "Filtro premium com envio rápido e garantia.",
+      "url" : "https://example.com/p3",
+      "reasons" : [ "very_short" ]
+    } ]
+  },
+  "invalidSamples" : [ ]
+}

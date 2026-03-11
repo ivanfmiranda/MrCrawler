@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dataset Catalog</title>
+    <style>
+        :root {
+            --bg: #eef3f8;
+            --ink: #102132;
+            --line: #d2deea;
+            --panel: #ffffff;
+            --accent: #0f4c81;
+            --accent-2: #0b3458;
+            --muted: #4b5f73;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            color: var(--ink);
+            background:
+                radial-gradient(circle at 15% 15%, #d6ecff 0%, transparent 28%),
+                radial-gradient(circle at 85% 5%, #d8f7ef 0%, transparent 22%),
+                var(--bg);
+            font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+        }
+        .wrap {
+            max-width: 1100px;
+            margin: 26px auto;
+            padding: 0 16px 28px;
+        }
+        .hero {
+            background: linear-gradient(140deg, var(--accent) 0%, var(--accent-2) 100%);
+            color: #f6fbff;
+            border-radius: 14px;
+            padding: 20px;
+            box-shadow: 0 16px 28px rgba(9, 40, 70, 0.2);
+        }
+        .hero h1 { margin: 0 0 8px; font-size: 1.6rem; }
+        .hero p { margin: 0; opacity: 0.9; }
+        .toolbar {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 14px;
+        }
+        input, button {
+            font: inherit;
+            border-radius: 8px;
+        }
+        input {
+            border: 1px solid var(--line);
+            padding: 9px 10px;
+            min-width: 260px;
+            background: #fff;
+        }
+        button {
+            border: 0;
+            padding: 9px 12px;
+            color: #fff;
+            background: var(--accent);
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .grid {
+            margin-top: 16px;
+            display: grid;
+            gap: 12px;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+        }
+        .card {
+            border: 1px solid var(--line);
+            background: var(--panel);
+            border-radius: 12px;
+            padding: 12px;
+            box-shadow: 0 8px 20px rgba(20, 30, 50, 0.08);
+        }
+        .card h2 {
+            margin: 0 0 8px;
+            font-size: 1.02rem;
+        }
+        .muted { color: var(--muted); font-size: 0.86rem; }
+        .row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px 12px;
+            margin: 8px 0;
+            font-size: 0.85rem;
+        }
+        .tag {
+            display: inline-block;
+            border-radius: 999px;
+            padding: 3px 8px;
+            background: #e4f0fb;
+            color: #103961;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-right: 6px;
+        }
+        .detail {
+            margin-top: 18px;
+            border: 1px solid var(--line);
+            background: #fff;
+            border-radius: 12px;
+            padding: 12px;
+        }
+        pre {
+            background: #0b1727;
+            color: #dce8ff;
+            border-radius: 8px;
+            padding: 10px;
+            max-height: 260px;
+            overflow: auto;
+            font-size: 0.78rem;
+        }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <section class="hero">
+        <h1>Public Dataset Catalog</h1>
+        <p>Source, license, freshness, quality and changelog in one place.</p>
+        <div class="toolbar">
+            <input id="search" type="text" placeholder="Filter by dataset name or domain" />
+            <button id="reloadBtn">Reload</button>
+        </div>
+    </section>
+
+    <section id="cards" class="grid"></section>
+    <section class="detail">
+        <h2 id="detailTitle">Select a dataset card</h2>
+        <pre id="detailJson">{}</pre>
+    </section>
+</div>
+<script>
+    const state = { cards: [] };
+
+    async function fetchJson(url) {
+        const response = await fetch(url, { headers: { "Accept": "application/json" } });
+        const body = await response.json();
+        if (!response.ok) {
+            throw new Error(body.error || `HTTP ${response.status}`);
+        }
+        return body;
+    }
+
+    function renderCards() {
+        const search = (document.getElementById("search").value || "").trim().toLowerCase();
+        const root = document.getElementById("cards");
+        root.innerHTML = "";
+        const filtered = state.cards.filter(c => {
+            const haystack = `${c.datasetName} ${c.domain || ""}`.toLowerCase();
+            return !search || haystack.includes(search);
+        });
+        filtered.forEach(card => {
+            const el = document.createElement("article");
+            el.className = "card";
+            el.innerHTML = `
+                <h2>${card.datasetName}</h2>
+                <div class="muted">${card.description || "No description."}</div>
+                <div style="margin-top:8px;">
+                    <span class="tag">${card.visibility || "private"}</span>
+                    <span class="tag">${card.license || "unspecified"}</span>
+                </div>
+                <div class="row">
+                    <div><strong>Domain</strong><br/>${card.domain || "-"}</div>
+                    <div><strong>Freshness</strong><br/>${card.freshness || "-"}</div>
+                    <div><strong>Latest</strong><br/>v${card.latestPublishedVersion || card.latestVersion || 0}</div>
+                    <div><strong>Quality</strong><br/>${card.qualityScore == null ? "-" : Number(card.qualityScore).toFixed(3)}</div>
+                </div>
+                <button data-name="${card.datasetName}">Open Detail</button>
+            `;
+            root.appendChild(el);
+        });
+        root.querySelectorAll("button[data-name]").forEach(btn => {
+            btn.addEventListener("click", () => openDetail(btn.getAttribute("data-name")));
+        });
+    }
+
+    async function openDetail(name) {
+        const detail = await fetchJson(`/catalog/datasets/${encodeURIComponent(name)}?sampleLimit=10`);
+        document.getElementById("detailTitle").textContent = `Detail: ${name}`;
+        document.getElementById("detailJson").textContent = JSON.stringify(detail, null, 2);
+    }
+
+    async function reload() {
+        state.cards = await fetchJson("/catalog/datasets?limit=100");
+        renderCards();
+    }
+
+    document.getElementById("reloadBtn").addEventListener("click", reload);
+    document.getElementById("search").addEventListener("input", renderCards);
+    reload();
+</script>
+</body>
+</html>

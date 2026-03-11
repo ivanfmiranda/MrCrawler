@@ -1,0 +1,1091 @@
+{
+  "runId" : "a0d10625-3a8e-4374-bc0d-9ed90af891e3",
+  "generatedAt" : "2026-03-02T03:26:05.157765500Z",
+  "allOutputPath" : "datasets/golive-latest-v0003.product.all.jsonl",
+  "readyOutputPath" : "datasets/golive-latest-v0003.product.ready.marketplace-ml.jsonl",
+  "rowsAll" : 150,
+  "rowsReady" : 0,
+  "readyRate" : 0.0,
+  "gateTerms" : [ "ac compressor honda civic", "airbag volante", "alternador automotivo", "amortecedor dianteiro", "amortecedor honda civic", "amortecedor lancer", "amortecedor traseiro", "atuador embreagem", "automotive part number oem", "autoparts", "autopecas", "bandeja suspensao", "barra axial direcao", "barra estabilizadora", "bateria automotiva", "bico injetor", "bico injetor honda fit", "bico injetor lancer", "bieleta estabilizadora", "bobina de ignicao", "bobina ignicao honda civic", "bobina ignicao lancer", "bomba d agua automotiva", "bomba d'agua automotiva", "bomba de combustivel", "bosch brake pads", "botao vidro eletrico", "brake pad honda civic", "brake pad kit", "brake pad mitsubishi lancer", "bucha bandeja", "cabo freio mao", "caixa direcao eletrica", "caixa direcao hidraulica", "camera re automotiva", "capo automotivo", "car ac compressor", "car radiator assembly", "car shock absorber", "carter motor", "central airbag", "central multimidia android", "chicote eletrico motor", "cilindro mestre freio", "code", "codigo", "compressor ar condicionado automotivo", "compressor ar honda hrv", "compressor ar lancer", "condensador ar condicionado", "control arm mitsubishi asx", "control arm suspension", "correia dentada", "coxim amortecedor", "coxim cambio", "cubo roda", "denso ignition coil", "disco embreagem", "disco freio honda crv", "disco freio pajero", "disco freio solido", "disco freio ventilado", "ean", "eletroventilador automotivo", "emblema carro", "engine ignition coil", "evaporador ar condicionado", "farol honda civic g10", "farol lancer", "farol led automotivo", "filtro cabine", "fluido freio dot4", "forro porta automotivo", "fuel injector honda fit", "fuel injector oem", "fusivel automotivo", "grade frontal", "honda city 2015 pecas", "honda city 2020 pecas", "honda city pecas", "honda civic 2014 pecas", "honda civic 2017 pecas", "honda civic eg pecas", "honda civic ek pecas", "honda civic fc pecas", "honda civic fd pecas", "honda civic fk pecas", "honda civic g10 pecas", "honda civic g9 pecas", "honda civic pecas", "honda crv 2012 pecas", "honda crv 2015 pecas", "honda crv 2018 pecas", "honda crv pecas", "honda crv rd1 pecas", "honda crv rd5 pecas", "honda crv re pecas", "honda crv rm pecas", "honda crv rw pecas", "honda fit 2013 pecas", "honda fit 2015 pecas", "honda fit 2018 pecas", "honda fit gd pecas", "honda fit ge pecas", "honda fit gp pecas", "honda fit pecas", "honda hr v pecas", "honda hr-v pecas", "honda hrv 2016 pecas", "honda hrv 2020 pecas", "honda wr v pecas", "honda wr-v pecas", "ignition coil honda civic", "interruptor luz freio", "junta cabecote", "junta homocinetica", "kit amortecedor", "kit correia dentada", "kit embreagem", "kit embreagem honda city", "kit embreagem l200 triton", "kit freio completo", "kit junta motor", "kit reparo pinca freio", "kit suspensao dianteira", "kit suspensao traseira", "lanterna traseira", "lona freio", "macaneta porta automotiva", "mangueira radiador", "maquina vidro eletrico", "mitsubishi 4b11 pecas", "mitsubishi 4d56 pecas", "mitsubishi 4g63 pecas", "mitsubishi 4g93 pecas", "mitsubishi 6b31 pecas", "mitsubishi airtrek pecas", "mitsubishi asx 2014 pecas", "mitsubishi asx 2018 pecas", "mitsubishi asx ga pecas", "mitsubishi asx pecas", "mitsubishi eclipse cross pecas", "mitsubishi evo x pecas", "mitsubishi galant pecas", "mitsubishi l200 pecas", "mitsubishi l200 sport pecas", "mitsubishi l200 triton pecas", "mitsubishi lancer 2012 pecas", "mitsubishi lancer 2015 pecas", "mitsubishi lancer cx pecas", "mitsubishi lancer cy pecas", "mitsubishi lancer cz pecas", "mitsubishi lancer evolution pecas", "mitsubishi lancer gt pecas", "mitsubishi lancer hl pecas", "mitsubishi lancer pecas", "mitsubishi outlander 2014 pecas", "mitsubishi outlander 2016 pecas", "mitsubishi outlander gf pecas", "mitsubishi outlander pecas", "mitsubishi pajero dakar pecas", "mitsubishi pajero full pecas", "mitsubishi pajero tr4 pecas", "mitsubishi pajero v93 pecas", "mitsubishi pajero v97 pecas", "modulo injecao eletronica", "mola suspensao", "moldura farol", "motor partida", "ngk spark plug", "oleo transmissao automatica", "painel instrumento tft", "para lama automotivo", "para-lama automotivo", "parachoque dianteiro", "parachoque traseiro", "part number", "pastilha freio dianteira", "pastilha freio honda civic", "pastilha freio lancer", "pastilha freio traseira", "pinca freio", "pivo suspensao", "plato embreagem", "radiador automotivo", "radiator honda crv", "rele automotivo", "reservatorio expansao radiador", "retentor comando valvula", "retentor virabrequim", "retrovisor asx", "retrovisor eletrico", "retrovisor honda hrv", "rolamento roda", "semi eixo homocinetica", "sensor abs asx", "sensor abs honda civic", "sensor abs roda", "sensor estacionamento", "sensor fase", "sensor maf", "sensor map", "sensor pressao pneu tpms", "sensor rotacao", "sensor temperatura motor", "servo freio hidrovacuo", "shock absorber honda civic", "shock absorber mitsubishi lancer", "skf wheel bearing kit", "sku", "spoiler automotivo", "tambor freio", "tensor correia dentada", "terminal direcao", "timing belt kit", "trw suspension parts", "valvula expansao ar condicionado", "valvula termostatica", "vela de ignicao", "ventoinha radiador", "volante automotivo", "wheel hub assembly", "wheel hub mitsubishi lancer", "compressor", "honda", "civic", "airbag", "volante", "alternador", "automotivo", "amortecedor", "dianteiro", "lancer", "traseiro", "atuador", "embreagem", "automotive", "part", "number", "oem", "bandeja", "suspensao", "barra", "axial", "direcao", "estabilizadora", "bateria", "automotiva", "bico", "injetor", "fit", "bieleta", "bobina", "ignicao", "bomba", "agua", "combustivel", "bosch", "brake", "pads", "botao", "vidro", "eletrico", "pad", "kit", "mitsubishi", "bucha", "cabo", "freio", "mao", "caixa", "eletrica", "hidraulica", "camera", "capo", "car", "radiator", "assembly", "shock", "absorber", "carter", "motor", "central", "multimidia", "android", "chicote", "cilindro", "mestre", "condicionado", "hrv", "condensador", "control", "arm", "asx", "suspension", "correia", "dentada", "coxim", "cambio", "cubo", "roda", "denso", "ignition", "coil", "disco", "crv", "pajero", "solido", "ventilado", "eletroventilador", "emblema", "carro", "engine", "evaporador", "farol", "g10", "led", "filtro", "cabine", "fluido", "dot4", "forro", "porta", "fuel", "injector", "fusivel", "grade", "frontal", "city", "2015", "pecas", "2020", "2014", "2017", "2012", "2018", "rd1", "rd5", "2013", "2016", "interruptor", "luz", "junta", "cabecote", "homocinetica", "l200", "triton", "completo", "reparo", "pinca", "dianteira", "traseira", "lanterna", "lona", "macaneta", "mangueira", "radiador", "maquina", "4b11", "4d56", "4g63", "4g93", "6b31", "airtrek", "eclipse", "cross", "evo", "galant", "sport", "evolution", "outlander", "dakar", "full", "tr4", "v93", "v97", "modulo", "injecao", "eletronica", "mola", "moldura", "partida", "ngk", "spark", "plug", "oleo", "transmissao", "automatica", "painel", "instrumento", "tft", "para", "lama", "parachoque", "pastilha", "pivo", "plato", "rele", "reservatorio", "expansao", "retentor", "comando", "valvula", "virabrequim", "retrovisor", "rolamento", "semi", "eixo", "sensor", "abs", "estacionamento", "fase", "maf", "map", "pressao", "pneu", "tpms", "rotacao", "temperatura", "servo", "hidrovacuo", "skf", "wheel", "bearing", "spoiler", "tambor", "tensor", "terminal", "timing", "belt", "trw", "parts", "termostatica", "vela", "ventoinha", "hub", "0limpar", "159519estoque", "auto", "originais", "1860a793", "78827w040p", "l20097", "pronta", "entrega", "1540a390", "3501a107", "7812a292", "1465a528", "1555a391", "1718a026", "1822a068", "2701a144", "8631a908", "1028a076", "4140a144", "7222a750", "722b400xb", "1555a189", "4800a074", "7222b131xd", "7801a752", "020121l5p", "020201f2", "020201g5p", "7405a075zz", "8619a118", "enviamos", "todo", "brasil", "tem", "aqui", "1800a388", "6971a177ha", "8000a103", "voce", "encontra", "144875estoque", "acabamento", "direito", "mn133150", "detalhes", "201estoque", "6400c961", "6400c962", "6400c963", "friso", "117891estoque", "malas", "esquerdo", "2003", "2008", "mr456101", "acendedor", "incluido", "120529estoque", "012210", "118055estoque", "espelho", "interno", "teto", "161669estoque", "5370a072", "parabarro", "2007", "118049estoque", "tampa", "portinhola", "tanque", "contem", "alguns", "arranhoes", "118275estoque", "cinto", "120753estoque", "7222a537", "7222a538", "esquerda", "2011", "121271estoque", "3815a215", "131763estoque", "furos", "aro", "2223estoque", "8720a146", "alto", "falante", "original", "produto", "com", "103171estoque", "defletor", "diesel", "mr404894", "mr497044", "2755estoque", "167451estoque", "1760a549", "8100c752", "8301d067", "3101estoque", "direita", "portas", "2001", "mr39111", "168601estoque", "1997", "152693estoque", "jogo", "1933estoque", "111719estoque", "cobertura", "entrada", "outdoor", "2002", "mr109226", "1025a332", "1130a228", "128755estoque", "8600a523", "chave", "seta", "132849estoque", "5725a033", "8301c347", "8608a221", "ralliart", "162757estoque", "lado", "1998", "114861estoque", "tela", "radio", "141701estoque", "8060a053zz", "superior", "125979estoque", "2920a103", "6410b223bb", "7405a057", "cinza", "167475estoque", "7813a019", "7813a218", "suporte", "115967estoque", "cano", "119121estoque", "3715a645", "3715a646", "homocin", "tica", "4237estoque", "difusor", "mr402451", "2927estoque", "placa", "gls", "109903estoque", "7230b190xa", "8301c138", "8301c944", "166003estoque", "586004f310", "b86314f000", "hyundai", "lameiro", "2019", "74485", "t7t", "119619estoque", "722b399xb", "8608a319", "choque", "1005b034", "1005b210", "1005c290", "123457estoque", "166049estoque", "avulsa", "166055estoque", "104159estoque", "kia", "velocimetro", "sorento", "116017estoque", "parafusos", "140903estoque", "coluna", "lateral", "mr616970", "8457estoque", "apoio", "braco", "136261estoque", "5902a017", "borracha", "140947estoque", "ligacao", "mr481402", "117235estoque", "cigarros", "mr456367", "140983estoque", "mr500176", "8103estoque", "8602a006", "8602a045", "piloto", "leia", "descricao", "139977estoque", "6430a269xa", "mr404898", "117267estoque", "7632a107", "117327estoque", "abertura", "139983estoque", "mn133749", "139575estoque", "140997estoque", "mr548035", "106765estoque", "5837a009", "6410c443", "7230a455xb", "7450a771", "8002a203xa", "cromado", "120061estoque", "mala", "mr391266", "121517estoque", "mn117239", "prata", "118947estoque", "alargador", "mr478781", "118801estoque", "banco", "164935estoque", "119183estoque", "mr39110", "116861estoque", "1800a117", "trecos", "inclui", "isqueiro", "xr444915", "121713estoque", "118759estoque", "gasolina", "124181estoque", "preto", "124015estoque", "aplique", "mr47857", "111807estoque", "mn117292", "126183estoque", "paralama", "126189estoque", "167701estoque", "alma", "123563estoque", "166885estoque", "6102a887", "2006", "124177estoque", "preta", "124081estoque", "mr311071", "124083estoque", "mr3911553", "141239estoque", "guia", "mr380602", "167171estoque", "167173estoque", "2001a", "125599estoque", "163451estoque", "118807estoque", "167813estoque", "mr500911", "117611estoque", "reserv", "torio", "126331estoque", "1770a198", "cavalete", "mr450555", "124809estoque", "134103estoque", "pinhao", "cardan", "140335estoque", "139769estoque", "20mr657140", "trilho", "mr657140", "105049estoque", "nx700b", "clarion", "100853estoque", "encosto", "cabe", "sogra", "139789estoque", "7801a493", "7841a011", "quente", "evaporadora", "mr500698", "119201estoque", "leo", "mr404903", "139413estoque", "mr527711", "131717estoque", "131725estoque", "131745estoque", "140781estoque", "5837a005", "5837a006", "5839a024", "estepe", "140855estoque", "mr500878", "140727estoque", "parafuso", "aerofolio", "sem", "141027estoque", "trava", "mr532556", "123915estoque", "capa", "1999", "123647estoque", "119463estoque", "2000", "124037estoque", "119317estoque", "dire", "hidr", "ulica", "141465estoque", "mr625220", "106339estoque", "12calota", "calota", "116867estoque", "116031estoque", "12interiorbot", "8614a247", "bot", "pisca", "alerta", "mr117578", "113361estoque", "117637estoque", "112963estoque", "111713estoque", "6410c444", "2005", "113073estoque", "119001estoque", "mr955425", "164787estoque", "127467estoque", "12porta", "azul", "128045estoque", "103947estoque", "2010", "mr250080", "104653estoque", "139677estoque", "mr420316", "103287estoque", "assoalho", "126241estoque", "2009", "125165estoque", "churrasqueira", "mr339277", "116299estoque", "2004", "como", "nas", "fotos", "116295estoque", "alca", "166061estoque", "126311estoque", "bolsa", "ferramentas", "126191estoque", "igni", "125759estoque", "ca330013", "125755estoque", "116539estoque", "ponta", "gp32455", "116525estoque", "116919estoque", "amassados", "mr498869", "103039estoque", "par", "interna", "mr380389", "mr380390", "102175estoque", "6405a078", "pato", "diant", "esq", "ca510425", "10005estoque", "mr414690", "147697estoque", "1052a470", "1052a471", "injetora", "zexel" ],
+  "samples" : [ {
+    "id" : "prod_1d5976b781a23f3b2d12ab01",
+    "url" : "https://www.fullautoparts.com.br/pecas-pajero-tr4/sensor-abs-traseiro-pajero-tr4io-0214",
+    "title" : "Sensor ABS Traseiro Pajero TR4/IO 02/14",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_f8cd6121ac31b4d08f123cbf",
+    "url" : "https://www.fullautoparts.com.br/pecas-da-mitsubishi-airtrek",
+    "title" : "Peças da Mitsubishi Airtrek - Full Auto Parts - Peças Originais!",
+    "brand" : "",
+    "qualityScore" : 0.36,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 0,
+    "evidenceCount" : 4
+  }, {
+    "id" : "prod_ff55644c7185def407ec032e",
+    "url" : "https://www.fullautoparts.com.br/pecas-de-pajero-sport",
+    "title" : "Motor da Pajero Sport",
+    "brand" : "",
+    "qualityScore" : 0.36,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 0,
+    "evidenceCount" : 4
+  }, {
+    "id" : "prod_c3eeb41580aae18042d384da",
+    "url" : "https://www.fullautoparts.com.br/pecas-l200",
+    "title" : "Peças L200 - Full Auto Parts - Peças Originais pronta entrega!",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_962a5744c494d36adba2d05e",
+    "url" : "https://www.fullautoparts.com.br/pecas-l200-triton",
+    "title" : "Peças L200 Triton - Full Auto Parts - Peças Originais pronta entrega!",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_d472dee6cbdb0029f0771639",
+    "url" : "https://www.fullautoparts.com.br/pecas-mitsubishi-asx",
+    "title" : "Peças Mitsubishi asx - Full Auto Parts - Peças Originais pronta entrega!",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 6,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_a1cd0831d6912e94045cd791",
+    "url" : "https://www.fullautoparts.com.br/pecas-outlander",
+    "title" : "Peças Outlander - Full Auto Parts - Peças Originais pronta entrega!",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 6,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_e6d6c5e4ff8cd240749308ab",
+    "url" : "https://www.fullautoparts.com.br/pecas-pajero-dakar",
+    "title" : "Peças Mitsubishi Pajero - Full Auto Parts - Peças Originais pronta entrega!",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 6,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_4811c5d324056e7bafe18e00",
+    "url" : "https://www.fullautoparts.com.br/pecas-pajero-full",
+    "title" : "Peças Pajero Full - Pronta Entrega - Enviamos para todo Brasil",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_f08451caed431e12511cfa15",
+    "url" : "https://www.fullautoparts.com.br/pecas-pajero-tr4",
+    "title" : "Peças Pajero TR4 - Full Auto Parts - Peças Originais, só tem aqui!",
+    "brand" : "",
+    "qualityScore" : 0.36,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 0,
+    "evidenceCount" : 5
+  }, {
+    "id" : "prod_87344af89c3987403d4ca472",
+    "url" : "https://www.fullautoparts.com.br/pecas-para-mitsubishi-lancer",
+    "title" : "pe�as para mitsubishi lancer - Full Auto Parts - Pe�as Originais!",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_0e3fbafe6b1fa3fe69c31eb8",
+    "url" : "https://www.fullautoparts.com.br/pecas-para-pajero",
+    "title" : "Peças Para Pajero - Full Auto Parts - Peças Originais, você encontra aqui!",
+    "brand" : "",
+    "qualityScore" : 0.36,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 0,
+    "evidenceCount" : 4
+  }, {
+    "id" : "prod_72c257c250c88277915e993a",
+    "url" : "https://www.fullautoparts.com.br/acabamento-dianteiro-direito-airtrek-0108-mn133150-detalhes",
+    "title" : "Acabamento Dianteiro Direito Airtrek 01/08 MN133150 Detalhes",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_bb7aac0b7846add6914851a5",
+    "url" : "https://www.fullautoparts.com.br/acabamento-friso-grade-frontal-mitsubishi-asx-6400c961",
+    "title" : "Acabamento Friso Grade Frontal ASX 10/16 6400C961 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 12
+  }, {
+    "id" : "prod_a11157168fbbc8989b9352a0",
+    "url" : "https://www.fullautoparts.com.br/airtrek/interior/acabamento/forro-do-porta-malas-traseiro-esquerdo-airtrek-20032008-mr456101-detalhes-acendedor-incluido",
+    "title" : "Forro Do Porta Malas Traseiro Esquerdo Airtrek 2003/2008 MR456101 Detalhes:[Acendedor Incluido]",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_274d05616242714152d6dc46",
+    "url" : "https://www.fullautoparts.com.br/airtrek/interior/acabamento/retrovisor-dianteiro-esquerdo-airtrek-20032008-012210-detalhes",
+    "title" : "Retrovisor Dianteiro Esquerdo Airtrek 2003/2008 012210 Detalhes",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_1f4e3e1aaeac2b8eb5726438",
+    "url" : "https://www.fullautoparts.com.br/airtrek/interior/espelho-retrovisor-interno-teto-airtrek-20032008-detalhes",
+    "title" : "Espelho Retrovisor Interno Teto Airtrek 2003/2008 [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_0c5b8ca9fafa3eff0c47e22e",
+    "url" : "https://www.fullautoparts.com.br/airtrek/lataria/exterior/parabarro-dianteiro-direito-airtrek-2007-detalhes",
+    "title" : "Parabarro Dianteiro Direito Airtrek 2007 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 11
+  }, {
+    "id" : "prod_906269f779c560a217e091cd",
+    "url" : "https://www.fullautoparts.com.br/airtrek/lataria/exterior/tampa-portinhola-tanque-de-combustivel-airtrek-20032008-detalhes-contem-alguns-arranhoes",
+    "title" : "Tampa Portinhola Tanque De Combustivel Airtrek 2003/2008 Detalhes:[Contem Alguns Arranhoes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_353df3a015626548b984c795",
+    "url" : "https://www.fullautoparts.com.br/airtrek/mecanica/suspensao-e-direcao/cinto-traseiro-esquerdo-airtrek-20032008-detalhes",
+    "title" : "Cinto Traseiro Esquerdo Airtrek 2003/2008 [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_02b819698cebb95c493dd9cb",
+    "url" : "https://www.fullautoparts.com.br/asx/interior/acabamento/forro-de-porta-traseira-esquerda-asx-20112015-7222a537-detalhes",
+    "title" : "Forro De Porta Traseira Esquerda Asx 2011/2015 7222A537 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 11
+  }, {
+    "id" : "prod_7355b9970fcd123dfe7ee7c9",
+    "url" : "https://www.fullautoparts.com.br/asx/mecanica/suspensao-e-direcao/homocinetica-dianteira-esquerda-asx-20112015-detalhes-",
+    "title" : "Homocinetica Dianteira Esquerda ASX 2011/2015 [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_8746f289bcbb58b7568ff243",
+    "url" : "https://www.fullautoparts.com.br/asx/roda-5-furos-aro-17-mitsubishi-asx-detalhes-131763",
+    "title" : "Roda 5 Furos Aro 17 Mitsubishi ASX (detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_21dfaa32fac2861bd553f249",
+    "url" : "https://www.fullautoparts.com.br/auto-falante-porta-pajero-full-original",
+    "title" : "Alto Falante Porta Pajero Full Original (produto com detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_0bcfcb34c797070e890fc25d",
+    "url" : "https://www.fullautoparts.com.br/defletor-ventoinha-full-diesel-mr404894-mr497044-detalhes",
+    "title" : "Defletor Ventoinha Full Diesel MR404894 MR497044 DETALHES",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_c42fde286e56c736801737fd",
+    "url" : "https://www.fullautoparts.com.br/defletor-ventoinha-pajero-full-diesel-01-19-mr404894-detalhes",
+    "title" : "Defletor Ventoinha Pajero Full Diesel 01/07 - MR404894 (DETALHES)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_8b8a87e232213865085c01e8",
+    "url" : "https://www.fullautoparts.com.br/eclipse/interior/acabamento/farol-dianteiro-l-e-eclipse-cross-1819-8301d067-detalhes",
+    "title" : "Farol Dianteiro L.E Eclipse Cross 18/19 8301D067 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_a0cc77d052e5b6cd40b505fe",
+    "url" : "https://www.fullautoparts.com.br/forro-porta-dianteira-pajero-full-2-portas-2001-ha-2007",
+    "title" : "Forro Porta Dianteira Direita Pajero Full 3 Portas 2001/2007 MR39111 [Detalhes]",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_d13cf876b8618fb2c3aac0f4",
+    "url" : "https://www.fullautoparts.com.br/galant/lataria/parachoque/parachoque-traseiro-galant-v6-2-5-1997-detalhes",
+    "title" : "Parachoque Traseiro Galant V6 2.5 1997 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_e7b2009190dd339b6f804e99",
+    "url" : "https://www.fullautoparts.com.br/jogo-4-rodas-6-furos-aro-16-pajero-full-0107-detalhes",
+    "title" : "Jogo Roda 6 Furos Aro 16 Pajero Full 01/07 (detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_d5455c05cc9ff5c0b61014b2",
+    "url" : "https://www.fullautoparts.com.br/jogo-rodas-pajero-full-2008-aro-17",
+    "title" : "Roda Aro 17 6 Furos Pajero Full 01/07 Detalhes",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_a8626b9c4068c27eb712722a",
+    "url" : "https://www.fullautoparts.com.br/l-200-outdoor-gls-hpe/lataria/exterior/cobertura-entrada-de-ar-frontal-l200-outdoor-20022008-mr109226-detalhes",
+    "title" : "Cobertura Entrada De Ar Frontal L200 Outdoor 2002/2008 MR109226 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_f8107624e837c22e674c40df",
+    "url" : "https://www.fullautoparts.com.br/l-200/interruptor-coluna-de-direcao-l-200-20032018-8600a523-detalhes",
+    "title" : "Chave Seta L200 Triton Sport 17/22 8600A523 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 12
+  }, {
+    "id" : "prod_e0e8ca7f8a81a7ff30ec1bbc",
+    "url" : "https://www.fullautoparts.com.br/lancer-evolution-ralliart/farol-dianteiro-esquerdo-lancer-ralliart-1112-8301c347",
+    "title" : "Farol Dianteiro Esquerdo Lancer Ralliart 11/12 (Detalhes) 8301C347",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 12
+  }, {
+    "id" : "prod_3ec1a41539b9227f41d67b22",
+    "url" : "https://www.fullautoparts.com.br/lancer/eletrica/farois/farol-dianteiro-lado-esquerdo-lancer-1998-detalhes",
+    "title" : "Farol Dianteiro Lado Esquerdo Lancer 1998 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 11
+  }, {
+    "id" : "prod_a508ec58c388d40b1f6a9e67",
+    "url" : "https://www.fullautoparts.com.br/lancer/eletrica/som-automotivo/tela-central-radio-multimidia-lancer-2011-2014",
+    "title" : "Tela Central Radio Multimidia Lancer 2011/ 2014",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_b12b1bae8ec36d60734b0fd0",
+    "url" : "https://www.fullautoparts.com.br/lancer/lataria/parachoque/moldura-acabamento-superior-painel-lancer-1218-8060a053zz-detalhes",
+    "title" : "Moldura Acabamento Superior Painel Lancer 12/18 8060A053ZZ (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_1663034921270d06d5620324",
+    "url" : "https://www.fullautoparts.com.br/lancer/lataria/tetos/teto-mitsubishi-lancer-20122018-detalhes",
+    "title" : "Teto Cinza Lancer 12/18 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 13
+  }, {
+    "id" : "prod_4dc17199657fd6016e643574",
+    "url" : "https://www.fullautoparts.com.br/lancer/mecanica/motor/suporte-condensador-ac-lancer-1218-detalhes",
+    "title" : "Suporte Condensador A/C Lancer 12/18 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 13
+  }, {
+    "id" : "prod_71639c3740c51d1362def32b",
+    "url" : "https://www.fullautoparts.com.br/lancer/mecanica/suspensao-e-direcao/cano-oleo-entrada-caixa-de-direcao-lancer-20082018",
+    "title" : "Cano Óleo Entrada Caixa De Direção Lancer 2008/2018",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_1cf8224fc6a0fcd002602e01",
+    "url" : "https://www.fullautoparts.com.br/lancer/mecanica/suspensao-e-direcao/semi-eixo-homocinetica-dianteira-esquerda-lancer-20112016-detalhes",
+    "title" : "Semi-Eixo Homocin�tica Dianteira Esquerda Lancer 2011/2016 3715A645 [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_cb32d007de6afe12cf734092",
+    "url" : "https://www.fullautoparts.com.br/moldura-difusor-de-ar-esquerdo-mitsubishi-pajero-full-03-07",
+    "title" : "Moldura Difusor Ar Lado Esquerdo Pajero Full 01/07 MR402451 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_83b6d3c4f654ae7c909425c2",
+    "url" : "https://www.fullautoparts.com.br/moldura-luz-placa-pajero-gls-b-99",
+    "title" : "Moldura Luz Placa Pajero Gls-b 99 (Com detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_5e224b5b27c815beccd742f4",
+    "url" : "https://www.fullautoparts.com.br/outlander-new-outlander/eletrica/farois/farol-dianteiro-esquerdo-pajero-full-08-18",
+    "title" : "Farol Dianteiro Direito Pajero Full 08/20 8301C138 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 12
+  }, {
+    "id" : "prod_5b888caf14dee257b9caba7e",
+    "url" : "https://www.fullautoparts.com.br/outlander-new-outlander/interior/acabamento/lameiro-traseiro-l-e-hyundai-hr-2019-74485-t7t-detalhes",
+    "title" : "Lameiro Traseiro L.E Hyundai Hr 2019 74485-T7t (Detalhes)",
+    "brand" : "HYUNDAI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 12
+  }, {
+    "id" : "prod_4ba566ed57ef24e5d04c7ea4",
+    "url" : "https://www.fullautoparts.com.br/outlander-new-outlander/lataria/parachoque/para-choque-dianteiro-outlander-20162019-detalhes",
+    "title" : "Para-Choque Traseiro Outlander 2016/2019 [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_2f1abb675227434949e4d31d",
+    "url" : "https://www.fullautoparts.com.br/outlander-new-outlander/mecanica/motor/cabecote-traseiro-outlander-20072020",
+    "title" : "Cabeçote Traseiro Outlander 2007/2020",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_097f420b8de86df3faa4ebfe",
+    "url" : "https://www.fullautoparts.com.br/outlander-new-outlander/mecanica/rodas/roda-avulsa-aro-18-outlander-20072019-detalhes",
+    "title" : "Roda Avulsa Aro 18 Outlander 2007/2019 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_ddd0f16a653c86d04ba1c504",
+    "url" : "https://www.fullautoparts.com.br/outlander-new-outlander/mecanica/rodas/roda-avulsa-aro-18-outlander-20072019-detalhes-166055",
+    "title" : "Roda Avulsa Aro 18 Outlander 2007/2019 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_50faea9cd7b075f427bd98c0",
+    "url" : "https://www.fullautoparts.com.br/outros-veiculos/painel-de-instrumento-velocimetro-kia-sorento-04-09-detalhes",
+    "title" : "Painel De Instrumento Velocímetro Kia Sorento 04 / 09 DETALHES",
+    "brand" : "KIA",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_912a7d3c07253c9072f7ed1c",
+    "url" : "https://www.fullautoparts.com.br/pajero-dakar/mecanica/rodas/cubo-de-roda-com-rolamento-l200-triton-pajero-dakar-20072020-detalhes-nao-contem-parafusos",
+    "title" : "Cubo de Roda L200 Triton /Pajero Dakar 2007/2020[Detalhes: [N�o Contem Parafusos]",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_cc684e56c75abdb72e5d53c3",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/acabamento-coluna-lateral-lado-esquerdo-pajero-full-0107-mr616970-detalhes",
+    "title" : "Acabamento Coluna Lateral Lado Esquerdo Pajero Full 01/07 MR616970 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_fada0f2bb795b52fc447f57d",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/apoio-de-braco-com-porta-objetos-e-acendedor-pajero-full-3-portas",
+    "title" : "Apoio de Braço Pajero Full 2001/2007 [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_96c2f9034a476be403f68c25",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/borracha-capo-pajero-full-0820-5902a017",
+    "title" : "Borracha Capô Pajero Full 08/20 5902A017 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 11
+  }, {
+    "id" : "prod_557330ff3b5baf4a2144a1e6",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/cano-ligacao-filtro-ar-pajero-full-3-8-v6-0107-mr481402-detalhes",
+    "title" : "Cano Ligação Filtro Ar Pajero Full 3.8 V6 01/07 MR481402 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_e2632f2856de0f4bbba846e9",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/chicote-acendedor-cigarros-mitsubishi-pajero-full-mr456367",
+    "title" : "Chicote Acendedor Cigarros Pajero Full 2001/2018 MR456367 [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_ba917dce300cb94dd9a275f4",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/comando-ac-traseiro-pajero-full-0107-mr500176-detalhes",
+    "title" : "Comando A/C Traseiro Pajero Full 01/07 MR500176 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_34b7c0f74b070a0b32a534e5",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/comando-do-piloto-botao-volante-pajero-full-8602a006",
+    "title" : "Comando Piloto Botão Volante Pajero Full 8602a006 Com detalhes - leia descrição",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 11
+  }, {
+    "id" : "prod_f7f4296564e4d669c379695a",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/defletor-radiador-pajero-full-0107-mr993038-detalhes",
+    "title" : "Defletor Radiador Pajero Full 3.8 V6 08/20 MR404898 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_d7dfedeae584951ea0984396",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/eletrica/retrovisores/pe-retrovisor-esquerdo-pajero-full-20082012-detalhes-com-suporte-7632a107",
+    "title" : "Pé Retrovisor Esquerdo Pajero Full 2008/2012 Detalhes:[Com Suporte] 7632A107",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_d6cdf4dcc84fb441899ff356",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/eletrica/sensores/sensor-abertura-porta-pajero-full-20012018-detalhes-nao-contem-acabamento",
+    "title" : "Sensor Abertura Porta Pajero Full 2001/2018 Detalhes:[N�o Contem Acabamento]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_d9b9f1a9618f3e6793839b12",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/farol-esquerdo-pajero-full-0107-mn133749",
+    "title" : "Farol Esquerdo Pajero Full 01/07 MN133749 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_6a49367296ab750b0bd558c2",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/farol-lado-direito-pajero-full-0107-8301c944",
+    "title" : "Farol Lado Direito Pajero Full 01/07 8301C944 (detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_15a464b34c00f88d080f9604",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/farol-lado-esquerdo-pajero-full-0107-mr548035-detalhes",
+    "title" : "Farol Lado Esquerdo Pajero Full 01/07 MR548035 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_c3e3ba6062e89e1243efb006",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/friso-cromado-lateral-esquerdo-grade-pajero-full-7450a771",
+    "title" : "Friso Cromado Lateral Esquerdo Grade Pajero Full 7450a771",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 7,
+    "evidenceCount" : 11
+  }, {
+    "id" : "prod_a82d7fe3329786d2d88ea9b3",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/interior/acabamento/acabamento-porta-mala-traseiro-direito-pajero-full-20082018-mr391266-detalhes",
+    "title" : "Acabamento Porta Mala Traseiro Direito Pajero Full 2008/2018 MR391266 [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_a52ab5fe3a22d8a7f6058d60",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/interior/acabamento/friso-acabamento-tampa-traseiro-esquerdo-pajero-full-20012007-mn117239-detalhes-prata",
+    "title" : "Friso Acabamento Tampa Traseiro Esquerdo Pajero Full 2001/2007 MN117239 Detalhes [Prata]",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_8789ea4e426100eecfb2b735",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/interior/acabamento/friso-alargador-traseiro-esquerdo-pajero-full-20012003-mr478781-detalhes",
+    "title" : "Friso Alargador Traseiro Esquerdo Pajero Full 2001/2007 MR478781 [Detalhes]",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_4c24d974a1db91869f054df4",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/interior/bancos/banco-dianteiro-esquerdo-pajero-full-20012007-detalhes",
+    "title" : "Banco Dianteiro Esquerdo Pajero Full 2001/2007 [Detalhes]",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_5b56b35350f91fbe3e12ac3d",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/interior/bancos/banco-traseiro-direito-pajero-full-20012007-detalhes",
+    "title" : "Banco Traseiro Direito Pajero Full 2001/2007 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_712b169d8379a5a065c77220",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/interior/forros/forro-porta-dianteira-esquerda-pajero-full-3-portas-20012007-mr39110-detalhes",
+    "title" : "Forro Porta Dianteira Esquerda Pajero Full 3 Portas 2001/2007 MR39110 [Detalhes]",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_d4bf6ce9e5321d640e4a461b",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/interior/porta-trecos-pajero-full-20012020-detalhes-inclui-acendedor-de-isqueiro-xr444915",
+    "title" : "Porta Trecos Pajero Full 2001/2020 Detalhes:[Inclui Acendedor De Isqueiro] XR444915",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_30e348423b368275c8c72442",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/interior/porta-trecos-pajero-full-3-8-20012020-detalhes-xr444915",
+    "title" : "Porta Trecos Pajero Full 3.8 2001/2020 [Detalhes] XR444915",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_07930799e396142e833dda51",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/interior/tampas/tampa-do-tanque-de-gasolina-pajero-full-20012007-detalhes",
+    "title" : "Tampa Do Tanque De Gasolina Pajero Full 2001/2007 [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_8c073dbbfd9f9c072ea5a57d",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/capo-pajero-full-20012007-preto-detalhes",
+    "title" : "Capo Pajero Full 2001/2007 [Preto] [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_e8d746f9e8977c1d31bdd608",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/exterior/moldura-aplique-porta-dianteira-direita-pajero-full-20012007-mr47857-detalhes-preto",
+    "title" : "Moldura Aplique Porta Dianteira Direita Pajero Full 2001/2007 MR47857 [Detalhes] Preto",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_e2614774a2f5db92a3289695",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/exterior/moldura-aplique-porta-traseira-esquerda-pajero-full-20012007-preto-mn117291",
+    "title" : "Moldura Aplique Porta Traseira Direita Pajero Full 2001/2007 Preto MN117292 [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_620dce7c0d78f01f726ca5e4",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/exterior/paralama-dianteiro-direito-pajero-full-20012007-preto-detalhes",
+    "title" : "Paralama Dianteiro Direito Pajero Full 2001/2007 [Preto] [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_02e6be3ecc555cde13c953f0",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/exterior/paralama-dianteiro-esquerdo-pajero-full-20012007-preto-detalhes",
+    "title" : "Paralama Dianteiro Esquerdo Pajero Full 2001/2007 [Preto] [Detalhes]",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_14d49424e502dbf231ed6776",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/parachoque/alma-parachoque-dianteiro-pajero-full-0107-detalhes",
+    "title" : "Alma Parachoque Dianteiro Pajero Full 01/07 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_edb2a0f600c1796e9cd31f94",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/parachoque/parachoque-dianteiro-pajero-full-20012007-preto",
+    "title" : "Parachoque Dianteiro Pajero Full 2001/2007 [Preto]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_5b72e4fcedf00663bc452701",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/porta-mala/tampa-traseira-do-porta-malas-pajero-full-2006-detalhes",
+    "title" : "Tampa Traseira Do Porta Malas Pajero Full 2006 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 11
+  }, {
+    "id" : "prod_5e9a08c654ef2232fc709e53",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/porta-malas/tampa-traseira-do-porta-malas-pajero-full-20012007-preta-detalhes",
+    "title" : "Tampa Traseira Do Porta Malas Pajero Full 2001/2007 [Preta] [Detalhes]",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_53e1968ee8186381bd0c9a35",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/forro-porta-dianteira-esquerda-pajero-full-20012007-mr311071-detalhes",
+    "title" : "Forro Porta Dianteira Esquerda Pajero Full 2001/2007 MR311071 [Detalhes]",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_b498b428f5a3537de27296a6",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/forro-porta-traseira-esquerda-pajero-full-20012007-mr3911553-detalhes",
+    "title" : "Forro Porta Traseira Esquerda Pajero Full 2001/2007 MR3911553 [Detalhes]",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_5a586f9b0cb1859963faa9fb",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/guia-vidro-traseiro-direito-pajero-tr4-0212-mr380602-detalhes",
+    "title" : "Guia Vidro Traseiro Direito Pajero Tr4 02/12 MR380602 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_2bf6ef9ef2628063893083e9",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/porta-traseira-l-d-pajero-full-2001-a-2007-detalhes",
+    "title" : "Porta Traseira L.D Pajero Full 2001 Á 2007 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_07df303e82ff95029a924237",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/porta-traseira-l-e-pajero-full-2001a-2007-detalhes",
+    "title" : "Porta Traseira L.E Pajero Full 2001Á 2007 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_64e80166b4255405a638ad70",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/lataria/tetos/friso-de-teto-direito-pajero-full-3-portas-20012007-preto-detalhes",
+    "title" : "Friso De Teto Direito Pajero Full 3 Portas 2001/2007 [Preto] [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_425e1ab2d44250219d257a5c",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/mecanica/climatizacao/caixa-ar-condicionado-painel-pajero-full-0107-detalhes",
+    "title" : "Caixa Ar Condicionado Painel Pajero Full 01/07 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_b3c97d261357ca918304abcd",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/mecanica/climatizacao/caixa-de-ar-condicionado-completa-pajero-full-20012007-detalhes",
+    "title" : "Caixa De Ar Condicionado Pajero Full 2001/2007 [Detalhes]",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_481f9f50008b6c698db2fed8",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/mecanica/climatizacao/ventoinha-eletroventilador-full-2013-detalhes-mr500911",
+    "title" : "Ventoinha Eletroventilador Full 2013 (Detalhes) Mr500911",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_5fcbfdf202ac9734c0b9926b",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/mecanica/freio/reservatorio-central-abs-pajero-full-20012007-detalhes-nao-contem-tampa",
+    "title" : "Reserv�torio Central ABS Pajero Full 2001/2007 Detalhes:[N�o Contem Tampa]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_c31ec11369f502d5e866490a",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/mecanica/motor/suporte-cavalete-filtro-de-oleo-pajero-full-20012007-detalhes",
+    "title" : "Suporte Cavalete Filtro Combustível Pajero Full 01/07 MR450555 (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 11
+  }, {
+    "id" : "prod_436a5d783f0bb1acdf4274ac",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/mecanica/suspensao-e-direcao/caixa-de-direcao-pajero-full-20012020-detalhes",
+    "title" : "Caixa Direção Pajero Full 2001/2020 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_a2f4ab03c29080dfe9971e0a",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/mecanica/transmissao/pinhao-cardan-dianteiro-pajero-full-20082019",
+    "title" : "Pinhão Cardan Dianteiro Pajero Full 2008/2019 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_906e234832502122cc8e62e0",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/moldura-parabarro-dianteiro-esquerdo-pajero-full-0107-detalhes",
+    "title" : "Moldura Parabarro Dianteiro Esquerdo Pajero Full 01/07 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_cabfebe7f89287f337cb74fa",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/moldura-trilho-lado-direito-banco-dianteiro-direito-pajero-full-0820-mr657138-detalhes",
+    "title" : "Moldura Trilho Lado Esquerdo Banco Dianteiro Direito Pajero Full 08/20 MR657140 (detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_1db50ce752c34391bb14f57f",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/multimidia-pajero-full-nx700b-clarion",
+    "title" : "Multimídia Pajero Full NX700B CLARION (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_eaf6bd5d2b561620a5aa95e5",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/par-encosto-de-cabeca-banco-da-sogra-pajero-full-0107",
+    "title" : "Encosto De Cabe�a Banco Da Sogra Pajero Full 01/07 Detalhes",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_9564879f46a0cf167c31ea09",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/radiador-ar-quente-caixa-evaporadora-traseira-pajero-full-0820-mr500698-detalhes",
+    "title" : "Radiador Ar Quente Caixa Evaporadora Traseira Pajero Full 08/20 MR500698 (detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_acacac0a49f42aa3a91b11fb",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/radiador-de-oleo-pajero-full-3-8-gasolina-20012007-mr404903-detalhes",
+    "title" : "Radiador de �leo Pajero Full 3.8 Gasolina 2001/2007 MR404903 [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_52f4e2ba879ddbb03a052e6c",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/reservatorio-fluido-freio-pajero-full-0820-mr527711-detalhes",
+    "title" : "Reservatorio Fluido Freio Pajero Full 08/20 MR527711 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 5,
+    "evidenceCount" : 11
+  }, {
+    "id" : "prod_ac2c60db018717166b384dd2",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/roda-6-furos-aro-16-mitsubishi-pajero-full-0107-detalhes",
+    "title" : "Roda 6 Furos Aro 16 Mitsubishi Pajero Full 01/07 (detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_00f2717294b4cb2400095879",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/roda-6-furos-aro-16-mitsubishi-pajero-full-0107-detalhes-131725",
+    "title" : "Roda 6 Furos Aro 16 Mitsubishi Pajero Full 01/07 (detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_af24c9cd26d305906931becd",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/roda-aro-17-6-furos-pajero-full-0107-detalhes-131745",
+    "title" : "Roda Aro 17 6 Furos Pajero Full 01/07 Detalhes",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_951e6fcea460b78d5567e64a",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/suporte-estepe-pajero-full-0107-6430a269xa",
+    "title" : "Suporte Estepe Pajero Full 08/20 6430A269XA (detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 7,
+    "evidenceCount" : 13
+  }, {
+    "id" : "prod_b65b418d9193caf3a28e8efe",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/suporte-ventoinha-condensador-ac-pajero-full-0107-mr500878-detalhes",
+    "title" : "Suporte Ventoinha A/C Pajero Full 01/07 MR500878 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_5f342bbc12e6590760f1c99a",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/tampa-acabamento-parafuso-aerofolio-sem-lado-pajero-full-0107-detalhes",
+    "title" : "Tampa Acabamento Parafuso Aerofolio Sem Lado Pajero Full 01/07 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 10
+  }, {
+    "id" : "prod_48d564697ebce97b51096e7d",
+    "url" : "https://www.fullautoparts.com.br/pajero-full/trava-encosto-braco-central-pajero-full-0107-mr532556-detalhes",
+    "title" : "Trava Encosto Braço Central Pajero Full 01/07 MR532556 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_ef2438081c84c5989426a7a6",
+    "url" : "https://www.fullautoparts.com.br/pajero-gls-b/interior/acabamento/capa-do-painel-pajero-gls-b-1999-3-portas-detalhes",
+    "title" : "Capa Do Painel Pajero Gls-B 1999 3 Portas [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_f58021b538e760953452ec0e",
+    "url" : "https://www.fullautoparts.com.br/pajero-gls-b/lataria/porta-malas/borracha-da-tampa-do-porta-malas-pajero-gls-b-1999-3-portas",
+    "title" : "Borracha Da Tampa Do Porta Malas Pajero Gls-B 1999 3 Portas",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_8e6bc0ed082e102928086e05",
+    "url" : "https://www.fullautoparts.com.br/pajero-gls-b/lataria/portas/alca-de-teto-pajero-gls-b-19972000-detalhes",
+    "title" : "Al�a De Teto Pajero Gls-B 1997/2000 [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_e1694ed8ed74cc87bdbc93b8",
+    "url" : "https://www.fullautoparts.com.br/pajero-gls-b/mecanica/climatizacao/caixa-ar-condicionado-pajero-gls-b-1999-3-portas-",
+    "title" : "Caixa Ar Condicionado Pajero Gls-b 1999 3 Portas (Detalhes)",
+    "brand" : "MITSUBISHI",
+    "qualityScore" : 0.8,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_ad9b6076a5d8dc3754bf0d89",
+    "url" : "https://www.fullautoparts.com.br/pajero-gls-b/mecanica/suspensao-e-direcao/bomba-direcao-hidraulica-pajero-gls-detalhes",
+    "title" : "Bomba Dire��o Hidr�ulica Pajero Gls [Detalhes]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_d2ae3f22b165085f868de509",
+    "url" : "https://www.fullautoparts.com.br/pajero-sport-9812/interior/tampas/moldura-painel-central-pajero-tr4-0212-mr625220-detalhes",
+    "title" : "Moldura Painel Central Pajero TR4 02/12 MR625220 (Detalhes)",
+    "brand" : "",
+    "qualityScore" : 0.65,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 9
+  }, {
+    "id" : "prod_684742a9983c27a265ef0959",
+    "url" : "https://www.fullautoparts.com.br/pajero-sport/calota-centro-roda-l200-outdoor-pajero-sport",
+    "title" : "Calota Central Roda L200 Outdoor Pajero Sport 6 Furos",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 3,
+    "evidenceCount" : 7
+  }, {
+    "id" : "prod_f3ecead417065855c67e54bb",
+    "url" : "https://www.fullautoparts.com.br/pajero-sport/eletrica/retrovisores/retrovisor-interno-pajero-sport-20032012-detalhes-contem-arranhoes-na-peca",
+    "title" : "Retrovisor Interno Pajero Sport 2003/2012 Detalhes:[Contem Arranhoes Na Pe�a]",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  }, {
+    "id" : "prod_e55a39e8ed6e4aac55284cef",
+    "url" : "https://www.fullautoparts.com.br/pajero-sport/interior/botao/botao-pisca-alerta-pajero-sport-mr117578-19992006",
+    "title" : "Bot�o Pisca Alerta Pajero Sport MR117578 1999/2006",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 4,
+    "evidenceCount" : 8
+  }, {
+    "id" : "prod_eb32b7e9d18066f38f57e5ca",
+    "url" : "https://www.fullautoparts.com.br/pajero-sport/interior/tampas/tampa-do-motor-v6-pajero-sport-19972007",
+    "title" : "Tampa Do Motor V6 Pajero Sport",
+    "brand" : "",
+    "qualityScore" : 0.61,
+    "readyMarketplaceMl" : false,
+    "codesCount" : 2,
+    "evidenceCount" : 6
+  } ]
+}

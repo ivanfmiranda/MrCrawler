@@ -1,0 +1,25 @@
+<div th:fragment="content" xmlns:th="http://www.thymeleaf.org">
+    <div class="table-responsive">
+        <table class="table table-sm align-middle mb-0">
+            <thead>
+            <tr>
+                <th>Canonical URL</th>
+                <th>Anchor</th>
+                <th>Score</th>
+                <th>Reasons</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:if="${#lists.isEmpty(candidates)}">
+                <td colspan="4" class="text-muted">No product candidates report found for this run.</td>
+            </tr>
+            <tr th:each="c : ${candidates}">
+                <td><code th:text="${c.canonicalUrl}">url</code></td>
+                <td th:text="${#strings.abbreviate(c.anchorText, 80)}">anchor</td>
+                <td th:text="${#numbers.formatDecimal(c.score, 1, 3)}">0.000</td>
+                <td th:text="${c.reasons}">[]</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:h2:file:./target/catalog-consumer-h2;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  flyway:
+    enabled: false
+
+catalog:
+  import:
+    exports-dir: target/h2-exports

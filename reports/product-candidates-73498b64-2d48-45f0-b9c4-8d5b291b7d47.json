@@ -1,0 +1,34 @@
+{
+  "runId" : "73498b64-2d48-45f0-b9c4-8d5b291b7d47",
+  "generatedAt" : "2026-02-26T14:42:43.221776400Z",
+  "totalCandidates" : 4,
+  "candidates" : [ {
+    "sourceUrl" : "http://127.0.0.1:8765/index.html",
+    "candidateUrl" : "http://127.0.0.1:8765/produto/amortecedor-cofap-honda-civic.html",
+    "canonicalUrl" : "https://127.0.0.1:8765/produto/amortecedor-cofap-honda-civic.html",
+    "anchorText" : "Comprar Amortecedor Cofap Honda Civic",
+    "score" : 0.75,
+    "reasons" : [ "url_product_hint", "anchor_product_text" ]
+  }, {
+    "sourceUrl" : "http://127.0.0.1:8765/categoria-freios.html",
+    "candidateUrl" : "http://127.0.0.1:8765/produto/disco-freio-bosch-honda-city.html",
+    "canonicalUrl" : "https://127.0.0.1:8765/produto/disco-freio-bosch-honda-city.html",
+    "anchorText" : "Comprar Disco de Freio Bosch",
+    "score" : 0.75,
+    "reasons" : [ "url_product_hint", "anchor_product_text" ]
+  }, {
+    "sourceUrl" : "http://127.0.0.1:8765/index.html",
+    "candidateUrl" : "http://127.0.0.1:8765/produto/filtro-oleo-tecfil-honda-fit.html",
+    "canonicalUrl" : "https://127.0.0.1:8765/produto/filtro-oleo-tecfil-honda-fit.html",
+    "anchorText" : "Ver detalhes Filtro de Oleo Tecfil",
+    "score" : 0.75,
+    "reasons" : [ "url_product_hint", "anchor_product_text" ]
+  }, {
+    "sourceUrl" : "http://127.0.0.1:8765/index.html",
+    "candidateUrl" : "http://127.0.0.1:8765/produto/pastilha-trw-honda-civic.html",
+    "canonicalUrl" : "https://127.0.0.1:8765/produto/pastilha-trw-honda-civic.html",
+    "anchorText" : "Detalhes Pastilha TRW Honda Civic",
+    "score" : 0.75,
+    "reasons" : [ "url_product_hint", "anchor_product_text" ]
+  } ]
+}

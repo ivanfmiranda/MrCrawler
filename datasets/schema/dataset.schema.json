@@ -1,0 +1,416 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autocrawler.local/datasets/schema/dataset.schema.json",
+  "title": "AutoCrawler Dataset Line",
+  "type": "object",
+  "required": [
+    "id",
+    "url",
+    "title",
+    "chunk",
+    "terms",
+    "ts",
+    "runId",
+    "dataset",
+    "datasetVersion"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "title": {
+      "type": "string"
+    },
+    "chunk": {
+      "type": "string",
+      "minLength": 1
+    },
+    "terms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "ts": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "runId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset": {
+      "type": "string",
+      "minLength": 1
+    },
+    "datasetVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "extractionMode": {
+      "type": "string",
+      "enum": [
+        "DISCOVER",
+        "COMPATIBLE"
+      ]
+    },
+    "contentType": {
+      "type": "string",
+      "enum": [
+        "PRODUCT",
+        "CATEGORY",
+        "ARTICLE",
+        "NAV",
+        "FOOTER",
+        "LEGAL",
+        "CART_CHECKOUT",
+        "NOISE",
+        "UNKNOWN"
+      ]
+    },
+    "qualityScore": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "signals": {
+      "type": "object",
+      "properties": {
+        "brandsDetected": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "brandMentions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "vehicleBrands": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "lowConfidenceBrandMentions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "brandContextEvidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "yearsDetected": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "modelsDetected": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "partKeywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "partNumbersDetected": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "codes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "value"
+            ],
+            "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "GTIN",
+                    "OEM",
+                    "MPN",
+                    "SKU",
+                    "MANUFACTURER",
+                    "EAN",
+                    "SKU_SELLER",
+                    "CROSS_REF"
+                  ]
+              },
+              "value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "brand": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 1.0
+              },
+              "provenance": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "dimensions": {
+          "type": "object",
+          "properties": {
+            "lengthMm": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "widthMm": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "heightMm": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "weightG": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "packageType": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "confidence": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "entities": {
+      "type": "object",
+      "properties": {
+        "vehicleRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "brand": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "model": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "generation": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "years": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "years"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "partRefs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "category": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "keywords": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "sku": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "keywords"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "compatibilityCandidates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "vehicleRef",
+              "partRef",
+              "confidence"
+            ],
+            "properties": {
+              "vehicleRef": {
+                "type": "object"
+              },
+              "partRef": {
+                "type": "object"
+              },
+              "confidence": {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 1.0
+              }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "sourceUrl": {
+      "type": "string"
+    },
+    "canonicalUrl": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "price": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "number"
+        },
+        "currency": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "attribute": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "fieldPath": {
+            "type": "string"
+          },
+          "snippet": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "number"
+          },
+          "url": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "ready": {
+      "type": "object",
+      "properties": {
+        "marketplaceMl": {
+          "type": "boolean"
+        },
+        "highConfidenceJsonLd": {
+          "type": "boolean"
+        },
+        "evidenceSources": {
+          "type": "integer"
+        },
+        "hasUsefulCode": {
+          "type": "boolean"
+        },
+        "hasThreeDimensions": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

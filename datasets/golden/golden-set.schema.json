@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autocrawler.local/datasets/golden/golden-set.schema.json",
+  "title": "AutoCrawler Golden Set Entry",
+  "type": "object",
+  "required": [
+    "id",
+    "expected"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected": {
+      "type": "object",
+      "required": [
+        "brand",
+        "yearStart",
+        "yearEnd",
+        "partKeyword",
+        "contentType"
+      ],
+      "properties": {
+        "brand": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "yearStart": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "yearEnd": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "partKeyword": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "partKeywords": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "forbidBrands": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "contentType": {
+          "type": "string",
+          "enum": [
+            "PRODUCT",
+            "CATEGORY",
+            "ARTICLE",
+            "NAV",
+            "FOOTER",
+            "LEGAL",
+            "CART_CHECKOUT",
+            "NOISE",
+            "UNKNOWN"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

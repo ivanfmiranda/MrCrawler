@@ -1,0 +1,214 @@
+{
+  "generatedAt" : "2026-02-25T17:12:11.675086Z",
+  "inputPath" : "datasets\\dataset-v0001.jsonl",
+  "outputPath" : "datasets\\dataset-v0001.filtered.jsonl",
+  "totalLines" : 1252,
+  "keptLines" : 1141,
+  "removedLines" : 111,
+  "invalidLines" : 0,
+  "removedRate" : 0.08865814696485623,
+  "removedByReason" : {
+    "content_type_noise" : 111
+  },
+  "samples" : [ {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "le Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.6...",
+    "url" : "https://www.brazilautoparts.com.br/",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/kit-grade-e-emblema-all-black-mercedes-glb-x247-2020-2022",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "o Aérofólios Lateral Lip Condensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: braz...",
+    "url" : "https://www.brazilautoparts.com.br/kit-grade-e-emblema-all-black-mercedes-glb-x247-2020-2022",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/kit-grade-mercedes-e-emblema-all-black-w206-classe-c-2022",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos...",
+    "url" : "https://www.brazilautoparts.com.br/kit-grade-mercedes-e-emblema-all-black-w206-classe-c-2022",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-2-gran-coupe-2023-f44-gtr-tricolor-2023",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "tsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos os direitos reservados. 2026 Para continuar, informe seu e-ma...",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-2-gran-coupe-2023-f44-gtr-tricolor-2023",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-estilo-gtr-black-x247-glb-2020-2022",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "to Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos os direitos reservados. 2026 ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-estilo-gtr-black-x247-glb-2020-2022",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-tricolor-haste-unica",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos os direitos reservados. 2026 Para continuar, informe...",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-tricolor-haste-unica",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-diamond-mercedes-w205-classe-c180-c200-c250-2015-2018",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Dianteiro Front lip Faróis Lentes de Faróis Difusores de escapamento Aérofólios Lateral Lip Condensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Conta...",
+    "url" : "https://www.brazilautoparts.com.br/grade-diamond-mercedes-w205-classe-c180-c200-c250-2015-2018",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-f44-2021-black-piano-haste-dupla",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos os direitos reservados. 2026 Para continuar, informe seu e-mail Brazil Auto Parts Fa...",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-f44-2021-black-piano-haste-dupla",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-gtr-cromado-w177-classe-a-2019",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "ra Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de escapamento Aérofólios Lateral Lip Condensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devolu...",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-gtr-cromado-w177-classe-a-2019",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-gtr-cromado-x247-glb-2020-2022",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/logo-emblema-acrilico-all-black-mercedes-w177-2019-2020",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "mail para entrarmos em contato com você! Obrigado! Categorias Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Farói...",
+    "url" : "https://www.brazilautoparts.com.br/logo-emblema-acrilico-all-black-mercedes-w177-2019-2020",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "ME-- --PRODUTO_SKU-- --CARRINHO_QUANTIDADE-- produto no carrinho Total: R$ --CARRINHO_TOTAL_ITENS-- Ir para o carrinho Carregando conteúdo, aguarde... Fechar Fale Conosco Preencha o formulário abaixo....",
+    "url" : "https://www.brazilautoparts.com.br/logo-emblema-acrilico-all-black-mercedes-w177-2019-2020",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-estilo-gtr-silver-classe-c-w206-2022",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos os d...",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-estilo-gtr-silver-classe-c-w206-2022",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-estilo-gtr-black-classe-c-w206-2022",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "s Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos os direitos reservados...",
+    "url" : "https://www.brazilautoparts.com.br/grade-estilo-gtr-black-classe-c-w206-2022",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-gtr-cromado-mercedes-gle-w292-c292-2016-2019",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/emblema-logo-cromado-grade-audi-a1-a3-a4-a5-s3-q3-q5",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "eu e-mail para entrarmos em contato com você! Obrigado! Categorias Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de ...",
+    "url" : "https://www.brazilautoparts.com.br/emblema-logo-cromado-grade-audi-a1-a3-a4-a5-s3-q3-q5",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-colmeia-black-estilo-rs-p-audi-ttttrs-2015-2018",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "is Lentes de Faróis Difusores de escapamento Aérofólios Lateral Lip Condensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-...",
+    "url" : "https://www.brazilautoparts.com.br/grade-colmeia-black-estilo-rs-p-audi-ttttrs-2015-2018",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-diamond-silver",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos os direitos reservados. 2026 Para continuar, info...",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-diamond-silver",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-diamond-black",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/emblema-logo-preto-grade-audi-a1-a3-a4-a5-s3-q3-q5",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "o Envie seu e-mail para entrarmos em contato com você! Obrigado! Categorias Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis L...",
+    "url" : "https://www.brazilautoparts.com.br/emblema-logo-preto-grade-audi-a1-a3-a4-a5-s3-q3-q5",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "-PRODUTO_NOME-- --PRODUTO_SKU-- --CARRINHO_QUANTIDADE-- produto no carrinho Total: R$ --CARRINHO_TOTAL_ITENS-- Ir para o carrinho Carregando conteúdo, aguarde... Fechar Fale Conosco Preencha o formulá...",
+    "url" : "https://www.brazilautoparts.com.br/emblema-logo-preto-grade-audi-a1-a3-a4-a5-s3-q3-q5",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/emblema-logo-estrela-original-mercedes-w204-2008-2014",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de escapamento Aérofólios Lateral Lip Condensadores do Ar condicionado Ar condicionado ...",
+    "url" : "https://www.brazilautoparts.com.br/emblema-logo-estrela-original-mercedes-w204-2008-2014",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-tricolor-haste-dupla",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "evoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos os direitos re...",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-tricolor-haste-dupla",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-classe-c-w204-2008-2014-gtr-black",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "s Lateral Lip Condensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts...",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-classe-c-w204-2008-2014-gtr-black",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-classe-a-w176-2016-2018-gtr-black",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-gla-x156-2018-2020",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "R$ 393,00 até 12x de R$ 43,30 Comprar Estoque: Disponível Está vendo Envie seu e-mail para entrarmos em contato com você! Obrigado! Categorias Grades Frontais Kits Grade e Emblema Luzes Cortesia Merce...",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-gla-x156-2018-2020",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "ho Carrinho vazio R$ --PRODUTO_PRECO_DE-- R$ --PRODUTO_PRECO_POR-- --PRODUTO_NOME-- --PRODUTO_SKU-- --CARRINHO_QUANTIDADE-- produto no carrinho Total: R$ --CARRINHO_TOTAL_ITENS-- Ir para o carrinho Ca...",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-gla-x156-2018-2020",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/simbolo-original-3d-estrela-mercedes-classe-a-w176-2013-2015",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "os em contato com você! Obrigado! Categorias Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de es...",
+    "url" : "https://www.brazilautoparts.com.br/simbolo-original-3d-estrela-mercedes-classe-a-w176-2013-2015",
+    "reason" : "content_type_noise"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho ...",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-cla-w117-2016-2019",
+    "reason" : "content_type_noise"
+  } ]
+}

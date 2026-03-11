@@ -1,0 +1,130 @@
+{
+  "schemaVersion" : 1,
+  "generatedAt" : "2026-02-25T18:38:59.066358400Z",
+  "datasetVersion" : 2,
+  "lineage" : {
+    "runIdPreserved" : true,
+    "tsPreserved" : true,
+    "inputDatasetVersion" : 1,
+    "outputDatasetVersion" : 2
+  },
+  "input" : {
+    "rows" : 1252,
+    "path" : "datasets\\dataset-v0001.jsonl",
+    "sha256" : "bfda3969ef875295ea3d7d14deba6debf697a02aa18998b53fe54aef20f4be3c"
+  },
+  "output" : {
+    "rows" : 1123,
+    "path" : "datasets-ci\\dataset-v0002.jsonl",
+    "sha256" : "e8ea55f4b29322794ab444b4f4151cd53e185410cd0aafa76db4d8154866e813"
+  },
+  "hashes" : {
+    "configHash" : "6349a03386a4a0bf67f64498070d515da3ed975ea7a86ef82a2c615199d523d0",
+    "outputHash" : "e8ea55f4b29322794ab444b4f4151cd53e185410cd0aafa76db4d8154866e813",
+    "inputHash" : "bfda3969ef875295ea3d7d14deba6debf697a02aa18998b53fe54aef20f4be3c"
+  },
+  "rules" : {
+    "classifier" : {
+      "productHints" : [ "frete", "sku", "ano", "codigo", "r$", "garantia", "compativel", "aplicacao", "serve em" ],
+      "categoryHints" : [ "ordenar", "ver mais", "lancamentos", "filtrar", "mais vendidos", "categoria", "ofertas", "categorias" ],
+      "cartHints" : [ "carrinho", "checkout", "finalizar compra", "entrar", "meus pedidos", "cadastrar", "minha conta" ],
+      "legalHints" : [ "termos", "politica", "lgpd", "cnpj", "razao social", "privacidade" ],
+      "footerHints" : [ "sac", "copyright", "enderec", "fale conosco", "©", "atendimento", "todos os direitos" ],
+      "menuHeuristic" : "DatasetTextHeuristics.looksLikeMenu",
+      "noiseHeuristic" : "DatasetTextHeuristics.hasStrongTemplateNoise"
+    },
+    "scorer" : {
+      "range" : "0.0-1.0",
+      "weights" : {
+        "year" : 0.2,
+        "price" : 0.25,
+        "sku" : 0.1,
+        "brand" : 0.2,
+        "compatibility" : 0.15
+      },
+      "penalties" : {
+        "stopChunk" : 0.15,
+        "noiseOrPlaceholder" : 0.3,
+        "shortOrLinked" : 0.2
+      },
+      "compatibilityHints" : [ "aplicacao", "serve em", "compativel", "aplica-se", "aplica se" ]
+    },
+    "filter" : {
+      "dropContentTypeNoise" : true,
+      "placeholderThreshold" : 3,
+      "placeholderDensityThreshold" : 0.08,
+      "dropPureMenu" : true,
+      "dropStopChunks" : true,
+      "dedupeScope" : "url+runId",
+      "semanticSimilarityThreshold" : 0.88
+    },
+    "signals" : {
+      "brands" : [ "audi", "bmw", "mercedes", "volkswagen", "chevrolet", "fiat", "ford", "toyota", "honda", "hyundai", "renault", "peugeot", "citroen", "nissan", "kia", "jeep", "land rover", "volvo", "mitsubishi", "subaru", "porsche" ],
+      "partKeywords" : [ "suspensao", "filtro", "compressor", "lente", "amortecedor", "bieleta", "correia", "condensador", "disco", "para choque", "parachoque", "emblema", "grade", "rolamento", "coxim", "bomba", "pastilha", "embreagem", "evaporador", "tambor", "farol", "pivo", "ar condicionado", "freio" ],
+      "applicationHints" : [ "modelo", "serve em", "compatibilidade", "aplica se", "aplicacao", "compativel", "aplica-se", "ano" ],
+      "modelPatterns" : [ "(?i)\\b(?:classe|class|serie|s[eé]rie|modelo|linha)\\s+([a-z0-9]{1,6})\\b", "\\b([A-Z]{1,3}\\d{2,3})\\b", "(?i)\\b(?:w\\d{2,3}|x\\d{2,3}|g\\d{2,3}|f\\d{2,3}|e\\d{2,3}|b\\d{1,2}|mk\\d{1,2}|c\\d{2,3}|a\\d{1,2}|q\\d{1,2})\\b" ],
+      "vehicleBrandPolicy" : {
+        "vehicleBrandsSource" : "high_confidence_contextual",
+        "nonProductConstraint" : "requires_year_and_generation_and_application_or_part",
+        "brandsDetectedSource" : "brandMentions_textual"
+      }
+    },
+    "entities" : {
+      "enabledForContentType" : "PRODUCT",
+      "skuPattern" : "\\b[A-Z0-9\\-]{6,}\\b",
+      "confidence" : "candidate_only_not_ground_truth",
+      "vehicleRefFields" : [ "brand", "model", "generation", "years" ],
+      "partRefFields" : [ "category", "keywords", "sku" ]
+    },
+    "qualityGate" : {
+      "maxNoiseRate" : 0.2,
+      "minAverageScore" : 0.35,
+      "maxPlaceholderRate" : 0.05,
+      "minUniqueUrls" : 1,
+      "failOnLowUniqueUrls" : false,
+      "minGoldenF1Brand" : null,
+      "maxGoldenFalsePositiveRateBrand" : null,
+      "minGoldenAccuracyContentType" : null
+    },
+    "contract" : {
+      "compatibilityMode" : "additive_optional_only",
+      "schemaPath" : "datasets/schema/dataset.schema.json",
+      "compatibilityPolicyPath" : "datasets/schema/COMPATIBILITY.md"
+    }
+  },
+  "gate" : {
+    "metrics" : {
+      "totalRows" : 1123,
+      "noiseRows" : 0,
+      "noiseRate" : 0.0,
+      "placeholderRows" : 0,
+      "placeholderRate" : 0.0,
+      "averageScore" : 0.4503116651825446,
+      "uniqueUrls" : 498,
+      "thresholds" : {
+        "maxNoiseRate" : 0.2,
+        "minAverageScore" : 0.35,
+        "maxPlaceholderRate" : 0.05,
+        "minUniqueUrls" : 1,
+        "failOnLowUniqueUrls" : false,
+        "minGoldenF1Brand" : null,
+        "maxGoldenFalsePositiveRateBrand" : null,
+        "minGoldenAccuracyContentType" : null
+      },
+      "goldenEvaluationEnabled" : false
+    },
+    "failures" : [ ],
+    "passed" : true,
+    "warnings" : [ ]
+  },
+  "reports" : {
+    "baselineReport" : "reports-ci\\dataset-v0001.report.json",
+    "datasetReport" : "reports-ci\\dataset-v0002.report.json",
+    "filterReport" : "reports-ci\\dataset-v0002.filter-report.json"
+  },
+  "run" : {
+    "startedAt" : "2026-02-25T18:38:57.118358400Z",
+    "finishedAt" : "2026-02-25T18:38:59.066358400Z",
+    "durationMs" : 1948
+  }
+}

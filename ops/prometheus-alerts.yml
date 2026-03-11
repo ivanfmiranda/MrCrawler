@@ -1,0 +1,83 @@
+groups:
+  - name: crawler-sre
+    rules:
+      - alert: PortalLoginAbuseRateLimited
+        expr: increase(portal_auth_consume_rate_limited_total[10m]) > 10
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Portal rate-limit acionado com frequência"
+          description: "Mais de 10 eventos rate-limited de login/consume em 10 minutos."
+
+      - alert: ExportFailuresHigh
+        expr: increase(crawler_export_failed_total[15m]) > 5
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Falhas de export acima do limite"
+          description: "Mais de 5 exports falhando em 15 minutos."
+
+      - alert: Fetch429ByHostHigh
+        expr: sum by (host) (increase(crawler_fetch_host_status_total{code="429"}[10m])) > 20
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Muitos 429 por host"
+          description: "Host {{ $labels.host }} está retornando muitos 429."
+
+      - alert: Fetch403ByHostHigh
+        expr: sum by (host) (increase(crawler_fetch_host_status_total{code="403"}[10m])) > 20
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Muitos 403 por host"
+          description: "Host {{ $labels.host }} está retornando muitos 403."
+
+      - alert: FetchLatencyHigh
+        expr: histogram_quantile(0.95, sum(rate(crawler_fetch_latency_seconds_bucket[10m])) by (le)) > 10
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Latência de fetch (P95) elevada"
+          description: "P95 de fetch acima de 10s nos últimos 10 minutos."
+
+      - alert: QueueFailuresHigh
+        expr: increase(crawler_job_queue_failed_total[15m]) > 5
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Falhas na fila de jobs acima do limite"
+          description: "Mais de 5 jobs de fila falharam em 15 minutos."
+
+      - alert: QueueDeadLetterHigh
+        expr: increase(crawler_job_queue_dead_letter_total[15m]) > 2
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Dead-letter crescendo rápido"
+          description: "Mais de 2 jobs foram para DEAD_LETTER em 15 minutos."
+
+      - alert: QueueLeaseLostHigh
+        expr: increase(crawler_job_queue_lease_lost_total[15m]) > 1
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Lease perdido na fila"
+          description: "Worker perdeu lease de job; risco de corrida/recovery."
+
+      - alert: FetchFailureRateHigh
+        expr: rate(crawler_fetch_fail_total[10m]) / clamp_min(rate(crawler_fetch_ok_total[10m]) + rate(crawler_fetch_fail_total[10m]), 0.001) > 0.35
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Taxa de falha de fetch elevada"
+          description: "Falhas de fetch acima de 35% nos últimos 10 minutos."

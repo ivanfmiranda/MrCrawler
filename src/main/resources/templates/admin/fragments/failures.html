@@ -1,0 +1,27 @@
+<div th:fragment="content" xmlns:th="http://www.thymeleaf.org">
+    <div class="table-responsive">
+        <table class="table table-sm align-middle mb-0">
+            <thead>
+            <tr>
+                <th>URL</th>
+                <th>Status</th>
+                <th>Reason</th>
+                <th>Latency</th>
+                <th>At</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:if="${#lists.isEmpty(failures)}">
+                <td colspan="5" class="text-muted">No failures recorded.</td>
+            </tr>
+            <tr th:each="f : ${failures}">
+                <td><code th:text="${f.url}">url</code></td>
+                <td th:text="${f.fetchStatus}">0</td>
+                <td th:text="${f.reasonSkipped}">reason</td>
+                <td th:text="${f.latencyMs} + ' ms'">0 ms</td>
+                <td th:text="${f.recordedAt}">-</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,382 @@
+{
+  "generatedAt" : "2026-02-26T00:40:51.601825700Z",
+  "inputPath" : "datasets\\small-autoparts-catalog.jsonl",
+  "outputPath" : "datasets\\small-autoparts-catalog-v0004.discover.jsonl",
+  "totalLines" : 12,
+  "parsedLines" : 12,
+  "invalidLines" : 0,
+  "keptRows" : 12,
+  "removedRows" : 0,
+  "outputDatasetVersion" : 2,
+  "baselineReport" : "reports\\small-autoparts-catalog.report.json",
+  "filterReport" : "reports\\small-autoparts-catalog-v0004.discover.filter-report.json",
+  "contentTypeDistributionBeforeFilter" : {
+    "PRODUCT" : 7,
+    "CATEGORY" : 0,
+    "ARTICLE" : 1,
+    "NAV" : 0,
+    "FOOTER" : 0,
+    "LEGAL" : 0,
+    "CART_CHECKOUT" : 0,
+    "NOISE" : 0,
+    "UNKNOWN" : 4
+  },
+  "contentTypeDistributionAfterFilter" : {
+    "PRODUCT" : 7,
+    "CATEGORY" : 0,
+    "ARTICLE" : 1,
+    "NAV" : 0,
+    "FOOTER" : 0,
+    "LEGAL" : 0,
+    "CART_CHECKOUT" : 0,
+    "NOISE" : 0,
+    "UNKNOWN" : 4
+  },
+  "contentTypeSamples" : {
+    "PRODUCT" : [ {
+      "preview" : "2015 A 2022 1 opções disponíveis Kit Amortecedor Completo Traseiro Dianteiro Jumper Ducato Boxer 1 opções disponíveis Pneu Traseiro Maggion 130/70-17 Aro 17 para Fazer 250, CBX 250 Twister com Câmara 1 opções disponíveis...",
+      "id" : "31ccd762-ab7b-4ef8-9807-d3b09f480bcc",
+      "qualityScore" : 0.1,
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "preview" : "s disponíveis Condicionador De Metais Protect X Luxcar 200ml 1 opções disponíveis Desengripante Luxlub Previne Corrosão Multiuso 250ml Luxcar 1 opções disponíveis Espuma Mágica Tuff Stuff Limpa Estofados Bancos Stp 300ml...",
+      "id" : "35fb99d8-b050-4391-8c4c-839060c4c9d8",
+      "qualityScore" : 0.5,
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "preview" : "Pvc Bravo Com Capuz Moto 1 opções disponíveis Pneu Dianteiro Maggion Predator MF4 2.75-18 Aro 18 para CG 125 150 com Câmara 1 opções disponíveis Pneu Dianteiro Maggion 60/100-17 Aro 17 para Biz 100 125, Pop 100, Crypton ...",
+      "id" : "f65db7ff-1caf-4c02-bea6-bc59f7015a4c",
+      "qualityScore" : 0.5,
+      "url" : "https://www.rhinoautoparts.com.br/moto"
+    }, {
+      "preview" : "Kit Relação Yamaha Ybr 125 Coroa Pinhão Corrente 2004 Diante 1 opções disponíveis Amortecedor Monoshock Cofap Pro-link Cb250f Twister 2015 16 1 opções disponíveis Pneu Traseiro 100/90-18 Maggion Winner Sem Camera Factor ...",
+      "id" : "9a24ea9d-c822-432d-898b-6f2ddaae7ec3",
+      "qualityScore" : 0.5,
+      "url" : "https://www.rhinoautoparts.com.br/moto"
+    }, {
+      "preview" : "Amortecedores Acessórios para Veículos > Peças de Carros e Caminhonetes > Suspensão e Direção > Amortecedores 444 produtos encontrados Kit 4 Amortecedor Dianteiro Traseiro Peugeot 208 1.0 1.6 2020 a 2025 Cofap 1 opções d...",
+      "id" : "43ba86a1-a497-42b9-b776-18bd25762621",
+      "qualityScore" : 0.5,
+      "url" : "https://www.rhinoautoparts.com.br/amortecedores"
+    }, {
+      "preview" : "Par Amortecedor Dianteiro Direito Meriva 2002 A 2012 Cofap 1 opções disponíveis Kit 4 Amortecedor Dianteiro Traseiro Original Cofap Logan Sandero 1.0 2014 a 2020 1 opções disponíveis KIT AMORTECEDOR PEUGEOT BOXER CITROEN...",
+      "id" : "d935ac4c-0e78-4b78-8b3b-b5cb251510bf",
+      "qualityScore" : 0.3,
+      "url" : "https://www.rhinoautoparts.com.br/amortecedores"
+    }, {
+      "preview" : "rtecedor Dianteiro Nissan March 2011 a 2016 Cofap 1 opções disponíveis Kit 4 Amortecedor Dianteiro Traseiro Cofap Chevrolet Corsa Classic Prisma Celta 1994/... 1 opções disponíveis Par Amortecedor Dianteiro Kombi 1957 A ...",
+      "id" : "13ff609d-9d0e-47e0-9304-5823aceeb6f1",
+      "qualityScore" : 0.3,
+      "url" : "https://www.rhinoautoparts.com.br/amortecedores"
+    } ],
+    "CATEGORY" : [ ],
+    "ARTICLE" : [ {
+      "preview" : "Encontre sua marca preferida Radio Marine Jbl Jam5000n Headunit De 2,8 Com Tft Colorido 1 opções disponíveis Bandeja Dianteiro Direito Freelander 2 2007 a 2015 Allen 1 opções disponíveis Bandeja Dianteiro Esquerdo Freela...",
+      "id" : "3715dc35-2e00-40da-b5b5-6f2e18e17c71",
+      "qualityScore" : 0.4,
+      "url" : "https://www.rhinoautoparts.com.br/"
+    } ],
+    "NAV" : [ ],
+    "FOOTER" : [ ],
+    "LEGAL" : [ ],
+    "CART_CHECKOUT" : [ ],
+    "NOISE" : [ ],
+    "UNKNOWN" : [ {
+      "preview" : "ões disponíveis Kit Revisão Filtro Troca Completa Wega Ranger Xl Xls 2.2 3.2 1 opções disponíveis Kit Revisão Filtro Troca Completa Wega Ford Ecosport Ka New Fiesta 1.0 1.5 Manual 1 opções disponíveis Kit Revisão Filtro ...",
+      "id" : "17da8257-ad4b-4434-84d3-5a70fc0ed16d",
+      "qualityScore" : 0.4,
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "preview" : "ado 2011 a 2018 Cofap 1 opções disponíveis Par Amortecedor Dianteiro Traseiro Boxer Ducato Jumper 1997 a 2016 Cofap 1 opções disponíveis Motor Partida Gol Santana Parati 1.6 1.8 2.0 Ap 8v G2 G3 G4 1 opções disponíveis Mo...",
+      "id" : "70809c70-36e9-4462-bd48-74bbb90b1d4f",
+      "qualityScore" : 0.4,
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "preview" : "Compressor Delphi Corsa Meriva 1.4 1.8 2002 2004 2006 2007 2008 1 opções disponíveis Colete Cinto Segurança Infantil Moto Criança Garupa Rosa 1 opções disponíveis Colete Cinto Segurança Infantil Moto Criança Garupa Preto...",
+      "id" : "6198e0ee-c4bf-4c32-9178-63747212fff2",
+      "qualityScore" : 0.4,
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "preview" : "1.5 2012 A 2025 1 opções disponíveis Kit Embreagem Hyundai I30 2.0 16v Original 2009 Em Diante 1 opções disponíveis Compressor Classic Celta 2009 2010 2011 2012 2013 2014 2015 1 opções disponíveis Kit Do Amortecedor Dian...",
+      "id" : "9f2cb3ac-193e-43a7-823a-8c9fb43d8b1c",
+      "qualityScore" : 0.4,
+      "url" : "https://www.rhinoautoparts.com.br/"
+    } ]
+  },
+  "qualityScoreHistogramBeforeFilter" : {
+    "0.0-0.2" : 1,
+    "0.2-0.4" : 2,
+    "0.4-0.6" : 9,
+    "0.6-0.8" : 0,
+    "0.8-1.0" : 0
+  },
+  "qualityScoreHistogramAfterFilter" : {
+    "0.0-0.2" : 1,
+    "0.2-0.4" : 2,
+    "0.4-0.6" : 9,
+    "0.6-0.8" : 0,
+    "0.8-1.0" : 0
+  },
+  "averageQualityScoreBeforeFilter" : 0.3916666666666666,
+  "averageQualityScoreAfterFilter" : 0.3916666666666666,
+  "averageQualityScoreProduct" : 0.3857142857142857,
+  "productRate" : 0.5833333333333334,
+  "targets" : [ "generic-catalog" ],
+  "topChunksHighQuality" : [ {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.5,
+    "id" : "f65db7ff-1caf-4c02-bea6-bc59f7015a4c",
+    "preview" : "Pvc Bravo Com Capuz Moto 1 opções disponíveis Pneu Dianteiro Maggion Predator MF4 2.75-18 Aro 18 para CG 125 150 com Câmara 1 opções disponíveis Pneu Dianteiro Maggion 60/100-17 Aro 17 para Biz 100 125, Pop 100, Crypton ...",
+    "url" : "https://www.rhinoautoparts.com.br/moto"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.5,
+    "id" : "9a24ea9d-c822-432d-898b-6f2ddaae7ec3",
+    "preview" : "Kit Relação Yamaha Ybr 125 Coroa Pinhão Corrente 2004 Diante 1 opções disponíveis Amortecedor Monoshock Cofap Pro-link Cb250f Twister 2015 16 1 opções disponíveis Pneu Traseiro 100/90-18 Maggion Winner Sem Camera Factor ...",
+    "url" : "https://www.rhinoautoparts.com.br/moto"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.5,
+    "id" : "43ba86a1-a497-42b9-b776-18bd25762621",
+    "preview" : "Amortecedores Acessórios para Veículos > Peças de Carros e Caminhonetes > Suspensão e Direção > Amortecedores 444 produtos encontrados Kit 4 Amortecedor Dianteiro Traseiro Peugeot 208 1.0 1.6 2020 a 2025 Cofap 1 opções d...",
+    "url" : "https://www.rhinoautoparts.com.br/amortecedores"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.5,
+    "id" : "35fb99d8-b050-4391-8c4c-839060c4c9d8",
+    "preview" : "s disponíveis Condicionador De Metais Protect X Luxcar 200ml 1 opções disponíveis Desengripante Luxlub Previne Corrosão Multiuso 250ml Luxcar 1 opções disponíveis Espuma Mágica Tuff Stuff Limpa Estofados Bancos Stp 300ml...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "UNKNOWN",
+    "qualityScore" : 0.4,
+    "id" : "17da8257-ad4b-4434-84d3-5a70fc0ed16d",
+    "preview" : "ões disponíveis Kit Revisão Filtro Troca Completa Wega Ranger Xl Xls 2.2 3.2 1 opções disponíveis Kit Revisão Filtro Troca Completa Wega Ford Ecosport Ka New Fiesta 1.0 1.5 Manual 1 opções disponíveis Kit Revisão Filtro ...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "ARTICLE",
+    "qualityScore" : 0.4,
+    "id" : "3715dc35-2e00-40da-b5b5-6f2e18e17c71",
+    "preview" : "Encontre sua marca preferida Radio Marine Jbl Jam5000n Headunit De 2,8 Com Tft Colorido 1 opções disponíveis Bandeja Dianteiro Direito Freelander 2 2007 a 2015 Allen 1 opções disponíveis Bandeja Dianteiro Esquerdo Freela...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "UNKNOWN",
+    "qualityScore" : 0.4,
+    "id" : "6198e0ee-c4bf-4c32-9178-63747212fff2",
+    "preview" : "Compressor Delphi Corsa Meriva 1.4 1.8 2002 2004 2006 2007 2008 1 opções disponíveis Colete Cinto Segurança Infantil Moto Criança Garupa Rosa 1 opções disponíveis Colete Cinto Segurança Infantil Moto Criança Garupa Preto...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "UNKNOWN",
+    "qualityScore" : 0.4,
+    "id" : "9f2cb3ac-193e-43a7-823a-8c9fb43d8b1c",
+    "preview" : "1.5 2012 A 2025 1 opções disponíveis Kit Embreagem Hyundai I30 2.0 16v Original 2009 Em Diante 1 opções disponíveis Compressor Classic Celta 2009 2010 2011 2012 2013 2014 2015 1 opções disponíveis Kit Do Amortecedor Dian...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "UNKNOWN",
+    "qualityScore" : 0.4,
+    "id" : "70809c70-36e9-4462-bd48-74bbb90b1d4f",
+    "preview" : "ado 2011 a 2018 Cofap 1 opções disponíveis Par Amortecedor Dianteiro Traseiro Boxer Ducato Jumper 1997 a 2016 Cofap 1 opções disponíveis Motor Partida Gol Santana Parati 1.6 1.8 2.0 Ap 8v G2 G3 G4 1 opções disponíveis Mo...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.3,
+    "id" : "d935ac4c-0e78-4b78-8b3b-b5cb251510bf",
+    "preview" : "Par Amortecedor Dianteiro Direito Meriva 2002 A 2012 Cofap 1 opções disponíveis Kit 4 Amortecedor Dianteiro Traseiro Original Cofap Logan Sandero 1.0 2014 a 2020 1 opções disponíveis KIT AMORTECEDOR PEUGEOT BOXER CITROEN...",
+    "url" : "https://www.rhinoautoparts.com.br/amortecedores"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.3,
+    "id" : "13ff609d-9d0e-47e0-9304-5823aceeb6f1",
+    "preview" : "rtecedor Dianteiro Nissan March 2011 a 2016 Cofap 1 opções disponíveis Kit 4 Amortecedor Dianteiro Traseiro Cofap Chevrolet Corsa Classic Prisma Celta 1994/... 1 opções disponíveis Par Amortecedor Dianteiro Kombi 1957 A ...",
+    "url" : "https://www.rhinoautoparts.com.br/amortecedores"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.1,
+    "id" : "31ccd762-ab7b-4ef8-9807-d3b09f480bcc",
+    "preview" : "2015 A 2022 1 opções disponíveis Kit Amortecedor Completo Traseiro Dianteiro Jumper Ducato Boxer 1 opções disponíveis Pneu Traseiro Maggion 130/70-17 Aro 17 para Fazer 250, CBX 250 Twister com Câmara 1 opções disponíveis...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  } ],
+  "topChunksLowQuality" : [ {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.1,
+    "id" : "31ccd762-ab7b-4ef8-9807-d3b09f480bcc",
+    "preview" : "2015 A 2022 1 opções disponíveis Kit Amortecedor Completo Traseiro Dianteiro Jumper Ducato Boxer 1 opções disponíveis Pneu Traseiro Maggion 130/70-17 Aro 17 para Fazer 250, CBX 250 Twister com Câmara 1 opções disponíveis...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.3,
+    "id" : "d935ac4c-0e78-4b78-8b3b-b5cb251510bf",
+    "preview" : "Par Amortecedor Dianteiro Direito Meriva 2002 A 2012 Cofap 1 opções disponíveis Kit 4 Amortecedor Dianteiro Traseiro Original Cofap Logan Sandero 1.0 2014 a 2020 1 opções disponíveis KIT AMORTECEDOR PEUGEOT BOXER CITROEN...",
+    "url" : "https://www.rhinoautoparts.com.br/amortecedores"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.3,
+    "id" : "13ff609d-9d0e-47e0-9304-5823aceeb6f1",
+    "preview" : "rtecedor Dianteiro Nissan March 2011 a 2016 Cofap 1 opções disponíveis Kit 4 Amortecedor Dianteiro Traseiro Cofap Chevrolet Corsa Classic Prisma Celta 1994/... 1 opções disponíveis Par Amortecedor Dianteiro Kombi 1957 A ...",
+    "url" : "https://www.rhinoautoparts.com.br/amortecedores"
+  }, {
+    "contentType" : "ARTICLE",
+    "qualityScore" : 0.4,
+    "id" : "3715dc35-2e00-40da-b5b5-6f2e18e17c71",
+    "preview" : "Encontre sua marca preferida Radio Marine Jbl Jam5000n Headunit De 2,8 Com Tft Colorido 1 opções disponíveis Bandeja Dianteiro Direito Freelander 2 2007 a 2015 Allen 1 opções disponíveis Bandeja Dianteiro Esquerdo Freela...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "UNKNOWN",
+    "qualityScore" : 0.4,
+    "id" : "6198e0ee-c4bf-4c32-9178-63747212fff2",
+    "preview" : "Compressor Delphi Corsa Meriva 1.4 1.8 2002 2004 2006 2007 2008 1 opções disponíveis Colete Cinto Segurança Infantil Moto Criança Garupa Rosa 1 opções disponíveis Colete Cinto Segurança Infantil Moto Criança Garupa Preto...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "UNKNOWN",
+    "qualityScore" : 0.4,
+    "id" : "9f2cb3ac-193e-43a7-823a-8c9fb43d8b1c",
+    "preview" : "1.5 2012 A 2025 1 opções disponíveis Kit Embreagem Hyundai I30 2.0 16v Original 2009 Em Diante 1 opções disponíveis Compressor Classic Celta 2009 2010 2011 2012 2013 2014 2015 1 opções disponíveis Kit Do Amortecedor Dian...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "UNKNOWN",
+    "qualityScore" : 0.4,
+    "id" : "17da8257-ad4b-4434-84d3-5a70fc0ed16d",
+    "preview" : "ões disponíveis Kit Revisão Filtro Troca Completa Wega Ranger Xl Xls 2.2 3.2 1 opções disponíveis Kit Revisão Filtro Troca Completa Wega Ford Ecosport Ka New Fiesta 1.0 1.5 Manual 1 opções disponíveis Kit Revisão Filtro ...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "UNKNOWN",
+    "qualityScore" : 0.4,
+    "id" : "70809c70-36e9-4462-bd48-74bbb90b1d4f",
+    "preview" : "ado 2011 a 2018 Cofap 1 opções disponíveis Par Amortecedor Dianteiro Traseiro Boxer Ducato Jumper 1997 a 2016 Cofap 1 opções disponíveis Motor Partida Gol Santana Parati 1.6 1.8 2.0 Ap 8v G2 G3 G4 1 opções disponíveis Mo...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.5,
+    "id" : "35fb99d8-b050-4391-8c4c-839060c4c9d8",
+    "preview" : "s disponíveis Condicionador De Metais Protect X Luxcar 200ml 1 opções disponíveis Desengripante Luxlub Previne Corrosão Multiuso 250ml Luxcar 1 opções disponíveis Espuma Mágica Tuff Stuff Limpa Estofados Bancos Stp 300ml...",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.5,
+    "id" : "f65db7ff-1caf-4c02-bea6-bc59f7015a4c",
+    "preview" : "Pvc Bravo Com Capuz Moto 1 opções disponíveis Pneu Dianteiro Maggion Predator MF4 2.75-18 Aro 18 para CG 125 150 com Câmara 1 opções disponíveis Pneu Dianteiro Maggion 60/100-17 Aro 17 para Biz 100 125, Pop 100, Crypton ...",
+    "url" : "https://www.rhinoautoparts.com.br/moto"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.5,
+    "id" : "9a24ea9d-c822-432d-898b-6f2ddaae7ec3",
+    "preview" : "Kit Relação Yamaha Ybr 125 Coroa Pinhão Corrente 2004 Diante 1 opções disponíveis Amortecedor Monoshock Cofap Pro-link Cb250f Twister 2015 16 1 opções disponíveis Pneu Traseiro 100/90-18 Maggion Winner Sem Camera Factor ...",
+    "url" : "https://www.rhinoautoparts.com.br/moto"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.5,
+    "id" : "43ba86a1-a497-42b9-b776-18bd25762621",
+    "preview" : "Amortecedores Acessórios para Veículos > Peças de Carros e Caminhonetes > Suspensão e Direção > Amortecedores 444 produtos encontrados Kit 4 Amortecedor Dianteiro Traseiro Peugeot 208 1.0 1.6 2020 a 2025 Cofap 1 opções d...",
+    "url" : "https://www.rhinoautoparts.com.br/amortecedores"
+  } ],
+  "topRemovedReasons" : { },
+  "brandCoverage" : [ {
+    "chunks" : 3,
+    "brand" : "chevrolet",
+    "rateWithinProduct" : 0.42857142857142855
+  }, {
+    "chunks" : 2,
+    "brand" : "honda",
+    "rateWithinProduct" : 0.2857142857142857
+  }, {
+    "chunks" : 2,
+    "brand" : "nissan",
+    "rateWithinProduct" : 0.2857142857142857
+  }, {
+    "chunks" : 2,
+    "brand" : "peugeot",
+    "rateWithinProduct" : 0.2857142857142857
+  }, {
+    "chunks" : 1,
+    "brand" : "citroen",
+    "rateWithinProduct" : 0.14285714285714285
+  }, {
+    "chunks" : 1,
+    "brand" : "ford",
+    "rateWithinProduct" : 0.14285714285714285
+  }, {
+    "chunks" : 1,
+    "brand" : "mercedes",
+    "rateWithinProduct" : 0.14285714285714285
+  }, {
+    "chunks" : 1,
+    "brand" : "renault",
+    "rateWithinProduct" : 0.14285714285714285
+  } ],
+  "signalsCoverage" : {
+    "completeDimensionsRate" : 0.0,
+    "productRowsWithCompleteDimensions" : 0,
+    "usefulCodeRate" : 0.14285714285714285,
+    "productRowsWithBrandOrYear" : 7,
+    "productRowsWithUsefulCodes" : 1,
+    "productRowsWithEstimatedDimensions" : 0,
+    "productRows" : 7,
+    "coverage" : 1.0,
+    "productRowsAfterFilter" : 7,
+    "estimatedDimensionsRate" : 0.0
+  },
+  "signalExtractionDebug" : {
+    "sampleLimit" : 80,
+    "candidateLimitPerProduct" : 10,
+    "sampledProducts" : 1,
+    "codeStrategyHits" : {
+      "regex_text" : 1
+    },
+    "dimensionStrategyHits" : { },
+    "topCodeCandidates" : {
+      "MSC42006 | regex_text | plain-text" : 1
+    },
+    "topDimensionCandidates" : { },
+    "samplesByProduct" : [ {
+      "id" : "43ba86a1-a497-42b9-b776-18bd25762621",
+      "url" : "https://www.rhinoautoparts.com.br/amortecedores",
+      "title" : "Amortecedores - Rhino",
+      "codeCandidates" : [ {
+        "rawCandidate" : "MSC42006",
+        "normalizedValue" : "MSC42006",
+        "type" : "OEM",
+        "strategy" : "regex_text",
+        "source" : "plain-text",
+        "confidence" : 0.84,
+        "provenance" : "inferred_part_number"
+      } ],
+      "dimensionCandidates" : [ ]
+    } ]
+  },
+  "gate" : {
+    "passed" : true,
+    "failures" : [ ],
+    "metrics" : {
+      "totalRows" : 12,
+      "noiseRows" : 0,
+      "noiseRate" : 0.0,
+      "placeholderRows" : 0,
+      "placeholderRate" : 0.0,
+      "averageScore" : 0.3916666666666666,
+      "uniqueUrls" : 3,
+      "productRows" : 7,
+      "productRowsWithCompleteDimensions" : 0,
+      "productRowsWithUsefulCodes" : 1,
+      "productRowsWithEstimatedDimensions" : 0,
+      "completeDimensionsRate" : 0.0,
+      "usefulCodeRate" : 0.14285714285714285,
+      "estimatedDimensionsRate" : 0.0,
+      "targets" : [ "generic-catalog" ],
+      "thresholds" : {
+        "maxNoiseRate" : 0.2,
+        "minAverageScore" : 0.35,
+        "maxPlaceholderRate" : 0.05,
+        "minUniqueUrls" : 2,
+        "failOnLowUniqueUrls" : false,
+        "minMarketplaceMlCompleteDimensionsRate" : 1.0,
+        "minMarketplaceMlUsefulCodeRate" : 0.0,
+        "warnOnMarketplaceMlEstimatedDimensions" : true,
+        "minGoldenF1Brand" : null,
+        "maxGoldenFalsePositiveRateBrand" : null,
+        "minGoldenAccuracyContentType" : null,
+        "minGoldenCoverage" : null
+      },
+      "goldenEvaluationEnabled" : false
+    },
+    "warnings" : [ ]
+  }
+}

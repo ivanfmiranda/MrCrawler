@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Runs</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #eef1f5; }
+        .hac-nav { min-height: 100vh; background: #2f3b52; color: #fff; }
+        .hac-nav a { color: #dce3ef; text-decoration: none; display: block; padding: .55rem .75rem; border-radius: .25rem; }
+        .hac-nav a:hover { background: #3a4863; color: #fff; }
+        .panel { background: #fff; border: 1px solid #d8dee8; border-radius: .25rem; }
+    </style>
+</head>
+<body>
+<div class="container-fluid">
+    <div class="row">
+        <aside class="col-12 col-md-2 p-3 hac-nav">
+            <h6 class="text-uppercase">HAC Lite</h6>
+            <a href="/admin">Dashboard</a>
+            <a href="/admin/runs">Runs</a>
+            <a href="/admin/crawl">Start Crawl</a>
+            <a href="/admin/datasets">Datasets</a>
+        </aside>
+        <main class="col-12 col-md-10 p-3">
+            <h4 class="mb-3">Runs</h4>
+
+            <div class="panel p-3 mb-3">
+                <form class="row g-2" method="get" action="/admin/runs">
+                    <div class="col-12 col-md-4">
+                        <label class="form-label mb-1">Dataset</label>
+                        <input class="form-control form-control-sm" name="dataset" value="">
+                    </div>
+                    <div class="col-12 col-md-3">
+                        <label class="form-label mb-1">Status</label>
+                        <input class="form-control form-control-sm" name="status" value="" placeholder="RUNNING/FAILED...">
+                    </div>
+                    <div class="col-12 col-md-2">
+                        <label class="form-label mb-1">Limit</label>
+                        <input class="form-control form-control-sm" type="number" min="1" max="1000" name="limit" value="10">
+                    </div>
+                    <div class="col-12 col-md-3 d-flex align-items-end">
+                        <button class="btn btn-primary btn-sm w-100" type="submit">Filter</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="panel p-3">
+                <div class="table-responsive">
+                    <table class="table table-sm align-middle mb-0">
+                        <thead>
+                        <tr>
+                            <th>Run</th>
+                            <th>Status</th>
+                            <th>Started</th>
+                            <th>Duration</th>
+                            <th>Rows In/Out</th>
+                            <th>Gate</th>
+                            <th>Avg Score</th>
+                            <th>Product Rate</th>
+                            <th>Mode</th>
+                            <th>Dataset</th>
+                            <th>Open</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        
+                        <tr>
+                            <td>
+                                <code title="e12cbdcb-40b6-402a-a439-b488cbb1abc8">e12cbdcb</code>
+                            </td>
+                            <td>COMPLETED</td>
+                            <td>2026-02-25T22:02:33.024405400Z</td>
+                            <td>1s</td>
+                            <td>1 / 0</td>
+                            <td>
+                                
+                                
+                                <span class="text-muted">-</span>
+                            </td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td></td>
+                            <td>smoke v1</td>
+                            <td>
+                                <a class="btn btn-outline-primary btn-sm"
+                                   href="/admin/runs/e12cbdcb-40b6-402a-a439-b488cbb1abc8">Open</a>
+                                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <code title="b82ff65f-e7c9-45a4-8b98-c25a817d1542">b82ff65f</code>
+                            </td>
+                            <td>COMPLETED</td>
+                            <td>2026-02-25T20:28:21.152824100Z</td>
+                            <td>1s</td>
+                            <td>957 / 834</td>
+                            <td>
+                                <span class="badge text-bg-success">PASSED</span>
+                                
+                                
+                            </td>
+                            <td>0.471</td>
+                            <td>85.97%</td>
+                            <td>DISCOVER</td>
+                            <td>dataset v2</td>
+                            <td>
+                                <a class="btn btn-outline-primary btn-sm"
+                                   href="/admin/runs/b82ff65f-e7c9-45a4-8b98-c25a817d1542">Open</a>
+                                
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <code title="2ef9f6c3-5b89-4703-839a-025e3dc246bb">2ef9f6c3</code>
+                            </td>
+                            <td>COMPLETED</td>
+                            <td>2026-02-25T19:01:11.426699800Z</td>
+                            <td>1s</td>
+                            <td>1252 / 1123</td>
+                            <td>
+                                <span class="badge text-bg-success">PASSED</span>
+                                
+                                
+                            </td>
+                            <td>0.399</td>
+                            <td>85.31%</td>
+                            <td>COMPATIBLE</td>
+                            <td>dataset v2</td>
+                            <td>
+                                <a class="btn btn-outline-primary btn-sm"
+                                   href="/admin/runs/2ef9f6c3-5b89-4703-839a-025e3dc246bb">Open</a>
+                                
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>
+</body>
+</html>
+

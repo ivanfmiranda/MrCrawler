@@ -1,0 +1,90 @@
+{
+  "generatedAt" : "2026-02-26T00:49:21.841571800Z",
+  "inputPath" : "datasets\\specblock-smoke2.jsonl",
+  "totalLines" : 3,
+  "parsedLines" : 3,
+  "invalidLines" : 0,
+  "uniqueUrls" : 3,
+  "chunkLength" : {
+    "max" : 343,
+    "avg" : 210.33333333333334,
+    "min" : 81
+  },
+  "chunkLengthDistribution" : {
+    "0-119" : 1,
+    "120-239" : 1,
+    "240-399" : 1,
+    "400-799" : 0,
+    "800-1199" : 0,
+    "1200+" : 0
+  },
+  "topFieldsPresent" : {
+    "chunk" : 3,
+    "datasetVersion" : 3,
+    "id" : 3,
+    "terms" : 3,
+    "title" : 3,
+    "url" : 3
+  },
+  "topTerms" : {
+    "amortecedor" : 1,
+    "filtro" : 1,
+    "freio" : 1,
+    "pastilha" : 1
+  },
+  "topTokens" : {
+    "2016" : 2,
+    "a2058850123" : 2,
+    "abc-1234" : 2,
+    "aplicacao" : 2,
+    "div" : 2,
+    "peso" : 2,
+    "produto" : 2,
+    "section" : 2,
+    "sku" : 2,
+    "table" : 2,
+    "123456789012" : 1,
+    "15x7x6" : 1,
+    "2012" : 1,
+    "2015" : 1,
+    "2017" : 1,
+    "2018" : 1,
+    "299" : 1,
+    "450" : 1,
+    "7894900011517" : 1,
+    "850" : 1,
+    "altura" : 1,
+    "audi" : 1,
+    "caracteristicas" : 1,
+    "civic" : 1,
+    "class" : 1,
+    "codigo" : 1,
+    "com" : 1,
+    "compativel" : 1,
+    "comprimento" : 1,
+    "ean" : 1,
+    "filtro" : 1,
+    "flt778" : 1,
+    "gtin" : 1,
+    "honda" : 1,
+    "largura" : 1,
+    "medidas" : 1,
+    "oem" : 1,
+    "para" : 1,
+    "referencia" : 1,
+    "specifications" : 1
+  },
+  "suspicious" : {
+    "byReason" : {
+      "very_short" : 1
+    },
+    "samples" : [ {
+      "url" : "https://example.com/p3",
+      "preview" : "Produto Filtro de ar com aplicação para Honda Civic 2012 2016 SKU FLT778 R$ 79,90",
+      "reasons" : [ "very_short" ]
+    } ],
+    "rate" : 0.3333333333333333,
+    "chunks" : 1
+  },
+  "invalidSamples" : [ ]
+}

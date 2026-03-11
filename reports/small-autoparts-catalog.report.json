@@ -1,0 +1,120 @@
+{
+  "generatedAt" : "2026-02-26T00:48:08.335571Z",
+  "inputPath" : "datasets\\small-autoparts-catalog.jsonl",
+  "totalLines" : 12,
+  "parsedLines" : 12,
+  "invalidLines" : 0,
+  "uniqueUrls" : 3,
+  "chunkLength" : {
+    "min" : 756,
+    "avg" : 873.6666666666666,
+    "max" : 899
+  },
+  "chunkLengthDistribution" : {
+    "0-119" : 0,
+    "120-239" : 0,
+    "240-399" : 0,
+    "400-799" : 2,
+    "800-1199" : 10,
+    "1200+" : 0
+  },
+  "topFieldsPresent" : {
+    "chunk" : 12,
+    "dataset" : 12,
+    "datasetVersion" : 12,
+    "id" : 12,
+    "runId" : 12,
+    "terms" : 12,
+    "title" : 12,
+    "ts" : 12,
+    "url" : 12
+  },
+  "topTerms" : {
+    "amortecedor" : 11,
+    "filtro" : 2,
+    "bosch" : 1
+  },
+  "topTokens" : {
+    "disponiveis" : 117,
+    "opcoes" : 117,
+    "dianteiro" : 40,
+    "amortecedor" : 39,
+    "kit" : 36,
+    "cofap" : 32,
+    "traseiro" : 26,
+    "par" : 20,
+    "maggion" : 16,
+    "pneu" : 16,
+    "125" : 14,
+    "2012" : 14,
+    "aro" : 14,
+    "para" : 13,
+    "2011" : 12,
+    "2015" : 12,
+    "completa" : 12,
+    "compressor" : 12,
+    "filtro" : 12,
+    "troca" : 12,
+    "revisao" : 11,
+    "wega" : 11,
+    "2020" : 10,
+    "com" : 10,
+    "100" : 9,
+    "150" : 9,
+    "2014" : 9,
+    "2016" : 9,
+    "radiador" : 9,
+    "2017" : 8,
+    "2002" : 7,
+    "2004" : 7,
+    "2008" : 7,
+    "2009" : 7,
+    "2010" : 7,
+    "2018" : 7,
+    "2025" : 7,
+    "biz" : 7,
+    "camara" : 7,
+    "classic" : 7,
+    "honda" : 7,
+    "original" : 7,
+    "tubeless" : 7,
+    "winner" : 7,
+    "2006" : 6,
+    "2007" : 6,
+    "2013" : 6,
+    "boxer" : 6,
+    "corsa" : 6,
+    "diante" : 6,
+    "direito" : 6,
+    "ecosport" : 6,
+    "fan" : 6,
+    "jumper" : 6,
+    "titan" : 6,
+    "100-17" : 5,
+    "160" : 5,
+    "16v" : 5,
+    "allen" : 5,
+    "celta" : 5
+  },
+  "suspicious" : {
+    "rate" : 0.25,
+    "samples" : [ {
+      "reasons" : [ "repetitive" ],
+      "preview" : "2015 A 2022 1 opções disponíveis Kit Amortecedor Completo Traseiro Dianteiro Jumper Ducato Boxer 1 opções disponíveis Pneu Traseiro Maggion 130/70-17 Aro 17 para Fazer 250, CBX 250 Twister com Câmara 1 opções disponíveis...",
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "Par Amortecedor Dianteiro Direito Meriva 2002 A 2012 Cofap 1 opções disponíveis Kit 4 Amortecedor Dianteiro Traseiro Original Cofap Logan Sandero 1.0 2014 a 2020 1 opções disponíveis KIT AMORTECEDOR PEUGEOT BOXER CITROEN...",
+      "url" : "https://www.rhinoautoparts.com.br/amortecedores"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "rtecedor Dianteiro Nissan March 2011 a 2016 Cofap 1 opções disponíveis Kit 4 Amortecedor Dianteiro Traseiro Cofap Chevrolet Corsa Classic Prisma Celta 1994/... 1 opções disponíveis Par Amortecedor Dianteiro Kombi 1957 A ...",
+      "url" : "https://www.rhinoautoparts.com.br/amortecedores"
+    } ],
+    "byReason" : {
+      "repetitive" : 3
+    },
+    "chunks" : 3
+  },
+  "invalidSamples" : [ ]
+}

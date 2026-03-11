@@ -1,0 +1,1140 @@
+{
+  "runId" : "a0d10625-3a8e-4374-bc0d-9ed90af891e3",
+  "generatedAt" : "2026-03-02T03:26:05.151512600Z",
+  "totalCandidates" : 162,
+  "candidates" : [ {
+    "sourceUrl" : "https://www.fullautoparts.com.br/sensor-abs-pajero-tr4-valor-unitario",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-pajero-tr4/sensor-abs-traseiro-pajero-tr4io-0214",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-pajero-tr4/sensor-abs-traseiro-pajero-tr4io-0214",
+    "anchorText" : "Sensor ABS Traseiro Pajero TR4/IO 02/14 R$ 250,00 R$ 220,00 à vista no ou 2x de R$ 125,00 Sem juros",
+    "score" : 0.9,
+    "reasons" : [ "url_product_hint", "price_context", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/loja/central_anteriores.php?loja=655855",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/loja/central_anteriores.php",
+    "anchorText" : "MEUS PEDIDOS",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/loja/redirect_cart_service.php?loja=655855",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/loja/redirect_cart_service.php",
+    "anchorText" : "VER MEU CARRINHO",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-da-mitsubishi-airtrek",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-da-mitsubishi-airtrek",
+    "anchorText" : "Ver categoria",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-de-pajero-sport",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-de-pajero-sport",
+    "anchorText" : "Pajero Sport 98/12",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-l200",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-l200",
+    "anchorText" : "Ver categoria",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-l200-triton",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-l200-triton",
+    "anchorText" : "L-200 Triton",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-mitsubishi-asx",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-mitsubishi-asx",
+    "anchorText" : "Ver categoria",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-outlander",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-outlander",
+    "anchorText" : "Outlander / new outlander",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-pajero-dakar",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-pajero-dakar",
+    "anchorText" : "Pajero Dakar",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-pajero-full",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-pajero-full",
+    "anchorText" : "Ver categoria",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-pajero-tr4",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-pajero-tr4",
+    "anchorText" : "Pajero TR4 / io",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-para-mitsubishi-lancer",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-para-mitsubishi-lancer",
+    "anchorText" : "Ver categoria",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-para-pajero",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-para-pajero",
+    "anchorText" : "Pajero Gls-b",
+    "score" : 0.7,
+    "reasons" : [ "url_product_hint", "url_primary_signal", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/acabamento-direito-entrada-porta-airtrek-0108-mn124828hb",
+    "candidateUrl" : "https://www.fullautoparts.com.br/acabamento-dianteiro-direito-airtrek-0108-mn133150-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/acabamento-dianteiro-direito-airtrek-0108-mn133150-detalhes",
+    "anchorText" : "Acabamento Dianteiro Direito Airtrek 01/08 MN133150 Detalhes R$ 150,00 R$ 132,00 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/asx/acabamento-friso-grade-frontal-superior-asx-1315-6400c961",
+    "candidateUrl" : "https://www.fullautoparts.com.br/acabamento-friso-grade-frontal-mitsubishi-asx-6400c961",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/acabamento-friso-grade-frontal-mitsubishi-asx-6400c961",
+    "anchorText" : "Acabamento Friso Grade Frontal ASX 10/16 6400C961 (Detalhes) R$ 140,00 R$ 123,20 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/outlet",
+    "candidateUrl" : "https://www.fullautoparts.com.br/airtrek/interior/acabamento/forro-do-porta-malas-traseiro-esquerdo-airtrek-20032008-mr456101-detalhes-acendedor-incluido",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/airtrek/interior/acabamento/forro-do-porta-malas-traseiro-esquerdo-airtrek-20032008-mr456101-detalhes-acendedor-incluido",
+    "anchorText" : "Forro Do Porta Malas Traseiro Esquerdo Airtrek 2003/2008 MR456101 Detalhes:[Acendedor Incluido] R$ 135,00 R$ 118,80 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pecas-da-mitsubishi-airtrek",
+    "candidateUrl" : "https://www.fullautoparts.com.br/airtrek/interior/acabamento/retrovisor-dianteiro-esquerdo-airtrek-20032008-012210-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/airtrek/interior/acabamento/retrovisor-dianteiro-esquerdo-airtrek-20032008-012210-detalhes",
+    "anchorText" : "Retrovisor Dianteiro Direito Airtrek 2003/2008 012210 Detalhes R$ 392,70 R$ 345,58 à vista no ou 3x de R$ 130,90 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/espelho-retrovisor-interno-teto-airtrek-2-4-2008-mn124448",
+    "candidateUrl" : "https://www.fullautoparts.com.br/airtrek/interior/espelho-retrovisor-interno-teto-airtrek-20032008-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/airtrek/interior/espelho-retrovisor-interno-teto-airtrek-20032008-detalhes",
+    "anchorText" : "Espelho Retrovisor Interno Teto Airtrek 2003/2008 [Detalhes] R$ 224,40 R$ 197,47 à vista no ou 2x de R$ 112,20 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/airtrek/lataria/exterior",
+    "candidateUrl" : "https://www.fullautoparts.com.br/airtrek/lataria/exterior/parabarro-dianteiro-direito-airtrek-2007-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/airtrek/lataria/exterior/parabarro-dianteiro-direito-airtrek-2007-detalhes",
+    "anchorText" : "Parabarro Dianteiro Direito Airtrek 2007 (Detalhes) R$ 250,00 R$ 220,00 à vista no ou 2x de R$ 125,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/airtrek/lataria",
+    "candidateUrl" : "https://www.fullautoparts.com.br/airtrek/lataria/exterior/tampa-portinhola-tanque-de-combustivel-airtrek-20032008-detalhes-contem-alguns-arranhoes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/airtrek/lataria/exterior/tampa-portinhola-tanque-de-combustivel-airtrek-20032008-detalhes-contem-alguns-arranhoes",
+    "anchorText" : "Tampa Portinhola Tanque De Combustivel Airtrek 2003/2008 [Detalhes] R$ 123,42 R$ 108,61 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/airtrek/mecanica",
+    "candidateUrl" : "https://www.fullautoparts.com.br/airtrek/mecanica/suspensao-e-direcao/cinto-traseiro-esquerdo-airtrek-20032008-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/airtrek/mecanica/suspensao-e-direcao/cinto-traseiro-esquerdo-airtrek-20032008-detalhes",
+    "anchorText" : "Cinto Traseiro Esquerdo Airtrek 2003/2008 [Detalhes] R$ 280,50 R$ 246,84 à vista no ou 2x de R$ 140,25 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/outlet",
+    "candidateUrl" : "https://www.fullautoparts.com.br/asx/interior/acabamento/forro-de-porta-traseira-esquerda-asx-20112015-7222a537-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/asx/interior/acabamento/forro-de-porta-traseira-esquerda-asx-20112015-7222a537-detalhes",
+    "anchorText" : "Forro De Porta Traseira Esquerda Asx 2011/2015 7222A537 (Detalhes) R$ 135,00 R$ 118,80 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/asx/mecanica/suspensao-e-direcao",
+    "candidateUrl" : "https://www.fullautoparts.com.br/asx/mecanica/suspensao-e-direcao/homocinetica-dianteira-esquerda-asx-20112015-detalhes-",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/asx/mecanica/suspensao-e-direcao/homocinetica-dianteira-esquerda-asx-20112015-detalhes-",
+    "anchorText" : "Homocinetica Dianteira Esquerda ASX 2011/2015 [Detalhes] R$ 729,30 R$ 641,78 à vista no ou 6x de R$ 121,55 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/roda-avulsa-aro-17-mitsubishi-original-105081",
+    "candidateUrl" : "https://www.fullautoparts.com.br/asx/roda-5-furos-aro-17-mitsubishi-asx-detalhes-131763",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/asx/roda-5-furos-aro-17-mitsubishi-asx-detalhes-131763",
+    "anchorText" : "Roda 5 Furos Aro 17 Mitsubishi ASX (detalhes) R$ 367,20 R$ 323,14 à vista no ou 3x de R$ 122,40 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/alto-falante-porta-pajero-full-2005",
+    "candidateUrl" : "https://www.fullautoparts.com.br/auto-falante-porta-pajero-full-original",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/auto-falante-porta-pajero-full-original",
+    "anchorText" : "Alto Falante Porta Pajero Full Original (produto com detalhes) R$ 76,50 R$ 67,32 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/defletor-ventoinha-pajero-full-diesel-01-19-mr404894-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/defletor-ventoinha-full-diesel-mr404894-mr497044-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/defletor-ventoinha-full-diesel-mr404894-mr497044-detalhes",
+    "anchorText" : "Defletor Ventoinha Full Diesel MR404894 MR497044 DETALHES R$ 180,00 R$ 158,40 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/defletor-ventoinha-full-diesel-mr404894-mr497044-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/defletor-ventoinha-pajero-full-diesel-01-19-mr404894-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/defletor-ventoinha-pajero-full-diesel-01-19-mr404894-detalhes",
+    "anchorText" : "Defletor Ventoinha Pajero Full Diesel 01/07 - MR404894 (DETALHES) R$ 187,39 R$ 164,90 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/eclipse",
+    "candidateUrl" : "https://www.fullautoparts.com.br/eclipse/interior/acabamento/farol-dianteiro-l-e-eclipse-cross-1819-8301d067-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/eclipse/interior/acabamento/farol-dianteiro-l-e-eclipse-cross-1819-8301d067-detalhes",
+    "anchorText" : "Farol Dianteiro L.E Eclipse Cross 18/19 8301D067 (Detalhes) R$ 980,00 R$ 862,40 à vista no ou 6x de R$ 163,33 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/outlet",
+    "candidateUrl" : "https://www.fullautoparts.com.br/forro-porta-dianteira-pajero-full-2-portas-2001-ha-2007",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/forro-porta-dianteira-pajero-full-2-portas-2001-ha-2007",
+    "anchorText" : "Forro Porta Dianteira Direita Pajero Full 3 Portas 2001/2007 MR39111 [Detalhes] R$ 561,00 R$ 493,68 à vista no ou 5x de R$ 112,20 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/galant/lataria/parachoque",
+    "candidateUrl" : "https://www.fullautoparts.com.br/galant/lataria/parachoque/parachoque-traseiro-galant-v6-2-5-1997-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/galant/lataria/parachoque/parachoque-traseiro-galant-v6-2-5-1997-detalhes",
+    "anchorText" : "Parachoque Traseiro Galant V6 2.5 1997 (Detalhes) R$ 250,00 R$ 220,00 à vista no ou 2x de R$ 125,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/jogo-rodas-pajero-full-2008-aro-17",
+    "candidateUrl" : "https://www.fullautoparts.com.br/jogo-4-rodas-6-furos-aro-16-pajero-full-0107-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/jogo-4-rodas-6-furos-aro-16-pajero-full-0107-detalhes",
+    "anchorText" : "Jogo Roda 6 Furos Aro 16 Pajero Full 01/07 (detalhes) R$ 1.450,00 R$ 1.276,00 à vista no ou 6x de R$ 241,67 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/roda-avulsa-aro-17-6-furos-pajero-sport-0811",
+    "candidateUrl" : "https://www.fullautoparts.com.br/jogo-rodas-pajero-full-2008-aro-17",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/jogo-rodas-pajero-full-2008-aro-17",
+    "anchorText" : "Roda Aro 17 6 Furos Pajero Full 01/07 Detalhes R$ 510,00 R$ 448,80 à vista no ou 5x de R$ 102,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/l-200-outdoor-gls-hpe/lataria",
+    "candidateUrl" : "https://www.fullautoparts.com.br/l-200-outdoor-gls-hpe/lataria/exterior/cobertura-entrada-de-ar-frontal-l200-outdoor-20022008-mr109226-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/l-200-outdoor-gls-hpe/lataria/exterior/cobertura-entrada-de-ar-frontal-l200-outdoor-20022008-mr109226-detalhes",
+    "anchorText" : "Cobertura Entrada De Ar Frontal L200 Outdoor 2002/2008 MR109226 (Detalhes) R$ 187,39 R$ 164,90 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/chave-seta-farois-triton-2008",
+    "candidateUrl" : "https://www.fullautoparts.com.br/l-200/interruptor-coluna-de-direcao-l-200-20032018-8600a523-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/l-200/interruptor-coluna-de-direcao-l-200-20032018-8600a523-detalhes",
+    "anchorText" : "Chave Seta L200 Triton Sport 17/22 8600A523 (Detalhes) R$ 765,00 R$ 673,20 à vista no ou 6x de R$ 127,50 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer-evolution-ralliart/montante-cubo-roda-dianteiro-esquerdo-lancer-ralliart-1112",
+    "candidateUrl" : "https://www.fullautoparts.com.br/lancer-evolution-ralliart/farol-dianteiro-esquerdo-lancer-ralliart-1112-8301c347",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/lancer-evolution-ralliart/farol-dianteiro-esquerdo-lancer-ralliart-1112-8301c347",
+    "anchorText" : "Farol Dianteiro Esquerdo Lancer Ralliart 11/12 (Detalhes) 8301C347 R$ 750,00 R$ 660,00 à vista no ou 6x de R$ 125,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/eletrica/farois",
+    "candidateUrl" : "https://www.fullautoparts.com.br/lancer/eletrica/farois/farol-dianteiro-lado-esquerdo-lancer-1998-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/lancer/eletrica/farois/farol-dianteiro-lado-esquerdo-lancer-1998-detalhes",
+    "anchorText" : "Farol Dianteiro Lado Esquerdo Lancer 1998 (Detalhes) R$ 200,00 R$ 176,00 à vista no ou 2x de R$ 100,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/eletrica/som-automotivo",
+    "candidateUrl" : "https://www.fullautoparts.com.br/lancer/eletrica/som-automotivo/tela-central-radio-multimidia-lancer-2011-2014",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/lancer/eletrica/som-automotivo/tela-central-radio-multimidia-lancer-2011-2014",
+    "anchorText" : "Tela Central Radio Multimidia Lancer 2011/ 2014 [Detalhes] R$ 510,00 R$ 448,80 à vista no ou 5x de R$ 102,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/lataria/parachoque",
+    "candidateUrl" : "https://www.fullautoparts.com.br/lancer/lataria/parachoque/moldura-acabamento-superior-painel-lancer-1218-8060a053zz-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/lancer/lataria/parachoque/moldura-acabamento-superior-painel-lancer-1218-8060a053zz-detalhes",
+    "anchorText" : "Moldura Acabamento Superior Painel Lancer 12/18 8060A053ZZ (Detalhes) R$ 200,00 R$ 176,00 à vista no ou 2x de R$ 100,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pecas-para-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/lancer/lataria/tetos/teto-mitsubishi-lancer-20122018-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/lancer/lataria/tetos/teto-mitsubishi-lancer-20122018-detalhes",
+    "anchorText" : "Teto Cinza Lancer 12/18 (Detalhes) R$ 1.100,00 R$ 968,00 à vista no ou 6x de R$ 183,33 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/mecanica/motor",
+    "candidateUrl" : "https://www.fullautoparts.com.br/lancer/mecanica/motor/suporte-condensador-ac-lancer-1218-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/lancer/mecanica/motor/suporte-condensador-ac-lancer-1218-detalhes",
+    "anchorText" : "Suporte Condensador A/C Lancer 12/18 (Detalhes) R$ 140,00 R$ 123,20 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/mecanica",
+    "candidateUrl" : "https://www.fullautoparts.com.br/lancer/mecanica/suspensao-e-direcao/cano-oleo-entrada-caixa-de-direcao-lancer-20082018",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/lancer/mecanica/suspensao-e-direcao/cano-oleo-entrada-caixa-de-direcao-lancer-20082018",
+    "anchorText" : "Cano Óleo Entrada Caixa De Direção Lancer 2008/2018[Contem Detalhes] R$ 179,52 R$ 157,98 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/mecanica",
+    "candidateUrl" : "https://www.fullautoparts.com.br/lancer/mecanica/suspensao-e-direcao/semi-eixo-homocinetica-dianteira-esquerda-lancer-20112016-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/lancer/mecanica/suspensao-e-direcao/semi-eixo-homocinetica-dianteira-esquerda-lancer-20112016-detalhes",
+    "anchorText" : "Semi-Eixo Homocinética Dianteira Esquerda Lancer 2011/2016 3715A645 [Detalhes] R$ 561,00 R$ 493,68 à vista no ou 5x de R$ 112,20 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/mitsubishi-mirage",
+    "candidateUrl" : "https://www.fullautoparts.com.br/mirage/lanterna-pisca-dianteira-direita-mirage-9296-mb929458-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/mirage/lanterna-pisca-dianteira-direita-mirage-9296-mb929458-detalhes",
+    "anchorText" : "Lanterna Pisca Dianteira Direita Mirage 92/96 MB929458 (Detalhes) R$ 190,00 R$ 167,20 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/mitsubishi-mirage",
+    "candidateUrl" : "https://www.fullautoparts.com.br/mirage/lanterna-pisca-dianteira-esquerda-mirage-9296-mb929457",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/mirage/lanterna-pisca-dianteira-esquerda-mirage-9296-mb929457",
+    "anchorText" : "Lanterna Pisca Dianteira Esquerda Mirage 92/96 MB929457 (Detalhes) R$ 190,00 R$ 167,20 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/difusor-de-ar-central-lado-esquerdo-pajero-full-0107",
+    "candidateUrl" : "https://www.fullautoparts.com.br/moldura-difusor-de-ar-esquerdo-mitsubishi-pajero-full-03-07",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/moldura-difusor-de-ar-esquerdo-mitsubishi-pajero-full-03-07",
+    "anchorText" : "Moldura Difusor Ar Lado Esquerdo Pajero Full 01/07 MR402451 (Detalhes) R$ 90,00 R$ 79,20 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/moldura-placa-pajero-gls-b-99",
+    "candidateUrl" : "https://www.fullautoparts.com.br/moldura-luz-placa-pajero-gls-b-99",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/moldura-luz-placa-pajero-gls-b-99",
+    "anchorText" : "Moldura Luz Placa Pajero Gls-b 99 (Com detalhes) R$ 260,00 R$ 228,80 à vista no ou 2x de R$ 130,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/reservatorio-fluido-freio-pajero-full-0820-mr527711-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/eletrica/farois/farol-dianteiro-esquerdo-pajero-full-08-18",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/eletrica/farois/farol-dianteiro-esquerdo-pajero-full-08-18",
+    "anchorText" : "Farol Dianteiro Direito Pajero Full 08/20 8301C138 (Detalhes) R$ 950,00 R$ 836,00 à vista no ou 6x de R$ 158,33 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/interior",
+    "candidateUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/interior/acabamento/lameiro-traseiro-l-e-hyundai-hr-2019-74485-t7t-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/interior/acabamento/lameiro-traseiro-l-e-hyundai-hr-2019-74485-t7t-detalhes",
+    "anchorText" : "Lameiro Traseiro L.E Hyundai Hr 2019 74485-T7t (Detalhes) R$ 90,00 R$ 79,20 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pecas-outlander",
+    "candidateUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/lataria/parachoque/para-choque-dianteiro-outlander-20162019-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/lataria/parachoque/para-choque-dianteiro-outlander-20162019-detalhes",
+    "anchorText" : "Para-Choque Traseiro Outlander 2016/2019 [Detalhes] R$ 897,60 R$ 789,89 à vista no ou 6x de R$ 149,60 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/junta-cabecote-outlander-3-0-v6-gasolina-1005b210",
+    "candidateUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/mecanica/motor/cabecote-traseiro-outlander-20072020",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/mecanica/motor/cabecote-traseiro-outlander-20072020",
+    "anchorText" : "Cabeçote Direito Outlander V6 3.0 08/20 1005C290 (Detalhes) R$ 1.530,00 R$ 1.346,40 à vista no ou 6x de R$ 255,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/mecanica",
+    "candidateUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/mecanica/rodas/roda-avulsa-aro-18-outlander-20072019-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/mecanica/rodas/roda-avulsa-aro-18-outlander-20072019-detalhes",
+    "anchorText" : "Roda Avulsa Aro 18 Outlander 2007/2019 (Detalhes) R$ 500,00 R$ 440,00 à vista no ou 5x de R$ 100,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/mecanica",
+    "candidateUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/mecanica/rodas/roda-avulsa-aro-18-outlander-20072019-detalhes-166055",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/outlander-new-outlander/mecanica/rodas/roda-avulsa-aro-18-outlander-20072019-detalhes-166055",
+    "anchorText" : "Roda Avulsa Aro 18 Outlander 2007/2019 (Detalhes) R$ 500,00 R$ 440,00 à vista no ou 5x de R$ 100,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/outros-veiculos/mecanica/freio",
+    "candidateUrl" : "https://www.fullautoparts.com.br/outros-veiculos/mecanica/freio/hidrovacuo-hyundai-hr-2019-detalhes-586004f310",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/outros-veiculos/mecanica/freio/hidrovacuo-hyundai-hr-2019-detalhes-586004f310",
+    "anchorText" : "Hidrovácuo Hyundai Hr 2019 (Detalhes) 586004F310 R$ 200,00 R$ 176,00 à vista no ou 2x de R$ 100,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/painel-de-instrumentos-original-kia-sorento-automatico",
+    "candidateUrl" : "https://www.fullautoparts.com.br/outros-veiculos/moldura-painel-de-instrumentos-kia-sorento-04-09-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/outros-veiculos/moldura-painel-de-instrumentos-kia-sorento-04-09-detalhes",
+    "anchorText" : "Moldura Painel De Instrumentos Kia Sorento 04 / 09 DETALHES R$ 149,92 R$ 131,93 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/outros-veiculos/moldura-painel-de-instrumentos-kia-sorento-04-09-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/outros-veiculos/moldura-tampa-painel-l-e-kia-sorento-04-09",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/outros-veiculos/moldura-tampa-painel-l-e-kia-sorento-04-09",
+    "anchorText" : "Moldura Tampa Painel L.E Kia Sorento 04 / 09 DETALHES R$ 137,43 R$ 120,94 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/outros-veiculos/moldura-painel-de-instrumentos-kia-sorento-04-09-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/outros-veiculos/painel-de-instrumento-velocimetro-kia-sorento-04-09-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/outros-veiculos/painel-de-instrumento-velocimetro-kia-sorento-04-09-detalhes",
+    "anchorText" : "Painel De Instrumento Velocímetro Kia Sorento 04 / 09 DETALHES R$ 249,87 R$ 219,89 à vista no ou 2x de R$ 124,94 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/porta-objeto-traseiro-console-central-kia-sorento-2005-2009",
+    "candidateUrl" : "https://www.fullautoparts.com.br/outros-veiculos/porta-objeto-console-central-kia-sorento-04-09-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/outros-veiculos/porta-objeto-console-central-kia-sorento-04-09-detalhes",
+    "anchorText" : "Porta Objeto Console Central Kia Sorento 04 / 09 DETALHES R$ 187,39 R$ 164,90 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-dakar/mecanica/rodas/cubo-de-roda-com-rolamento-l200-triton-pajero-dakar-20072020-detalhes-nao-contem-parafusos",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-dakar/mecanica/rodas/cubo-de-roda-com-rolamento-l200-triton-pajero-dakar-20072020-detalhes-nao-contem-parafusos",
+    "anchorText" : "Cubo de Roda L200 Triton /Pajero Dakar 2007/2020[Detalhes: [Não Contem Parafusos] R$ 80,00 R$ 70,40 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/acabamento-da-coluna-lado-esquerdo-pajero-full-2006",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/acabamento-coluna-lateral-lado-esquerdo-pajero-full-0107-mr616970-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/acabamento-coluna-lateral-lado-esquerdo-pajero-full-0107-mr616970-detalhes",
+    "anchorText" : "Acabamento Coluna Lateral Lado Esquerdo Pajero Full 01/07 MR616970 (Detalhes) R$ 100,00 R$ 88,00 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/braco-alavanca-macaco-pajero-full",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/apoio-de-braco-com-porta-objetos-e-acendedor-pajero-full-3-portas",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/apoio-de-braco-com-porta-objetos-e-acendedor-pajero-full-3-portas",
+    "anchorText" : "Apoio de Braço Pajero Full 2001/2007 [Detalhes] R$ 785,40 R$ 691,15 à vista no ou 6x de R$ 130,90 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/reservatorio-fluido-freio-pajero-full-0820-mr527711-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/borracha-capo-pajero-full-0820-5902a017",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/borracha-capo-pajero-full-0820-5902a017",
+    "anchorText" : "Borracha Capô Pajero Full 08/20 5902A017 (Detalhes) R$ 250,00 R$ 220,00 à vista no ou 2x de R$ 125,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/duto-entrada-filtro-ar-pajero-full-0107-mr481402-156415",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/cano-ligacao-filtro-ar-pajero-full-3-8-v6-0107-mr481402-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/cano-ligacao-filtro-ar-pajero-full-3-8-v6-0107-mr481402-detalhes",
+    "anchorText" : "Cano Ligação Filtro Ar Pajero Full 3.8 V6 01/07 MR481402 (Detalhes) R$ 180,00 R$ 158,40 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/eletrica/sensores/sensor-abertura-porta-pajero-full-20012018-detalhes-nao-contem-acabamento",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/chicote-acendedor-cigarros-mitsubishi-pajero-full-mr456367",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/chicote-acendedor-cigarros-mitsubishi-pajero-full-mr456367",
+    "anchorText" : "Chicote Acendedor Cigarros Pajero Full 2001/2018 MR456367 [Detalhes] R$ 91,80 R$ 80,78 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/suporte-ventoinha-condensador-ac-pajero-full-0107-mr500878-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/comando-ac-traseiro-pajero-full-0107-mr500176-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/comando-ac-traseiro-pajero-full-0107-mr500176-detalhes",
+    "anchorText" : "Comando A/C Traseiro Pajero Full 01/07 MR500176 (Detalhes) R$ 150,00 R$ 132,00 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/comando-do-piloto-botao-volante-pajero-full-8602a006-",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/comando-do-piloto-botao-volante-pajero-full-8602a006",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/comando-do-piloto-botao-volante-pajero-full-8602a006",
+    "anchorText" : "Comando Piloto Bot�o Volante Pajero Full 8602a006 Com detalhes - leia descri��o R$ 80,00 R$ 70,40 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/reservatorio-fluido-freio-pajero-full-0820-mr527711-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/defletor-radiador-pajero-full-0107-mr993038-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/defletor-radiador-pajero-full-0107-mr993038-detalhes",
+    "anchorText" : "Defletor Radiador Pajero Full 3.8 V6 08/20 MR404898 (Detalhes) R$ 290,00 R$ 255,20 à vista no ou 2x de R$ 145,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/luz-de-cortesia-retrovisor-pajero-full-3-2-2018-7632a107",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/eletrica/retrovisores/pe-retrovisor-esquerdo-pajero-full-20082012-detalhes-com-suporte-7632a107",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/eletrica/retrovisores/pe-retrovisor-esquerdo-pajero-full-20082012-detalhes-com-suporte-7632a107",
+    "anchorText" : "Pé Retrovisor Esquerdo Pajero Full 08/12 7632A107 (Detalhes) R$ 110,00 R$ 96,80 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/sensor-abertura-porta-mitsubishi-l200-outdoor-passageiros",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/eletrica/sensores/sensor-abertura-porta-pajero-full-20012018-detalhes-nao-contem-acabamento",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/eletrica/sensores/sensor-abertura-porta-pajero-full-20012018-detalhes-nao-contem-acabamento",
+    "anchorText" : "Sensor Abertura Porta Pajero Full 2001/2018 [Detalhes] R$ 145,86 R$ 128,36 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/farol-lado-esquerdo-pajero-full-0107-mr548035-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/farol-esquerdo-pajero-full-0107-mn133749",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/farol-esquerdo-pajero-full-0107-mn133749",
+    "anchorText" : "Farol Esquerdo Pajero Full 01/07 MN133749 (Detalhes) R$ 220,00 R$ 193,60 à vista no ou 2x de R$ 110,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/farol-milha-lado-direito-pajero-full-0107-mr508190",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/farol-lado-direito-pajero-full-0107-8301c944",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/farol-lado-direito-pajero-full-0107-8301c944",
+    "anchorText" : "Farol Lado Direito Pajero Full 01/07 8301C944 (detalhes) R$ 200,00 R$ 176,00 à vista no ou 2x de R$ 100,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/moldura-difusor-de-ar-esquerdo-mitsubishi-pajero-full-03-07",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/farol-lado-esquerdo-pajero-full-0107-mr548035-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/farol-lado-esquerdo-pajero-full-0107-mr548035-detalhes",
+    "anchorText" : "Farol Lado Esquerdo Pajero Full 01/07 MR548035 (Detalhes) R$ 220,00 R$ 193,60 à vista no ou 2x de R$ 110,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/frizo-grade-parachoque-lado-esquerdo-pajero-full-2018",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/friso-cromado-lateral-esquerdo-grade-pajero-full-7450a771",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/friso-cromado-lateral-esquerdo-grade-pajero-full-7450a771",
+    "anchorText" : "Friso Cromado Lateral Esquerdo Grade Pajero Full 08/20 7450A771 (Detalhes) R$ 153,92 R$ 135,45 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/acabamento-carpe-porta-mala-lado-esquerdo-pajero-full-20162018",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/acabamento/acabamento-porta-mala-traseiro-direito-pajero-full-20082018-mr391266-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/acabamento/acabamento-porta-mala-traseiro-direito-pajero-full-20082018-mr391266-detalhes",
+    "anchorText" : "Acabamento Porta Mala Traseiro Direito Pajero Full 2008/2018 MR391266 [Detalhes] R$ 280,50 R$ 246,84 à vista no ou 2x de R$ 140,25 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/friso-acabamento-tampa-traseiro-pajero-full-03-07",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/acabamento/friso-acabamento-tampa-traseiro-esquerdo-pajero-full-20012007-mn117239-detalhes-prata",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/acabamento/friso-acabamento-tampa-traseiro-esquerdo-pajero-full-20012007-mn117239-detalhes-prata",
+    "anchorText" : "Friso Acabamento Tampa Traseiro Esquerdo Pajero Full 2001/2007 MN117239 Detalhes [Prata] R$ 120,00 R$ 105,60 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/friso-alargador-traseiro-esquerdo-pajero-full-08-16",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/acabamento/friso-alargador-traseiro-esquerdo-pajero-full-20012003-mr478781-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/acabamento/friso-alargador-traseiro-esquerdo-pajero-full-20012003-mr478781-detalhes",
+    "anchorText" : "Friso Alargador Traseiro Esquerdo Pajero Full 2001/2007 MR478781 [Detalhes] R$ 224,40 R$ 197,47 à vista no ou 2x de R$ 112,20 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/air-bag-banco-pajero-full-2001-ate-2017",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/bancos/banco-dianteiro-esquerdo-pajero-full-20012007-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/bancos/banco-dianteiro-esquerdo-pajero-full-20012007-detalhes",
+    "anchorText" : "Banco Dianteiro Esquerdo Pajero Full 2001/2007 [Detalhes] R$ 250,00 R$ 220,00 à vista no ou 2x de R$ 125,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/bancos",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/bancos/banco-traseiro-direito-pajero-full-20012007-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/bancos/banco-traseiro-direito-pajero-full-20012007-detalhes",
+    "anchorText" : "Banco Traseiro Direito Pajero Full 2001/2007 (Detalhes) R$ 290,00 R$ 255,20 à vista no ou 2x de R$ 145,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/forro-porta-dianteira-pajero-full-2-portas-2001-ha-2007",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/forros/forro-porta-dianteira-esquerda-pajero-full-3-portas-20012007-mr39110-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/forros/forro-porta-dianteira-esquerda-pajero-full-3-portas-20012007-mr39110-detalhes",
+    "anchorText" : "Forro Porta Dianteira Esquerda Pajero Full 3 Portas 2001/2007 MR39110 [Detalhes] R$ 135,00 R$ 118,80 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/porta-trecos-pajero-full-3-8-20012020-detalhes-xr444915",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/porta-trecos-pajero-full-20012020-detalhes-inclui-acendedor-de-isqueiro-xr444915",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/porta-trecos-pajero-full-20012020-detalhes-inclui-acendedor-de-isqueiro-xr444915",
+    "anchorText" : "Porta Trecos Pajero Full 3.8 2001/2020 Detalhes:[Inclui Acendedor De Isqueiro] XR444915 R$ 235,62 R$ 207,35 à vista no ou 2x de R$ 117,81 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/alternador-12v-120a-pajero-full-3-8-v6-0809-gasolina-1800a117",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/porta-trecos-pajero-full-3-8-20012020-detalhes-xr444915",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/porta-trecos-pajero-full-3-8-20012020-detalhes-xr444915",
+    "anchorText" : "Porta Trecos Pajero Full 3.8 2001/2020 [Detalhes] XR444915 R$ 234,60 R$ 206,45 à vista no ou 2x de R$ 117,30 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/radiador-de-oleo-pajero-full-3-8-gasolina-20012007-mr404903-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/tampas/tampa-do-tanque-de-gasolina-pajero-full-20012007-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/tampas/tampa-do-tanque-de-gasolina-pajero-full-20012007-detalhes",
+    "anchorText" : "Tampa Do Tanque De Gasolina Pajero Full 2001/2007 [Detalhes] R$ 140,25 R$ 123,42 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/interior/protetor-capo-dianteiro-antichamas-pajero-full-20012007",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/capo-pajero-full-20012007-preto-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/capo-pajero-full-20012007-preto-detalhes",
+    "anchorText" : "Capo Pajero Full 2001/2007 [Preto] [Detalhes] R$ 1.020,00 R$ 897,60 à vista no ou 6x de R$ 170,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/forro-porta-dianteira-pajero-full-2-portas-2001-ha-2007",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/exterior/moldura-aplique-porta-dianteira-direita-pajero-full-20012007-mr47857-detalhes-preto",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/exterior/moldura-aplique-porta-dianteira-direita-pajero-full-20012007-mr47857-detalhes-preto",
+    "anchorText" : "Moldura Aplique Porta Dianteira Direita Pajero Full 2001/2007 MR47857 [Detalhes] Preto R$ 510,00 R$ 448,80 à vista no ou 5x de R$ 102,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/exterior/moldura-aplique-porta-traseira-esquerda-pajero-full-20012007-preto-mn117291",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/exterior/moldura-aplique-porta-traseira-esquerda-pajero-full-20012007-preto-mn117291",
+    "anchorText" : "Moldura Aplique Porta Traseira Direita Pajero Full 2001/2007 Preto MN117292 [Detalhes] R$ 504,90 R$ 444,31 à vista no ou 5x de R$ 100,98 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/paralama-dianteiro-esquerdo-pajero-full-20012007-prata",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/exterior/paralama-dianteiro-direito-pajero-full-20012007-preto-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/exterior/paralama-dianteiro-direito-pajero-full-20012007-preto-detalhes",
+    "anchorText" : "Paralama Dianteiro Direito Pajero Full 2001/2007 [Preto] [Detalhes] R$ 356,00 R$ 313,28 à vista no ou 3x de R$ 118,67 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/friso-alargador-paralama-dianteiro-direito-pajero-full-01-03",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/exterior/paralama-dianteiro-esquerdo-pajero-full-20012007-preto-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/exterior/paralama-dianteiro-esquerdo-pajero-full-20012007-preto-detalhes",
+    "anchorText" : "Paralama Dianteiro Esquerdo Pajero Full 2001/2007 [Preto] [Detalhes] R$ 350,00 R$ 308,00 à vista no ou 3x de R$ 116,67 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/alma-parachoque-traseiro-pajero-full-0107-mr485721",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/parachoque/alma-parachoque-dianteiro-pajero-full-0107-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/parachoque/alma-parachoque-dianteiro-pajero-full-0107-detalhes",
+    "anchorText" : "Alma Parachoque Dianteiro Pajero Full 01/07 (Detalhes) R$ 175,00 R$ 154,00 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/parachoque",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/parachoque/parachoque-dianteiro-pajero-full-20012007-preto",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/parachoque/parachoque-dianteiro-pajero-full-20012007-preto",
+    "anchorText" : "Parachoque Dianteiro Pajero Full 2001/2007 [Preto] [Detalhes] R$ 612,00 R$ 538,56 à vista no ou 6x de R$ 102,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/tampa-traseira-porta-malas-pajero-full-2001-2003-com-vidro",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/porta-mala/tampa-traseira-do-porta-malas-pajero-full-2006-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/porta-mala/tampa-traseira-do-porta-malas-pajero-full-2006-detalhes",
+    "anchorText" : "Tampa Traseira Do Porta Malas Pajero Full 2006 (Detalhes) R$ 500,00 R$ 440,00 à vista no ou 5x de R$ 100,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/rede-tampa-porta-malas-pajero-full-2001-07",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/porta-malas/tampa-traseira-do-porta-malas-pajero-full-20012007-preta-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/porta-malas/tampa-traseira-do-porta-malas-pajero-full-20012007-preta-detalhes",
+    "anchorText" : "Tampa Traseira Do Porta Malas Pajero Full 2001/2007 [Preta] [Detalhes] R$ 500,00 R$ 440,00 à vista no ou 5x de R$ 100,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/forro-porta-dianteira-pajero-full-2-portas-2001-ha-2007",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/forro-porta-dianteira-esquerda-pajero-full-20012007-mr311071-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/forro-porta-dianteira-esquerda-pajero-full-20012007-mr311071-detalhes",
+    "anchorText" : "Forro Porta Dianteira Esquerda Pajero Full 2001/2007 MR311071 [Detalhes] R$ 135,00 R$ 118,80 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/forro-porta-dianteira-pajero-full-2-portas-2001-ha-2007",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/forro-porta-traseira-esquerda-pajero-full-20012007-mr3911553-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/forro-porta-traseira-esquerda-pajero-full-20012007-mr3911553-detalhes",
+    "anchorText" : "Forro Porta Traseira Esquerda Pajero Full 2001/2007 MR3911553 [Detalhes] R$ 135,00 R$ 118,80 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/guia-vidro-traseiro-direito-pajero-tr4-0212-mr380602-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/guia-vidro-traseiro-direito-pajero-tr4-0212-mr380602-detalhes",
+    "anchorText" : "Guia Vidro Traseiro Direito Pajero Tr4 02/12 MR380602 (Detalhes) R$ 70,00 R$ 61,60 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lateral-traseira-superior-mitsubishi-pajero-full-2001-a-2007",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/porta-traseira-l-d-pajero-full-2001-a-2007-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/porta-traseira-l-d-pajero-full-2001-a-2007-detalhes",
+    "anchorText" : "Porta Traseira L.D Pajero Full 2001 Á 2007 (Detalhes) R$ 290,00 R$ 255,20 à vista no ou 2x de R$ 145,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/porta-traseira-l-e-pajero-full-2001a-2007-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/portas/porta-traseira-l-e-pajero-full-2001a-2007-detalhes",
+    "anchorText" : "Porta Traseira L.E Pajero Full 2001Á 2007 (Detalhes) R$ 290,00 R$ 255,20 à vista no ou 2x de R$ 145,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/friso-alargador-tras-direito-pajero-full-3-portas-2003-2007",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/tetos/friso-de-teto-direito-pajero-full-3-portas-20012007-preto-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/lataria/tetos/friso-de-teto-direito-pajero-full-3-portas-20012007-preto-detalhes",
+    "anchorText" : "Friso De Teto Direito Pajero Full 3 Portas 2001/2007 [Preto] [Detalhes] R$ 459,00 R$ 403,92 à vista no ou 4x de R$ 114,75 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/ventilador-ar-condicionado-traseira-mitsubishi-pajero-full-01-07",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/climatizacao/caixa-ar-condicionado-painel-pajero-full-0107-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/climatizacao/caixa-ar-condicionado-painel-pajero-full-0107-detalhes",
+    "anchorText" : "Caixa Ar Condicionado Painel Pajero Full 01/07 (Detalhes) R$ 250,00 R$ 220,00 à vista no ou 2x de R$ 125,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/acabamento-caixa-de-ar-pajero-full-20012007",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/climatizacao/caixa-de-ar-condicionado-completa-pajero-full-20012007-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/climatizacao/caixa-de-ar-condicionado-completa-pajero-full-20012007-detalhes",
+    "anchorText" : "Caixa De Ar Condicionado Pajero Full 2001/2007 [Detalhes] R$ 250,00 R$ 220,00 à vista no ou 2x de R$ 125,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/climatizacao",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/climatizacao/ventoinha-eletroventilador-full-2013-detalhes-mr500911",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/climatizacao/ventoinha-eletroventilador-full-2013-detalhes-mr500911",
+    "anchorText" : "Ventoinha Eletroventilador Full 2013 (Detalhes) Mr500911 R$ 450,00 R$ 396,00 à vista no ou 4x de R$ 112,50 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/reservatorio-gas-central-abs-pajero-full",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/freio/reservatorio-central-abs-pajero-full-20012007-detalhes-nao-contem-tampa",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/freio/reservatorio-central-abs-pajero-full-20012007-detalhes-nao-contem-tampa",
+    "anchorText" : "Reservátorio Central ABS Pajero Full 2001/2007 Detalhes:[Não Contem Tampa] R$ 306,00 R$ 269,28 à vista no ou 3x de R$ 102,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/suporte-filtro-combustivel-pajero-full-0107-3-2-diesel",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/motor/suporte-cavalete-filtro-de-oleo-pajero-full-20012007-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/motor/suporte-cavalete-filtro-de-oleo-pajero-full-20012007-detalhes",
+    "anchorText" : "Suporte Cavalete Filtro Combustível Pajero Full 01/07 MR450555 (Detalhes) R$ 612,00 R$ 538,56 à vista no ou 6x de R$ 102,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/coifa-caixa-direcao-mr510272-pajero-full-0118",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/suspensao-e-direcao/caixa-de-direcao-pajero-full-20012020-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/suspensao-e-direcao/caixa-de-direcao-pajero-full-20012020-detalhes",
+    "anchorText" : "Caixa Direção Pajero Full 2001/2020 (Detalhes) R$ 1.750,00 R$ 1.540,00 à vista no ou 6x de R$ 291,67 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/usado-pinhao-e-coroa-jg-diferencial-mr516562",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/transmissao/pinhao-cardan-dianteiro-pajero-full-20082019",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/mecanica/transmissao/pinhao-cardan-dianteiro-pajero-full-20082019",
+    "anchorText" : "Pinhão Cardan Dianteiro Pajero Full 2008/2019 (Detalhes) R$ 374,82 R$ 329,84 à vista no ou 3x de R$ 124,94 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/acabamento-parabarro-dianteiro-esquerdo-pajero-full-0107-mr584915",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/moldura-parabarro-dianteiro-esquerdo-pajero-full-0107-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/moldura-parabarro-dianteiro-esquerdo-pajero-full-0107-detalhes",
+    "anchorText" : "Moldura Parabarro Dianteiro Esquerdo Pajero Full 01/07 (Detalhes) R$ 220,00 R$ 193,60 à vista no ou 2x de R$ 110,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/trilho-banco-lado-direito-banco-dianteiro-esquerdo-pajero-full-0820",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/moldura-trilho-lado-direito-banco-dianteiro-direito-pajero-full-0820-mr657138-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/moldura-trilho-lado-direito-banco-dianteiro-direito-pajero-full-0820-mr657138-detalhes",
+    "anchorText" : "Moldura Trilho Lado Esquerdo Banco Dianteiro Direito Pajero Full 08/20 MR657140 (detalhes) R$ 80,00 R$ 70,40 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/modulo-navegacao-clarion-pajero-full-2018",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/multimidia-pajero-full-nx700b-clarion",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/multimidia-pajero-full-nx700b-clarion",
+    "anchorText" : "Multimídia Pajero Full NX700B CLARION (Detalhes) R$ 765,00 R$ 673,20 à vista no ou 6x de R$ 127,50 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/encosto-de-cabeca-banco-traseiro-pajero-full-3-2d",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/par-encosto-de-cabeca-banco-da-sogra-pajero-full-0107",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/par-encosto-de-cabeca-banco-da-sogra-pajero-full-0107",
+    "anchorText" : "Encosto De Cabeça Banco Da Sogra Pajero Full 01/07 Detalhes R$ 120,00 R$ 105,60 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/radiador-ar-quente-caixa-ar-condiconado-painel-pajero-full",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/radiador-ar-quente-caixa-evaporadora-traseira-pajero-full-0820-mr500698-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/radiador-ar-quente-caixa-evaporadora-traseira-pajero-full-0820-mr500698-detalhes",
+    "anchorText" : "Radiador Ar Quente Caixa Evaporadora Traseira Pajero Full 08/20 MR500698 (detalhes) R$ 250,00 R$ 220,00 à vista no ou 2x de R$ 125,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/radiador-de-oleo-mitsubishi-pajero-full-3-5-v6-2001-2003",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/radiador-de-oleo-pajero-full-3-8-gasolina-20012007-mr404903-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/radiador-de-oleo-pajero-full-3-8-gasolina-20012007-mr404903-detalhes",
+    "anchorText" : "Radiador de Óleo Pajero Full 3.8 Gasolina 2001/2007 MR404903 [Detalhes] R$ 561,00 R$ 493,68 à vista no ou 5x de R$ 112,20 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/kit-2-cabos-freio-de-mao-pajero-full-2019",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/reservatorio-fluido-freio-pajero-full-0820-mr527711-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/reservatorio-fluido-freio-pajero-full-0820-mr527711-detalhes",
+    "anchorText" : "Reservatorio Fluido Freio Pajero Full 08/20 MR527711 (Detalhes) R$ 165,00 R$ 145,20 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/jogo-rodas-pajero-full-2008-aro-17",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/roda-6-furos-aro-16-mitsubishi-pajero-full-0107-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/roda-6-furos-aro-16-mitsubishi-pajero-full-0107-detalhes",
+    "anchorText" : "Roda 6 Furos Aro 16 Mitsubishi Pajero Full 01/07 (detalhes) R$ 561,00 R$ 493,68 à vista no ou 5x de R$ 112,20 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/jogo-rodas-pajero-full-2008-aro-17",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/roda-6-furos-aro-16-mitsubishi-pajero-full-0107-detalhes-131725",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/roda-6-furos-aro-16-mitsubishi-pajero-full-0107-detalhes-131725",
+    "anchorText" : "Roda 6 Furos Aro 16 Mitsubishi Pajero Full 01/07 (detalhes) R$ 571,20 R$ 502,66 à vista no ou 5x de R$ 114,24 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/roda-avulsa-aro-17-6-furos-pajero-sport-0811",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/roda-aro-17-6-furos-pajero-full-0107-detalhes-131745",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/roda-aro-17-6-furos-pajero-full-0107-detalhes-131745",
+    "anchorText" : "Roda Aro 17 6 Furos Pajero Full 01/07 Detalhes R$ 612,00 R$ 538,56 à vista no ou 6x de R$ 102,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/suporte-inferior-estepe-pajero-full-2018",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/suporte-estepe-pajero-full-0107-6430a269xa",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/suporte-estepe-pajero-full-0107-6430a269xa",
+    "anchorText" : "Suporte Estepe Pajero Full 08/20 6430A269XA (detalhes) R$ 250,00 R$ 220,00 à vista no ou 2x de R$ 125,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/defletor-ventoinha-pajero-full-diesel-01-19-mr404894-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/suporte-ventoinha-condensador-ac-pajero-full-0107-mr500878-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/suporte-ventoinha-condensador-ac-pajero-full-0107-mr500878-detalhes",
+    "anchorText" : "Suporte Ventoinha A/C Pajero Full 01/07 MR500878 (Detalhes) R$ 180,00 R$ 158,40 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-full/acabamento-parafuso-pajero-full-0107-mr471069",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/tampa-acabamento-parafuso-aerofolio-sem-lado-pajero-full-0107-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/tampa-acabamento-parafuso-aerofolio-sem-lado-pajero-full-0107-detalhes",
+    "anchorText" : "Tampa Acabamento Parafuso Aerofolio Sem Lado Pajero Full 01/07 (Detalhes) R$ 100,00 R$ 88,00 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/trava-presilha-console-central-pajero-full",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-full/trava-encosto-braco-central-pajero-full-0107-mr532556-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-full/trava-encosto-braco-central-pajero-full-0107-mr532556-detalhes",
+    "anchorText" : "Trava Encosto Braço Central Pajero Full 01/07 MR532556 (Detalhes) R$ 80,00 R$ 70,40 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/interior",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/interior/acabamento/capa-do-painel-pajero-gls-b-1999-3-portas-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/interior/acabamento/capa-do-painel-pajero-gls-b-1999-3-portas-detalhes",
+    "anchorText" : "Capa Do Painel Pajero Gls-B 1999 3 Portas [Detalhes] R$ 150,00 R$ 132,00 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/lataria",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/lataria/porta-malas/borracha-da-tampa-do-porta-malas-pajero-gls-b-1999-3-portas",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/lataria/porta-malas/borracha-da-tampa-do-porta-malas-pajero-gls-b-1999-3-portas",
+    "anchorText" : "Borracha Da Tampa Do Porta Malas Pajero Gls-B 1999 3 Portas [Detalhes] R$ 80,00 R$ 70,40 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/lataria",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/lataria/portas/alca-de-teto-pajero-gls-b-19972000-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/lataria/portas/alca-de-teto-pajero-gls-b-19972000-detalhes",
+    "anchorText" : "Alça De Teto Pajero Gls-B 1997/2000 [Detalhes] R$ 168,30 R$ 148,10 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/space-wagon/filtro-secante-ar-condicionado-pajero-gls-b-1999",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/mecanica/climatizacao/caixa-ar-condicionado-pajero-gls-b-1999-3-portas-",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/mecanica/climatizacao/caixa-ar-condicionado-pajero-gls-b-1999-3-portas-",
+    "anchorText" : "Caixa Ar Condicionado Pajero Gls-b 1999 3 Portas (Detalhes) R$ 200,00 R$ 176,00 à vista no ou 2x de R$ 100,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/mecanica",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/mecanica/suspensao-e-direcao/bomba-direcao-hidraulica-pajero-gls-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-gls-b/mecanica/suspensao-e-direcao/bomba-direcao-hidraulica-pajero-gls-detalhes",
+    "anchorText" : "Bomba Direção Hidráulica Pajero Gls [Detalhes] R$ 673,20 R$ 592,42 à vista no ou 6x de R$ 112,20 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-sport/interior/tampas",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport-9812/interior/tampas/moldura-painel-central-pajero-tr4-0212-mr625220-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport-9812/interior/tampas/moldura-painel-central-pajero-tr4-0212-mr625220-detalhes",
+    "anchorText" : "Moldura Painel Central Pajero TR4 02/12 MR625220 (Detalhes) R$ 250,00 R$ 220,00 à vista no ou 2x de R$ 125,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/calota-central-ca310082-mitsubishi-l200-sport-e-outdoor",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/calota-centro-roda-l200-outdoor-pajero-sport",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/calota-centro-roda-l200-outdoor-pajero-sport",
+    "anchorText" : "Calota Central Roda L200 Outdoor Pajero Sport 6 Furos (Detalhes) R$ 122,40 R$ 107,71 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pecas-de-pajero-sport",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/eletrica/retrovisores/retrovisor-interno-pajero-sport-20032012-detalhes-contem-arranhoes-na-peca",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/eletrica/retrovisores/retrovisor-interno-pajero-sport-20032012-detalhes-contem-arranhoes-na-peca",
+    "anchorText" : "Retrovisor Interno Pajero Sport 2003/2012 Detalhes:[Contem Arranhoes Na Peça] R$ 157,08 R$ 138,23 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pecas-de-pajero-sport",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/interior/botao/botao-pisca-alerta-pajero-sport-mr117578-19992006",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/interior/botao/botao-pisca-alerta-pajero-sport-mr117578-19992006",
+    "anchorText" : "Botão Pisca Alerta Pajero Sport MR117578 1999/2006 [Detalhes: Contem Alguns Arranhoes] R$ 112,20 R$ 98,74 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-sport/tampa-do-oleo-motor-pajero-sport-3-0-v6-1998-2006",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/interior/tampas/tampa-do-motor-v6-pajero-sport-19972007",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/interior/tampas/tampa-do-motor-v6-pajero-sport-19972007",
+    "anchorText" : "Tampa Do Motor v6 Pajero Sport 1997/2007 MD349752 (Detalhes) R$ 270,96 R$ 238,44 à vista no ou 2x de R$ 135,48 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/para-choque-traseiro-pajero-tr4-2012-original",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/lataria/parachoque-traseiro-pajero-sport-19972007-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/lataria/parachoque-traseiro-pajero-sport-19972007-detalhes",
+    "anchorText" : "Parachoque Traseiro Pajero Sport 1997/2007 (Detalhes) R$ 250,00 R$ 220,00 à vista no ou 2x de R$ 125,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-sport/lataria/parachoque-traseiro-pajero-sport-19972007-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/lataria/parachoque/para-choque-traseiro-com-alma-pajero-sport-19972007-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/lataria/parachoque/para-choque-traseiro-com-alma-pajero-sport-19972007-detalhes",
+    "anchorText" : "Parachoque Traseiro Com Alma Pajero Sport 1997/2007 (detalhes) R$ 350,00 R$ 308,00 à vista no ou 3x de R$ 116,67 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/para-choque-traseiro-pajero-tr4-2012-original",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/lataria/parachoque/parachoque-traseiro-pajero-sport-20012005-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/lataria/parachoque/parachoque-traseiro-pajero-sport-20012005-detalhes",
+    "anchorText" : "Parachoque Traseiro Pajero Sport 2001/2005 (Detalhes) R$ 350,00 R$ 308,00 à vista no ou 3x de R$ 116,67 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/capa-radiador-ar-condicionado-mr315839-pajero-sport-2009",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/mecanica/climatizacao/radiador-condensador-ar-condicionado-pajero-sport-19972007-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/mecanica/climatizacao/radiador-condensador-ar-condicionado-pajero-sport-19972007-detalhes",
+    "anchorText" : "Radiador Condensador Ar Condicionado Pajero Sport 1997/2007 (Detalhes) R$ 150,00 R$ 132,00 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/central-abs-pajero-sport-2009-original",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/mecanica/freio/central-abs-pajero-sport-19972007-mr955425-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/mecanica/freio/central-abs-pajero-sport-19972007-mr955425-detalhes",
+    "anchorText" : "Central Abs Pajero Sport 1997/2007 MR955425 [Detalhes] R$ 450,00 R$ 396,00 à vista no ou 4x de R$ 112,50 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-sport/mecanica",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/mecanica/motor/motor-v6-pajero-sport-19982002-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/mecanica/motor/motor-v6-pajero-sport-19982002-detalhes",
+    "anchorText" : "Motor V6 Pajero Sport 1998/2002 (Detalhes) R$ 7.500,00 R$ 6.600,00 à vista no ou 6x de R$ 1.250,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-sport/porta-traseira-direita-pajero-sport-2001-azul",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/porta-traseira-esquerda-pajero-sport-2001-azul-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/porta-traseira-esquerda-pajero-sport-2001-azul-detalhes",
+    "anchorText" : "Porta Traseira Esquerda Pajero Sport 2001 Azul (Detalhes) R$ 693,60 R$ 610,37 à vista no ou 6x de R$ 115,60 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-sport/lataria/parachoque-traseiro-pajero-sport-19972007-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/reservatorio-direcao-hidraulica-pajero-sport-19972007-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/reservatorio-direcao-hidraulica-pajero-sport-19972007-detalhes",
+    "anchorText" : "Reserv�torio Dire��o Hidr�ulica Pajero Sport 1997/2007 (Detalhes) R$ 153,00 R$ 134,64 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-sport/interior",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-sport/tampa-acabamento-porta-malas-pajero-sport-2001",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-sport/tampa-acabamento-porta-malas-pajero-sport-2001",
+    "anchorText" : "Tampa Acabamento Porta Malas Pajero Sport 2001/2010 MR250080 [Detalhes: Não Contem A Trava] R$ 157,08 R$ 138,23 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/acabamento-coluna-traseira-direita-pajero-tr4-2012",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/acabamento-coluna-t-e-pajero-tr4-2012",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/acabamento-coluna-t-e-pajero-tr4-2012",
+    "anchorText" : "Acabamento Coluna T.E Pajero Tr4 2012 DETALHES R$ 137,43 R$ 120,94 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/mangueira-com-cano-do-filtro-de-ar-pajero-tr4-2012",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/cano-mangueira-filtro-de-ar-pajero-tr4-0306-detalhes-mr420316",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/cano-mangueira-filtro-de-ar-pajero-tr4-0306-detalhes-mr420316",
+    "anchorText" : "Cano Mangueira Filtro De Ar Pajero TR4 03/06 (Detalhes) MR420316 R$ 120,00 R$ 105,60 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/eletrica",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/chicote-assoalho-mitsubishi-tr4-2003",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/chicote-assoalho-mitsubishi-tr4-2003",
+    "anchorText" : "Chicote Assoalho Pajero Tr4/IO 2003/2014 Detalhes:[Contem Algumas Peças Danificadas] R$ 448,80 R$ 394,94 à vista no ou 4x de R$ 112,20 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/espelho-retrovisor-interno-pajero-sport-2009",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/eletrica/retrovisores/espelho-retrovisor-interno-pajero-tr4-20022009-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/eletrica/retrovisores/espelho-retrovisor-interno-pajero-tr4-20022009-detalhes",
+    "anchorText" : "Espelho Retrovisor Interno Pajero Tr4 2002/2009 [Detalhes] R$ 188,70 R$ 166,06 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/lataria",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/lataria/exterior/churrasqueira-dianteira-direita-pajero-tr4-20022009-mr339277-cinza-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/lataria/exterior/churrasqueira-dianteira-direita-pajero-tr4-20022009-mr339277-cinza-detalhes",
+    "anchorText" : "Churrasqueira Dianteira Direita Pajero Tr4 2002/2009 MR339277 [Cinza] [Detalhes] R$ 346,80 R$ 305,18 à vista no ou 3x de R$ 115,60 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/lataria",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/lataria/portas/alca-do-teto-dianteiro-direito-pajero-tr4io-20042009-detalhes-contem-alguns-arranhoes-como-nas-fotos",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/lataria/portas/alca-do-teto-dianteiro-direito-pajero-tr4io-20042009-detalhes-contem-alguns-arranhoes-como-nas-fotos",
+    "anchorText" : "Alça Do Teto Dianteiro Direito Pajero TR4/IO 2004/2009 [Detalhes] R$ 134,64 R$ 118,48 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/lataria",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/lataria/portas/alca-do-teto-dianteiro-esquerdo-pajero-tr4io-20042009",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/lataria/portas/alca-do-teto-dianteiro-esquerdo-pajero-tr4io-20042009",
+    "anchorText" : "Alça Do Teto Dianteiro Esquerdo Pajero TR4/IO 2004/2009 Detalhes: [Contem Alguns Arranhoes Como Nas Fotos] R$ 134,64 R$ 118,48 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/porta-dianteira-direita-mitsubishi-tr4-20102012",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/lataria/portas/porta-dianteira-direita-pajero-tr4-2004-detalhes-azul",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/lataria/portas/porta-dianteira-direita-pajero-tr4-2004-detalhes-azul",
+    "anchorText" : "Porta Dianteira Direita Pajero TR4 2004 (Detalhes) [Azul] R$ 500,00 R$ 440,00 à vista no ou 5x de R$ 100,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/ferramentas",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/ferramentas/bolsa-de-ferramentas-pajero-tr4-20022009-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/ferramentas/bolsa-de-ferramentas-pajero-tr4-20022009-detalhes",
+    "anchorText" : "Bolsa De Ferramentas Pajero TR4 2002/2009 [Detalhes] R$ 132,60 R$ 116,69 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/bobina-de-ignicao-pajero-tr4-2-0-flex-2012-167653",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/motor/bobina-de-ignicao-pajero-tr4-2004-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/motor/bobina-de-ignicao-pajero-tr4-2004-detalhes",
+    "anchorText" : "Bobina De Ignição Pajero TR4 2004 (Detalhes) R$ 244,80 R$ 215,42 à vista no ou 2x de R$ 122,40 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/amortecedor-diant-ca330013-mitsubishi-pajero-tr4-original",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/suspensao-e-direcao/amortecedor-dianteiro-direito-pajero-tr4-20022009-ca330013-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/suspensao-e-direcao/amortecedor-dianteiro-direito-pajero-tr4-20022009-ca330013-detalhes",
+    "anchorText" : "Amortecedor Dianteiro Direito Pajero Tr4 2002/2009 CA330013 [Detalhes] R$ 510,00 R$ 448,80 à vista no ou 5x de R$ 102,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/amortecedor-diant-ca330013-mitsubishi-pajero-tr4-original",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/suspensao-e-direcao/amortecedor-dianteiro-esquerdo-pajero-tr4-20022009-ca330013-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/suspensao-e-direcao/amortecedor-dianteiro-esquerdo-pajero-tr4-20022009-ca330013-detalhes",
+    "anchorText" : "Amortecedor Dianteiro Esquerdo Pajero Tr4 2002/2009 CA330013 [Detalhes] R$ 510,00 R$ 448,80 à vista no ou 5x de R$ 102,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/suspensao-e-direcao",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/suspensao-e-direcao/amortecedor-dianteiro-pajero-tr4io-2012",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/suspensao-e-direcao/amortecedor-dianteiro-pajero-tr4io-2012",
+    "anchorText" : "Amortecedor Dianteiro Pajero Tr4/IO 2002/2012 Detalhes: [Contem Um Suporte Na Ponta] GP32455 R$ 650,76 R$ 572,67 à vista no ou 6x de R$ 108,46 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/pajero-tr4io-0306",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/suspensao-e-direcao/coluna-de-direcao-pajero-tr4io-2012",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/suspensao-e-direcao/coluna-de-direcao-pajero-tr4io-2012",
+    "anchorText" : "Coluna De Direção Pajero Tr4/IO 2012 Detalhes: [ Sem Acabamentos Internos] R$ 364,65 R$ 320,89 à vista no ou 3x de R$ 121,55 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/cardan-dianteiro-pajero-tr4-2-0-flex-4-x-4-2012-mr388691",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/transmissao/cardan-traseiro-pajero-tr4io-2-0-20032015-detalhes-contem-amassados-na-peca-mr498869",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/mecanica/transmissao/cardan-traseiro-pajero-tr4io-2-0-20032015-detalhes-contem-amassados-na-peca-mr498869",
+    "anchorText" : "Cardan Traseiro Pajero Tr4/IO 2.0 2003/2015 Detalhes:[Contem Amassados Na Pe�a] MR498869 R$ 566,61 R$ 498,62 à vista no ou 5x de R$ 113,32 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/moldura-macaneta-porta-dianteira-direita-pajero-tr4-0306-mr380389",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/par-moldura-acabamento-macaneta-porta-dianteira-pajero-tr4-0304",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/par-moldura-acabamento-macaneta-porta-dianteira-pajero-tr4-0304",
+    "anchorText" : "Par Moldura Interna Maçaneta Porta Dianteira Pajero Tr4 99/04 MR380389 MR380390 Detalhes R$ 150,00 R$ 132,00 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/para-choque-traseiro-pajero-tr4-2012-original",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/para-barro-lameiro-dianteiro-esquerdo-mitsubishi-pajero-tr4-2012",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/para-barro-lameiro-dianteiro-esquerdo-mitsubishi-pajero-tr4-2012",
+    "anchorText" : "Pé de Pato Diant. Esq. Pajero TR4 10/15 Ca510425 (DETALHES) R$ 137,43 R$ 120,94 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/para-choque-traseiro-pajero-tr4-2012-original",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/porta-dianteira-direita-mitsubishi-tr4-20102012",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pajero-tr4-io/porta-dianteira-direita-mitsubishi-tr4-20102012",
+    "anchorText" : "Porta Dianteira Direita Pajero Tr4 10/15 (Detalhes) MR414690 R$ 690,00 R$ 607,20 à vista no ou 6x de R$ 115,00 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/jogo-4-rodas-6-furos-aro-16-pajero-full-0107-detalhes",
+    "candidateUrl" : "https://www.fullautoparts.com.br/par-roda-aro-16-pajero-full-0107-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/par-roda-aro-16-pajero-full-0107-detalhes",
+    "anchorText" : "Par Roda Aro 16 Pajero Full 01/07 (detalhes) R$ 800,00 R$ 704,00 à vista no ou 6x de R$ 133,33 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/pneu",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pneu/pneu-pirelli-cinturato-p7-21545-r18-usado-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pneu/pneu-pirelli-cinturato-p7-21545-r18-usado-detalhes",
+    "anchorText" : "Pneu Pirelli Cinturato P7 215/45 R18 Usado (Detalhes) R$ 255,00 R$ 224,40 à vista no ou 2x de R$ 127,50 Sem juros",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/space-wagon/acabamento-painel-central-mb652484-space-1995",
+    "candidateUrl" : "https://www.fullautoparts.com.br/space-wagon/acabamento-painel-central-space-1995-mb652465-detalhes",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/space-wagon/acabamento-painel-central-space-1995-mb652465-detalhes",
+    "anchorText" : "Acabamento Painel Central Space 1995 MB652465 [Detalhes] R$ 120,00 R$ 105,60 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/disco-de-freio-dianteiro-kia-sorento-2003-2009-leia-o-anun",
+    "candidateUrl" : "https://www.fullautoparts.com.br/vidro-porta-dianteira-lado-esquerdo-kia-sorento-2003-2009",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/vidro-porta-dianteira-lado-esquerdo-kia-sorento-2003-2009",
+    "anchorText" : "Vidro Porta Dianteiro Direita Kia Sorento 2003/2009 (Detalhes) R$ 80,00 R$ 70,40 à vista no",
+    "score" : 0.65,
+    "reasons" : [ "anchor_product_text", "price_context", "anchor_title_like" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/loja/logout.php?loja=655855",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/loja/logout.php",
+    "anchorText" : "- Sair",
+    "score" : 0.6,
+    "reasons" : [ "url_product_hint", "url_primary_signal" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-para-l200-outdoor",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-para-l200-outdoor",
+    "anchorText" : "",
+    "score" : 0.6,
+    "reasons" : [ "url_product_hint", "url_primary_signal" ]
+  }, {
+    "sourceUrl" : "https://www.fullautoparts.com.br/lancer/farol-neblina-milha-auxiliar-mitsubishi-lancer",
+    "candidateUrl" : "https://www.fullautoparts.com.br/pecas-zexel",
+    "canonicalUrl" : "https://www.fullautoparts.com.br/pecas-zexel",
+    "anchorText" : "Zexel",
+    "score" : 0.6,
+    "reasons" : [ "url_product_hint", "url_primary_signal" ]
+  } ]
+}

@@ -1,0 +1,16 @@
+﻿{
+  "terms": ["spartacus","composable storefront","commerce cloud"],
+  "seeds": [
+    "https://github.com/SAP/spartacus/blob/develop/README.md",
+    "https://github.com/SAP/spartacus/tree/develop/docs"
+  ],
+  "maxPages": 50,
+  "maxDepth": 2,
+  "sameHostOnly": true,
+  "delayMs": 150,
+  "chunkSize": 1100,
+  "chunkOverlap": 150,
+  "minChunkChars": 200,
+  "allowedPathPrefixes": ["/SAP/spartacus/blob", "/SAP/spartacus/tree"],
+  "outputPath": "encoding-smoke.jsonl"
+}

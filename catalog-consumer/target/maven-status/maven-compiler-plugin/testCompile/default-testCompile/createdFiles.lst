@@ -1,0 +1,4 @@
+com\autocrawler\catalogconsumer\integration\ImportDatasetIntegrationTest.class
+com\autocrawler\catalogconsumer\ingest\DiscoverRecordParserTest.class
+com\autocrawler\catalogconsumer\merge\MergeKeyResolverTest.class
+com\autocrawler\catalogconsumer\util\CodeUtilsTest.class

@@ -1,0 +1,13 @@
+{
+  "generatedAt" : "2026-02-26T00:49:22.014627700Z",
+  "inputPath" : "datasets\\specblock-smoke2.jsonl",
+  "outputPath" : "datasets\\specblock-smoke2-v0002.discover.jsonl",
+  "totalRows" : 3,
+  "keptRows" : 3,
+  "removedRows" : 0,
+  "invalidRows" : 0,
+  "removedRate" : 0.0,
+  "removedByReason" : { },
+  "topRemovedReasons" : { },
+  "samples" : [ ]
+}

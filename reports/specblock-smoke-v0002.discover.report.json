@@ -1,0 +1,179 @@
+{
+  "generatedAt" : "2026-02-26T00:48:49.004158900Z",
+  "inputPath" : "datasets\\specblock-smoke.jsonl",
+  "outputPath" : "datasets\\specblock-smoke-v0002.discover.jsonl",
+  "totalLines" : 3,
+  "parsedLines" : 3,
+  "invalidLines" : 0,
+  "keptRows" : 3,
+  "removedRows" : 0,
+  "outputDatasetVersion" : 2,
+  "baselineReport" : "reports\\specblock-smoke.report.json",
+  "filterReport" : "reports\\specblock-smoke-v0002.discover.filter-report.json",
+  "contentTypeDistributionBeforeFilter" : {
+    "PRODUCT" : 1,
+    "CATEGORY" : 0,
+    "ARTICLE" : 0,
+    "NAV" : 0,
+    "FOOTER" : 0,
+    "LEGAL" : 0,
+    "CART_CHECKOUT" : 0,
+    "NOISE" : 0,
+    "UNKNOWN" : 2
+  },
+  "contentTypeDistributionAfterFilter" : {
+    "PRODUCT" : 1,
+    "CATEGORY" : 0,
+    "ARTICLE" : 0,
+    "NAV" : 0,
+    "FOOTER" : 0,
+    "LEGAL" : 0,
+    "CART_CHECKOUT" : 0,
+    "NOISE" : 0,
+    "UNKNOWN" : 2
+  },
+  "contentTypeSamples" : {
+    "PRODUCT" : [ {
+      "id" : "spec-3",
+      "qualityScore" : 0.0,
+      "url" : "https://example.com/p3",
+      "preview" : "Filtro premium com envio rápido e garantia."
+    } ],
+    "CATEGORY" : [ ],
+    "ARTICLE" : [ ],
+    "NAV" : [ ],
+    "FOOTER" : [ ],
+    "LEGAL" : [ ],
+    "CART_CHECKOUT" : [ ],
+    "NOISE" : [ ],
+    "UNKNOWN" : [ {
+      "id" : "spec-1",
+      "qualityScore" : 0.1,
+      "url" : "https://example.com/p1",
+      "preview" : "<div class='specifications'><table><tr><th>Altura</th><td>10 cm</td></tr><tr><th>Largura</th><td>5 cm</td></tr><tr><th>Comprimento</th><td>20 cm</td></tr><tr><th>Peso</th><td>1,2 kg</td></tr><tr><th>EAN</th><td>789490001..."
+    }, {
+      "id" : "spec-2",
+      "qualityScore" : 0.1,
+      "url" : "https://example.com/p2",
+      "preview" : "<section id='caracteristicas'><ul><li>Medidas: 15x7x6 cm</li><li>Peso: 850 g</li><li>Referência: ABC-1234</li><li>GTIN: 123456789012</li></ul></section>"
+    } ]
+  },
+  "qualityScoreHistogramBeforeFilter" : {
+    "0.0-0.2" : 3,
+    "0.2-0.4" : 0,
+    "0.4-0.6" : 0,
+    "0.6-0.8" : 0,
+    "0.8-1.0" : 0
+  },
+  "qualityScoreHistogramAfterFilter" : {
+    "0.0-0.2" : 3,
+    "0.2-0.4" : 0,
+    "0.4-0.6" : 0,
+    "0.6-0.8" : 0,
+    "0.8-1.0" : 0
+  },
+  "averageQualityScoreBeforeFilter" : 0.06666666666666667,
+  "averageQualityScoreAfterFilter" : 0.06666666666666667,
+  "averageQualityScoreProduct" : 0.0,
+  "productRate" : 0.3333333333333333,
+  "targets" : [ "generic-catalog" ],
+  "topChunksHighQuality" : [ {
+    "contentType" : "UNKNOWN",
+    "qualityScore" : 0.1,
+    "id" : "spec-2",
+    "preview" : "<section id='caracteristicas'><ul><li>Medidas: 15x7x6 cm</li><li>Peso: 850 g</li><li>Referência: ABC-1234</li><li>GTIN: 123456789012</li></ul></section>",
+    "url" : "https://example.com/p2"
+  }, {
+    "contentType" : "UNKNOWN",
+    "qualityScore" : 0.1,
+    "id" : "spec-1",
+    "preview" : "<div class='specifications'><table><tr><th>Altura</th><td>10 cm</td></tr><tr><th>Largura</th><td>5 cm</td></tr><tr><th>Comprimento</th><td>20 cm</td></tr><tr><th>Peso</th><td>1,2 kg</td></tr><tr><th>EAN</th><td>789490001...",
+    "url" : "https://example.com/p1"
+  }, {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.0,
+    "id" : "spec-3",
+    "preview" : "Filtro premium com envio rápido e garantia.",
+    "url" : "https://example.com/p3"
+  } ],
+  "topChunksLowQuality" : [ {
+    "contentType" : "PRODUCT",
+    "qualityScore" : 0.0,
+    "id" : "spec-3",
+    "preview" : "Filtro premium com envio rápido e garantia.",
+    "url" : "https://example.com/p3"
+  }, {
+    "contentType" : "UNKNOWN",
+    "qualityScore" : 0.1,
+    "id" : "spec-1",
+    "preview" : "<div class='specifications'><table><tr><th>Altura</th><td>10 cm</td></tr><tr><th>Largura</th><td>5 cm</td></tr><tr><th>Comprimento</th><td>20 cm</td></tr><tr><th>Peso</th><td>1,2 kg</td></tr><tr><th>EAN</th><td>789490001...",
+    "url" : "https://example.com/p1"
+  }, {
+    "contentType" : "UNKNOWN",
+    "qualityScore" : 0.1,
+    "id" : "spec-2",
+    "preview" : "<section id='caracteristicas'><ul><li>Medidas: 15x7x6 cm</li><li>Peso: 850 g</li><li>Referência: ABC-1234</li><li>GTIN: 123456789012</li></ul></section>",
+    "url" : "https://example.com/p2"
+  } ],
+  "topRemovedReasons" : { },
+  "brandCoverage" : [ ],
+  "signalsCoverage" : {
+    "completeDimensionsRate" : 0.0,
+    "productRowsWithCompleteDimensions" : 0,
+    "usefulCodeRate" : 0.0,
+    "productRowsWithBrandOrYear" : 0,
+    "productRowsWithUsefulCodes" : 0,
+    "productRowsWithEstimatedDimensions" : 0,
+    "productRows" : 1,
+    "coverage" : 0.0,
+    "productRowsAfterFilter" : 1,
+    "estimatedDimensionsRate" : 0.0
+  },
+  "signalExtractionDebug" : {
+    "sampleLimit" : 80,
+    "candidateLimitPerProduct" : 10,
+    "sampledProducts" : 0,
+    "codeStrategyHits" : { },
+    "dimensionStrategyHits" : { },
+    "topCodeCandidates" : { },
+    "topDimensionCandidates" : { },
+    "samplesByProduct" : [ ]
+  },
+  "gate" : {
+    "metrics" : {
+      "totalRows" : 3,
+      "noiseRows" : 0,
+      "noiseRate" : 0.0,
+      "placeholderRows" : 0,
+      "placeholderRate" : 0.0,
+      "averageScore" : 0.06666666666666667,
+      "uniqueUrls" : 3,
+      "productRows" : 1,
+      "productRowsWithCompleteDimensions" : 0,
+      "productRowsWithUsefulCodes" : 0,
+      "productRowsWithEstimatedDimensions" : 0,
+      "completeDimensionsRate" : 0.0,
+      "usefulCodeRate" : 0.0,
+      "estimatedDimensionsRate" : 0.0,
+      "targets" : [ "generic-catalog" ],
+      "thresholds" : {
+        "maxNoiseRate" : 0.2,
+        "minAverageScore" : 0.0,
+        "maxPlaceholderRate" : 0.05,
+        "minUniqueUrls" : 2,
+        "failOnLowUniqueUrls" : false,
+        "minMarketplaceMlCompleteDimensionsRate" : 1.0,
+        "minMarketplaceMlUsefulCodeRate" : 0.0,
+        "warnOnMarketplaceMlEstimatedDimensions" : true,
+        "minGoldenF1Brand" : null,
+        "maxGoldenFalsePositiveRateBrand" : null,
+        "minGoldenAccuracyContentType" : null,
+        "minGoldenCoverage" : null
+      },
+      "goldenEvaluationEnabled" : false
+    },
+    "warnings" : [ ],
+    "passed" : true,
+    "failures" : [ ]
+  }
+}

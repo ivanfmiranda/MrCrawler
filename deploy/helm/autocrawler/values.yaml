@@ -1,0 +1,21 @@
+image:
+  repository: autocrawler
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8080
+
+env:
+  profile: safe-prod
+  adminToken: change-me-admin-token
+  jdbcUrl: jdbc:postgresql://postgres:5432/crawler
+  jdbcUser: crawler
+  jdbcPassword: crawler
+
+api:
+  replicas: 1
+
+worker:
+  replicas: 1

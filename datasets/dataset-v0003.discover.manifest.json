@@ -1,0 +1,144 @@
+{
+  "schemaVersion" : 1,
+  "generatedAt" : "2026-02-25T20:28:22.724824100Z",
+  "datasetVersion" : 2,
+  "lineage" : {
+    "runIdPreserved" : true,
+    "tsPreserved" : true,
+    "inputDatasetVersion" : 1,
+    "outputDatasetVersion" : 2
+  },
+  "input" : {
+    "rows" : 957,
+    "path" : "dataset-v0001.jsonl",
+    "sha256" : "5e6861cb2c4c689af466a40e0d42617ebc5bff7a9fb5709cf20e0261e29425d5"
+  },
+  "output" : {
+    "rows" : 834,
+    "path" : "datasets\\dataset-v0003.discover.jsonl",
+    "sha256" : "3269e446b9cc0e0493fc11b7da6449e233c06048bbfb1e912e7047c5adddde6d"
+  },
+  "hashes" : {
+    "configHash" : "c355fbd241b1720f40f52d5245e178714ff3541674dd146a0848dca863b9bac9",
+    "outputHash" : "3269e446b9cc0e0493fc11b7da6449e233c06048bbfb1e912e7047c5adddde6d",
+    "inputHash" : "5e6861cb2c4c689af466a40e0d42617ebc5bff7a9fb5709cf20e0261e29425d5"
+  },
+  "rules" : {
+    "classifier" : {
+      "productHints" : [ "serve em", "frete", "sku", "ano", "codigo", "r$", "garantia", "compativel", "aplicacao" ],
+      "categoryHints" : [ "ordenar", "ver mais", "lancamentos", "filtrar", "mais vendidos", "categoria", "ofertas", "categorias" ],
+      "cartHints" : [ "minha conta", "carrinho", "checkout", "finalizar compra", "entrar", "meus pedidos", "cadastrar" ],
+      "legalHints" : [ "privacidade", "termos", "politica", "lgpd", "cnpj", "razao social" ],
+      "footerHints" : [ "sac", "copyright", "enderec", "fale conosco", "©", "atendimento", "todos os direitos" ],
+      "menuHeuristic" : "DatasetTextHeuristics.looksLikeMenu",
+      "noiseHeuristic" : "DatasetTextHeuristics.hasStrongTemplateNoise"
+    },
+    "scorer" : {
+      "range" : "0.0-1.0",
+      "weights" : {
+        "compatibility" : 0.15,
+        "year" : 0.2,
+        "price" : 0.25,
+        "sku" : 0.1,
+        "brand" : 0.2
+      },
+      "penalties" : {
+        "noiseOrPlaceholder" : 0.3,
+        "stopChunk" : 0.15,
+        "compatibleAmbiguity" : 0.12,
+        "shortOrLinked" : 0.2
+      },
+      "compatibilityHints" : [ "aplica se", "aplicacao", "serve em", "compativel", "aplica-se" ]
+    },
+    "filter" : {
+      "dropContentTypeNoise" : true,
+      "placeholderThreshold" : 3,
+      "placeholderDensityThreshold" : 0.08,
+      "dropPureMenu" : true,
+      "dropStopChunks" : true,
+      "dedupeScope" : "url+runId",
+      "semanticSimilarityThreshold" : 0.88
+    },
+    "signals" : {
+      "brands" : [ "audi", "bmw", "mercedes", "volkswagen", "chevrolet", "fiat", "ford", "toyota", "honda", "hyundai", "renault", "peugeot", "citroen", "nissan", "kia", "jeep", "land rover", "volvo", "mitsubishi", "subaru", "porsche" ],
+      "partKeywords" : [ "suspensao", "filtro", "compressor", "lente", "amortecedor", "bieleta", "correia", "condensador", "disco", "para choque", "parachoque", "emblema", "grade", "rolamento", "coxim", "bomba", "pastilha", "embreagem", "evaporador", "tambor", "farol", "pivo", "ar condicionado", "freio" ],
+      "applicationHints" : [ "modelo", "serve em", "compatibilidade", "aplica se", "aplicacao", "compativel", "aplica-se", "ano" ],
+      "modelPatterns" : [ "(?i)\\b(?:classe|class|serie|s[eé]rie|modelo|linha)\\s+([a-z0-9]{1,6})\\b", "\\b([A-Z]{1,3}\\d{2,3})\\b", "(?i)\\b(?:w\\d{2,3}|x\\d{2,3}|g\\d{2,3}|f\\d{2,3}|e\\d{2,3}|b\\d{1,2}|mk\\d{1,2}|c\\d{2,3}|a\\d{1,2}|q\\d{1,2})\\b" ],
+      "vehicleBrandPolicy" : {
+        "vehicleBrandsSource" : "high_confidence_contextual",
+        "modeAware" : true,
+        "brandsDetectedSource" : "brandMentions_textual"
+      },
+      "modeProfiles" : {
+        "DISCOVER" : "high_recall_any_strong_evidence",
+        "COMPATIBLE" : "high_precision_conservative_non_product"
+      }
+    },
+    "entities" : {
+      "enabledForContentType" : "PRODUCT",
+      "skuPattern" : "\\b[A-Z0-9\\-]{6,}\\b",
+      "confidence" : "candidate_only_not_ground_truth",
+      "defaultCompatibleMinConfidence" : 0.75,
+      "modeProfiles" : {
+        "DISCOVER" : "no_minimum_candidate_confidence",
+        "COMPATIBLE" : "candidate_confidence_threshold_and_no_unknown_brand"
+      },
+      "vehicleRefFields" : [ "brand", "model", "generation", "years" ],
+      "partRefFields" : [ "category", "keywords", "sku" ]
+    },
+    "qualityGate" : {
+      "maxNoiseRate" : 0.2,
+      "minAverageScore" : 0.35,
+      "maxPlaceholderRate" : 0.05,
+      "minUniqueUrls" : 249,
+      "failOnLowUniqueUrls" : false,
+      "minGoldenF1Brand" : null,
+      "maxGoldenFalsePositiveRateBrand" : null,
+      "minGoldenAccuracyContentType" : null,
+      "minGoldenCoverage" : null
+    },
+    "mode" : "DISCOVER",
+    "compatibleMinConfidence" : 0.75,
+    "contract" : {
+      "compatibilityMode" : "additive_optional_only",
+      "schemaPath" : "datasets/schema/dataset.schema.json",
+      "compatibilityPolicyPath" : "datasets/schema/COMPATIBILITY.md"
+    }
+  },
+  "gate" : {
+    "metrics" : {
+      "totalRows" : 834,
+      "noiseRows" : 0,
+      "noiseRate" : 0.0,
+      "placeholderRows" : 0,
+      "placeholderRate" : 0.0,
+      "averageScore" : 0.47116306954436327,
+      "uniqueUrls" : 356,
+      "thresholds" : {
+        "maxNoiseRate" : 0.2,
+        "minAverageScore" : 0.35,
+        "maxPlaceholderRate" : 0.05,
+        "minUniqueUrls" : 249,
+        "failOnLowUniqueUrls" : false,
+        "minGoldenF1Brand" : null,
+        "maxGoldenFalsePositiveRateBrand" : null,
+        "minGoldenAccuracyContentType" : null,
+        "minGoldenCoverage" : null
+      },
+      "goldenEvaluationEnabled" : false
+    },
+    "failures" : [ ],
+    "passed" : true,
+    "warnings" : [ ]
+  },
+  "reports" : {
+    "baselineReport" : "reports\\dataset-v0001.report.json",
+    "datasetReport" : "reports\\dataset-v0003.discover.report.json",
+    "filterReport" : "reports\\dataset-v0003.discover.filter-report.json"
+  },
+  "run" : {
+    "startedAt" : "2026-02-25T20:28:21.152824100Z",
+    "finishedAt" : "2026-02-25T20:28:22.724824100Z",
+    "durationMs" : 1572
+  }
+}

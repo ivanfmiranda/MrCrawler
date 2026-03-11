@@ -1,0 +1,1383 @@
+{
+  "generatedAt" : "2026-02-25T19:01:13.359700800Z",
+  "inputPath" : "datasets\\dataset-v0001.jsonl",
+  "outputPath" : "datasets\\dataset-v0002.jsonl",
+  "totalLines" : 1252,
+  "parsedLines" : 1252,
+  "invalidLines" : 0,
+  "keptRows" : 1123,
+  "removedRows" : 129,
+  "outputDatasetVersion" : 2,
+  "baselineReport" : "reports\\dataset-v0001.report.json",
+  "filterReport" : "reports\\dataset-v0002.filter-report.json",
+  "goldenReport" : "reports\\golden-evaluation-v2.json",
+  "contentTypeDistributionBeforeFilter" : {
+    "PRODUCT" : 972,
+    "CATEGORY" : 18,
+    "ARTICLE" : 78,
+    "NAV" : 0,
+    "FOOTER" : 0,
+    "LEGAL" : 16,
+    "CART_CHECKOUT" : 1,
+    "NOISE" : 111,
+    "UNKNOWN" : 56
+  },
+  "contentTypeDistributionAfterFilter" : {
+    "PRODUCT" : 958,
+    "CATEGORY" : 18,
+    "ARTICLE" : 77,
+    "NAV" : 0,
+    "FOOTER" : 0,
+    "LEGAL" : 16,
+    "CART_CHECKOUT" : 1,
+    "NOISE" : 0,
+    "UNKNOWN" : 53
+  },
+  "contentTypeSamples" : {
+    "PRODUCT" : [ {
+      "qualityScore" : 0.55,
+      "id" : "709369ec-7eed-4187-8702-6b5347b3a95b",
+      "preview" : "ntilador Peças para Ônibus Lançamentos Emblema Estrela Original Mercedes Classe C W205 2015 À 2018 02 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais detalhes Símbolo Original 3d Estrela Mercedes Classe A W176 2016-2018...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.55,
+      "id" : "b98d1ec6-1098-426d-a34a-99aad480e9a7",
+      "preview" : "etalhes Mais detalhes Emblema Estrela Original Mercedes Classe A W176 2013 À 2015 04 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais detalhes Emblema Estrela Original Mercedes Classe A W176 2016 À 2018 05 R$ 393,00 até ...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.43,
+      "id" : "b1f580a5-601f-4222-9ea9-607289008bfd",
+      "preview" : "talhes Grade Mercedes Classe A W176 2016 - 2018 GTR Black GRD06 R$ 599,00 até 12x de R$ 66,00 Mais detalhes Mais detalhes Grade Mercedes Classe C W204 2008 - 2014 GTR BLACK GRD04 R$ 893,00 até 12x de R$ 98,39 Mais detalh...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.43,
+      "id" : "b58f9115-799c-4371-9d69-058df7749148",
+      "preview" : "amond Silver GRD09 R$ 799,00 até 12x de R$ 88,03 Mais detalhes Mais detalhes Grade Colmeia BLACK Estilo RS P/ Audi TT/TTRS 2015-2018 GRD22 R$ 4.480,00 até 12x de R$ 493,63 Mais detalhes Mais detalhes Mais Vendidos Emblem...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.55,
+      "id" : "d61b5bc1-c9dd-4f32-bd19-266e2b8c6b4a",
+      "preview" : "2020 À 2022 0013 R$ 769,99 até 12x de R$ 84,84 Mais detalhes Mais detalhes Símbolo Emblema Acrílico Black Preto Mercedes Glb 2020 À2022 0011 R$ 769,99 até 12x de R$ 84,84 Mais detalhes Mais detalhes Emblema Estrela Origi...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.43,
+      "id" : "55dcaf5b-219b-416a-8a42-415975ebaf39",
+      "preview" : "5 004 R$ 638,99 até 12x de R$ 70,40 Mais detalhes Mais detalhes Emblema Estrela Original Mercedes Classe Gla X156 2018-2020 08 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais detalhes Grade Mercedes Classe A W176 2016 -...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.43,
+      "id" : "9cb29d7f-c9d8-4ae1-9f20-a30f52c633c7",
+      "preview" : "s detalhes Mais detalhes Grade Bmw Série 3 G20 G28 2019 - 2022 Diamond Black GRD10 R$ 799,00 até 12x de R$ 88,03 Mais detalhes Mais detalhes Grade Bmw Série 3 G20 G28 2019 - 2022 Diamond Silver GRD09 R$ 799,00 até 12x de...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.43,
+      "id" : "a9f64535-fb7f-4dde-b1dd-f6a91fb5100c",
+      "preview" : "e Bmw Série 3 G20 G28 2019 - 2022 Diamond Silver GRD09 R$ 799,00 até 12x de R$ 88,03 Mais detalhes Mais detalhes Grade BMW Série 3 G20 G28 2019 - 2022 Tricolor Haste Dupla GRD07 R$ 879,99 até 12x de R$ 96,96 Mais detalhe...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.45,
+      "id" : "5c8d5b9e-e4b8-4343-bec8-fefc3d908718",
+      "preview" : "GLE W292 C292 2016 - 2019 GRD12 R$ 899,00 até 12x de R$ 99,05 Mais detalhes Mais detalhes Grade Mercedes Classe A W176 2016 - 2018 GTR Black GRD06 R$ 599,00 até 12x de R$ 66,00 Mais detalhes Mais detalhes Grade Mercedes ...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.45,
+      "id" : "b8697d5e-b8f0-4d78-95a9-e3906eee71a3",
+      "preview" : "R$ 198,22 Mais detalhes Mais detalhes Kit Grade e Emblema All Black Mercedes GLB X247 2020 - 2022 KIT25 R$ 2.251,21 até 12x de R$ 248,05 Mais detalhes Mais detalhes Kit Grade Mercedes e Emblema All Black W206 Classe C 20...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.55,
+      "id" : "04c7a42c-ce7c-4ca6-ad47-7c26d4900c18",
+      "preview" : "2016 À 2018 05 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais detalhes Emblema Estrela Original Mercedes Classe C W205 2015 À 2018 02 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais detalhes Emblema Estrela Original M...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.45,
+      "id" : "b1905b79-fc43-4c25-8f81-40d5439b4011",
+      "preview" : "12x de R$ 99,05 Mais detalhes Mais detalhes Grade Mercedes Classe A W176 2016 - 2018 GTR Black GRD06 R$ 599,00 até 12x de R$ 66,00 Mais detalhes Mais detalhes Grade Mercedes Classe C W204 2008 - 2014 GTR BLACK GRD04 R$ 8...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.55,
+      "id" : "33f742bb-a21b-4fa5-8a22-391594b5b18a",
+      "preview" : "blema Acrílico All Black Mercedes W177 2019 2020+ 00012 R$ 769,99 até 12x de R$ 84,84 Mais detalhes Mais detalhes Símbolo Emblema Acrílico Black Preto Mercedes Glb 2020 À2022 0011 R$ 769,99 até 12x de R$ 84,84 Mais detal...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.43,
+      "id" : "a0632ba5-17c3-4d19-8677-10b6fa4cb0bb",
+      "preview" : "la Original Mercedes Classe A W176 2013 À 2015 04 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais detalhes Emblema Estrela Original Mercedes Classe A W176 2016 À 2018 05 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais ...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.43,
+      "id" : "1531fc68-8a3b-43fa-b3c0-cf444c1fca3c",
+      "preview" : "A3 A4 A5 S3 Q3 Q5 0018 R$ 119,90 até 12x de R$ 13,21 Mais detalhes Mais detalhes Emblema Logo Estrela Original Mercedes W204 2008 - 2014 E03 R$ 348,99 até 12x de R$ 38,45 Mais detalhes Mais detalhes Emblema Logo Preto Gr...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.63,
+      "id" : "0a8578cb-eb5f-4c56-8ca7-d64c8decb0f3",
+      "preview" : "638,99 até 12x de R$ 70,40 Mais detalhes Mais detalhes Símbolo Original 3d Estrela Mercedes Classe A W176 2016-2018 006 R$ 638,99 até 12x de R$ 70,40 Mais detalhes Mais detalhes Símbolo Original 3d Estrela Mercedes Class...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "4e67ba44-c009-428e-80b9-2578591b213a",
+      "preview" : "2015 A 2022 1 opções disponíveis Kit Amortecedor Completo Traseiro Dianteiro Jumper Ducato Boxer 1 opções disponíveis Pneu Traseiro Maggion 130/70-17 Aro 17 para Fazer 250, CBX 250 Twister com Câmara 1 opções disponíveis...",
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.38,
+      "id" : "e9fb57cf-98d6-43bb-8627-0b1c55b9c530",
+      "preview" : "ct X Luxcar 200ml 1 opções disponíveis Desengripante Luxlub Previne Corrosão Multiuso 250ml Luxcar 1 opções disponíveis Espuma Mágica Tuff Stuff Limpa Estofados Bancos Stp 300ml 1 opções disponíveis Limpa Tudo Panos Umed...",
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.75,
+      "id" : "de803084-ba92-472d-9f54-a733e1cfb6ea",
+      "preview" : "Mais Vendidos Lançamento Cinta Fita Airbag Original Toyota Hilux 2013/2015 Tiger R$ 48,46 ou 12x de R$ 5,56 com juros Cartão Visa Seja o primeiro a opinar Eu Quero! Lançamento Câmera De Ré Faaftech Conexão Original Argo ...",
+      "url" : "https://www.jalapaoautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.75,
+      "id" : "cd7eeadd-3b29-4cda-abba-5e80e5fe158d",
+      "preview" : "mento Par Alto Falante Jbl 5pol. Multisystem 5trms80 160wrms Par R$ 240,00 ou 12x de R$ 27,53 com juros Cartão Visa Seja o primeiro a opinar Eu Quero! Lançamento Par Alto Falantes Automotivo 4 Pol Triaxial 80W 4TRMS80 R$...",
+      "url" : "https://www.jalapaoautoparts.com.br/"
+    } ],
+    "CATEGORY" : [ {
+      "qualityScore" : 0.0,
+      "id" : "b8ae561f-33fe-4f26-b786-3fe4c1bc34c4",
+      "preview" : "r Ventilador Peças para Ônibus Página inicial Para Choque Dianteiro Para Choque Dianteiro Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Front lip Faróis Lentes de Faróis Difusores de...",
+      "url" : "https://www.brazilautoparts.com.br/para-choque-dianteiro"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "e5eaf40e-fdca-450a-adf2-c2fecdeabc72",
+      "preview" : "entilador Peças para Ônibus Página inicial Ar condicionado Ar condicionado Compressores Condensadores Evaporadores Ferramentas e Acessórios Kits de Ar Condicionado Motor Ventilador Peças para Ônibus Grades Frontais Kits ...",
+      "url" : "https://www.brazilautoparts.com.br/pecas-para-ar-condicionado-automotivo"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "207c91bb-7ddb-4d87-8275-793c08ed1bc7",
+      "preview" : "entilador Peças para Ônibus Página inicial Lateral Lip Lateral Lip Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de ...",
+      "url" : "https://www.brazilautoparts.com.br/lateral-lip"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "6f933de7-a0bd-4096-ba66-82ac7658f45c",
+      "preview" : "or Ventilador Peças para Ônibus Página inicial Ar condicionado Peças para Ônibus Ar condicionado Compressores Condensadores Evaporadores Ferramentas e Acessórios Kits de Ar Condicionado Motor Ventilador Peças para Ônibus...",
+      "url" : "https://www.brazilautoparts.com.br/pecas-para-onibus"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "9aee78f2-d1ab-4775-a780-bacf3bc59403",
+      "preview" : "or Ventilador Peças para Ônibus Página inicial Luzes Cortesia Luzes Cortesia Grades Frontais Kits Grade e Emblema Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de escap...",
+      "url" : "https://www.brazilautoparts.com.br/luzes-cortesia"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "f30c8cbd-6d52-4751-8c5f-73d415238a4b",
+      "preview" : "ntilador Peças para Ônibus Página inicial Lentes de Faróis Lentes de Faróis Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Difusores de escapame...",
+      "url" : "https://www.brazilautoparts.com.br/lentes-de-farois"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "19fb0725-5700-4d5b-95c6-7b12fe324890",
+      "preview" : "ntilador Peças para Ônibus Página inicial Front lip Front lip Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Faróis Lentes de Faróis Difusores de escapamento Aér...",
+      "url" : "https://www.brazilautoparts.com.br/front-lip"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "62174015-e79a-4c60-8f52-340fed764ee9",
+      "preview" : "Ventilador Peças para Ônibus Página inicial Aérofólios Aérofólios Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de e...",
+      "url" : "https://www.brazilautoparts.com.br/aerofolios"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "92bca79f-ab23-4bad-b3b9-c6ecfa20c193",
+      "preview" : "Motor Ventilador Peças para Ônibus Página inicial Ar condicionado Condensadores Ar condicionado Compressores Condensadores Evaporadores Ferramentas e Acessórios Kits de Ar Condicionado Motor Ventilador Peças para Ônibus ...",
+      "url" : "https://www.brazilautoparts.com.br/condensadores"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "a412c2fd-6848-4953-9d50-f7628c2c780c",
+      "preview" : "ntilador Peças para Ônibus Página inicial Condensadores do Ar condicionado Condensadores do Ar condicionado Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front ...",
+      "url" : "https://www.brazilautoparts.com.br/condensadores-do-ar-condicionado"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "ee85e5ac-0b77-48cd-b344-268fa08de5d7",
+      "preview" : "otor Ventilador Peças para Ônibus Página inicial Difusores de escapamento Difusores de escapamento Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Farói...",
+      "url" : "https://www.brazilautoparts.com.br/difusores-de-escapamento"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "07824509-3258-4093-8002-ee87f4ab96c5",
+      "preview" : "ntilador Peças para Ônibus Página inicial Ar condicionado Ferramentas e Acessórios Ar condicionado Compressores Condensadores Evaporadores Ferramentas e Acessórios Kits de Ar Condicionado Motor Ventilador Peças para Ônib...",
+      "url" : "https://www.brazilautoparts.com.br/ferramentas-e-acessorios"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "0c4c42c5-4633-4f15-a4fc-5f48acdbfb82",
+      "preview" : "tor Ventilador Peças para Ônibus Página inicial Faróis Faróis Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Lentes de Faróis Difusores de escapamento ...",
+      "url" : "https://www.brazilautoparts.com.br/farois"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "f3f76d77-3682-4b08-9aa0-e9b78127c2aa",
+      "preview" : "tor Ventilador Peças para Ônibus Página inicial Ar condicionado Motor Ventilador Ar condicionado Compressores Condensadores Evaporadores Ferramentas e Acessórios Kits de Ar Condicionado Motor Ventilador Peças para Ônibus...",
+      "url" : "https://www.brazilautoparts.com.br/motor-ventilador"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "625ef2b3-693e-4018-a9ef-a8787979757a",
+      "preview" : "o Motor Ventilador Peças para Ônibus Página inicial Ar condicionado Compressores Ar condicionado Compressores Condensadores Evaporadores Ferramentas e Acessórios Kits de Ar Condicionado Motor Ventilador Peças para Ônibus...",
+      "url" : "https://www.brazilautoparts.com.br/compressores"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "6ada402b-13f2-49c3-9839-a10fca99defb",
+      "preview" : "o Motor Ventilador Peças para Ônibus Página inicial Ar condicionado Evaporadores Ar condicionado Compressores Condensadores Evaporadores Ferramentas e Acessórios Kits de Ar Condicionado Motor Ventilador Peças para Ônibus...",
+      "url" : "https://www.brazilautoparts.com.br/evaporadores"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "f746963b-1399-4708-902d-85c9157cfaf5",
+      "preview" : "entilador Peças para Ônibus Página inicial Ar condicionado Kits de Ar Condicionado Ar condicionado Compressores Condensadores Evaporadores Ferramentas e Acessórios Kits de Ar Condicionado Motor Ventilador Peças para Ônib...",
+      "url" : "https://www.brazilautoparts.com.br/kits-de-ar-condicionado"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "b9d8f52e-f74e-4177-a6dc-1bcf6366f893",
+      "preview" : "seja devolvido, dependendo da data de vencimento de sua fatura. Estorno parcial ou integral - pagamento por pix e transferência Após o recebimento do produto em nosso Centro de Distribuição e aprovação da devolução media...",
+      "url" : "https://www.brazilautoparts.com.br/pagina/politica-de-trocas-e-devolucoes.html"
+    } ],
+    "ARTICLE" : [ {
+      "qualityScore" : 0.28,
+      "id" : "efdf273c-16c1-46c1-8757-354c97ccb7c5",
+      "preview" : "Encontre sua marca preferida Radio Marine Jbl Jam5000n Headunit De 2,8 Com Tft Colorido 1 opções disponíveis Bandeja Dianteiro Direito Freelander 2 2007 a 2015 Allen 1 opções disponíveis Bandeja Dianteiro Esquerdo Freela...",
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "17b53032-965d-450e-886f-93057291f319",
+      "preview" : "Corolla 1.6 1.8 93 94 95 96 97 98 99 2000 2001 1 opções disponíveis Radiador L200 Triton 2010 2011 2012 2013 2014 2015 2016 2017 1 opções disponíveis Radiador Eurus Eclipse Cross 1.5 Turbo 2018 2019 2020 2021 2022 1 opçõ...",
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "f4d44b54-fa9f-47fb-a6f9-df3b62a1dc27",
+      "preview" : "gens, carregamento e acompanhar o processo de ponta-a-ponta é o que gera a percepção de qualidade para os clientes. Se você precisa de uma empresa que entende de comércio exterior e que realmente preocupa com o seu negóc...",
+      "url" : "https://brazilparts.com.br/"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "b606db09-4142-48cc-b446-79049401ca61",
+      "preview" : "012873000 Alarme Positron Keyless 360 Controle De Presença Universal KEYLESS 360 LIGHT Função modo assalto por presença: em caso de assalto, ou afastamento do controle remoto com a ignição ligada, a função presença é ati...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/alarme-positron-keyless-360-controle-de-presenca-universal-1313"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "e95644ee-1f4b-4dfa-b12a-6dff34de4036",
+      "preview" : "a, o motor de partida ou bomba de combustível. Controle de som: ao desligar o carro e ativar o alarme, o som é desligado automaticamente. Ao desativar o alarme e abrir a porta, o som é ligado automaticamente. (1) Função ...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/alarme-automotivo-positron-cyber-px360-presenca-universal-1316"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "7af9ed31-9cff-4a38-b7fc-6bb4c8ac6d00",
+      "preview" : "os veículos Gol G6/Fox 2012 em diante e Novo Uno 2015 em diante: permite acionar os vidros e travas sem a necessidade de módulos e/ou relé adicionais. Permite cancelar o bipe ao ativar e desativar o alarme pelo controle....",
+      "url" : "https://www.rhinoautoparts.com.br/produto/alarme-automotivo-positron-cyber-px360-presenca-universal-1316"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "014ba69d-af57-4dd7-a520-4b9c4e7d6e11",
+      "preview" : "dissipação. O HCP 4M conta com entradas Pre-In e Speaker-In equipadas com um circuito balanceado especial, que garante alta rejeição de interferências eletromagnéticas, resultando em um som limpo e livre de ruídos. Sua s...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/modulo-amplificador-hertz-hcp-4m-4-canais-760w-rms-maritimo-3114"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "b02ad23c-e464-4ba2-83af-bee0b38d657b",
+      "preview" : "100339 Pneu Traseiro Maggion Viper 110/90-17 Aro 17 para NXR Bros XRE 300 com Câmara Este Anuncio Contem: 1 (um) Pneu Traseiro Moto Nxr Bros Xre 300 Viper 110/90-17 60t Principais Aplicações: Montadora: Honda; Veículo: N...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/pneu-traseiro-maggion-viper-110-90-17-aro-17-para-nxr-bros-xre-300-com-camara-1330"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "461713ca-8cf6-42b4-bc46-73f5dc7aaf70",
+      "preview" : "ar. A segurança que você procura Com excelente capacidade de evacuação de água, com a finalidade de evitar o aquaplaning. Versatilidade em diferentes terrenos Sendo on road/off road possui uma a grande tração em pisos es...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/pneu-traseiro-maggion-viper-110-90-17-aro-17-para-nxr-bros-xre-300-com-camara-1330"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "54cc91a6-af76-42a6-98cc-bf427c6c54b9",
+      "preview" : "ipo de construção: Diagonal – Peso: 4,76 kg – Sidewall: BSW (letras pretas) Indicado para motociclistas que precisam de um pneu resistente e confiável para o uso diário e para quem roda em estradas. \uD83D\uDC49 Compre agora na Rh...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/pneu-maggion-aro-17-viper-120-90-17-64s-tt-traseiro-c-camara-3133"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "6d388a3d-9941-4e0e-b822-cfd874f815a0",
+      "preview" : "100624 Pneu Dianteiro Maggion 2.75-18 Aro 18 para Factor, Titan, Fan CG 125 150 160 sem Câmara Este Anuncio Contem: 1 (um) Pneu Dianteiro Factor Titan Fan Cg 125 150 160 2.75-18 48p Montadora: Honda; Veículo: Cg Fan, Tit...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/pneu-dianteiro-maggion-2-75-18-aro-18-para-factor-titan-fan-cg-125-150-160-sem-camara-1336"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "72042f66-9276-4a6c-8d60-9f72f50c5641",
+      "preview" : "100648 Pneu Maggion Dianteiro 2.75 18 Winner C/camara Factor Fan Titan Este Anuncio Contem: 1 (um) Pneu Maggion Dianteiro 2.75 18 Winner C/cam Factor Fan Titan. NÃO ACOMPANHA CÂMARA Montadora: Honda; Veículo: Cg Fan, Tit...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/pneu-maggion-dianteiro-2-75-18-winner-c-camara-factor-fan-titan-3138"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "f2457c58-7909-4735-8bd1-00f9a8f41082",
+      "preview" : "100663 Pneu Dianteiro Maggion 60/100-17 Aro 17 para Biz 100/125, Pop 100, Crypton com Câmara Encontre a segurança e a estabilidade de que você precisa para percorrer as estradas que tanto deseja. Sinta-se confiante ao pi...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/pneu-dianteiro-maggion-60-100-17-aro-17-para-biz-100-125-pop-100-crypton-com-camara-1339"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "26f3e85c-d5fe-4dbb-8c1a-7ab7e0fe9206",
+      "preview" : "100675 Pneu Traseiro Maggion Winner 80/100-18 Aro 18 para Factor, Titan, Fan CG 125 150 160 Tubeless Encontre a segurança e a estabilidade de que você precisa para percorrer as estradas que tanto deseja. Sinta-se confian...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/pneu-traseiro-maggion-winner-80-100-18-aro-18-para-factor-titan-fan-cg-125-150-160-tubeless-1341"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "12c99e1f-d0f8-4b5e-ad32-f3fb9a6d6cea",
+      "preview" : "101072 PNEU 110/70 13 SPORT. DIANTEIRO SEM CAMERA 48P (101072) Esse anúncio contém: 01 Pneu Maggion Sportissimo 2 110/70 - 13 48P. Características: Marca: MAGGION; Modelo: SPORTISSIMO II; Medida: 110/70-13; Largura: 110m...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/pneu-110-70-13-sport-dianteiro-sem-camera-48p-101072-3141"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "33f98416-33ee-4294-b6bb-4eedf03deba9",
+      "preview" : "104136 Alto Falante Subwoofer Bomber One 200w Rms 4 Ohms 12 Polegad Com a qualidade da Bomber, o Subwoofer 12\"\" Bomber One - 200 Watts RMS foi desenvolvido por especialistas para melhorar a execução dos graves e subgrave...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/alto-falante-subwoofer-bomber-one-200w-rms-4-ohms-12-polegad-1347"
+    }, {
+      "qualityScore" : 0.3,
+      "id" : "dacd682e-53d2-4d8e-861c-7c2be81506ba",
+      "preview" : "te chamado bomba de combustível. Essas bombas são responsáveis por transferir o combustível do tanque até o sistema de injeção ou o carburador. Esses, por sua vez, vão alimentar o motor para o seu funcionamento. Normalme...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/bomba-combustivel-landrover-freelander-2-3-2-v6-2006-a-2014-2025"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "16b63f2d-e380-42a5-9e1a-8fcf0325cfc8",
+      "preview" : "111032 Super Tweeter Bomber Stb350 100w Rms Profissional 8 Ohms Super Tweeter Bomber Stb350 Supertweeter 100 Rms Stb 350 Quer complementar seu sistema de som com muita eficiência? Invista nesse Super Tweeter que foi feit...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/super-tweeter-bomber-stb350-100w-rms-profissional-8-ohms-1348"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "462c90ec-2ab1-47e9-9653-69f7aa98f57c",
+      "preview" : "116271 Par Alto Falante 6 Polegadas Triaxial Bomber 50 W Rms 4 Ohms Bbr6 O Par Alto Falante 6 Polegadas Triaxial Bomber 50 W Rms 4 Ohms é a escolha perfeita para quem busca qualidade e potência no som do seu carro. Com s...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/par-alto-falante-6-polegadas-triaxial-bomber-50-w-rms-4-ohms-bbr6-1350"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "47872c74-3ff4-44a2-9171-ad6b3666c156",
+      "preview" : "116271900242 Modulo Amplificador Taramps Tl500 Alto Falante Bomber 6 Pol Informações Técnicas: Classe De Operação: Classe D; Número De Canais: 02; Potência Máxima: 90W Rms (2 X 45 W Rms) (Stereo 2 Ohms); Resposta De Freq...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/modulo-amplificador-taramps-tl500-alto-falante-bomber-6-pol-1351"
+    } ],
+    "NAV" : [ ],
+    "FOOTER" : [ ],
+    "LEGAL" : [ {
+      "qualityScore" : 0.3,
+      "id" : "6dccec4e-9509-425d-9b1b-8b6ae8e4b897",
+      "preview" : "tando na liberação de calor do refrigerante quente. Como resultado, as temperaturas se igualam – o líquido de arrefecimento fica mais frio, enquanto o espaço ao redor do radiador se aquece. Um elemento muito importante q...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/eletroventilador-marelli-vw-fox-1-0-1-6-2004-2006-2008-2010-2181"
+    }, {
+      "qualityScore" : 0.18,
+      "id" : "896b0df1-bdfa-4e92-b7af-66b1a8e93f74",
+      "preview" : "frio, enquanto o espaço ao redor do radiador se aquece. Um elemento muito importante que garante o correto funcionamento do radiador é o ventilador. É ativado, por exemplo, ao parar ou parar em um engarrafamento, porque ...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-notus-gm-s10-trail-blazer-2-4-2012-a-2015-automatico-3506"
+    }, {
+      "qualityScore" : 0.3,
+      "id" : "1c83169c-060f-4fbd-b84d-c8c9071f9513",
+      "preview" : "arro é relativamente simples. Ao dirigir, o momento do ar esfria os túbulos individuais, resultando na liberação de calor do refrigerante quente. Como resultado, as temperaturas se igualam – o líquido de arrefecimento fi...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-notus-gm-cobalt-spin-onix-prisma-1-0-1-4-1-8-2017-a-2019-3797"
+    }, {
+      "qualityScore" : 0.18,
+      "id" : "79ea2ada-9849-4d75-a6f9-a51ee6c70b4a",
+      "preview" : "alam – o líquido de arrefecimento fica mais frio, enquanto o espaço ao redor do radiador se aquece. Um elemento muito importante que garante o correto funcionamento do radiador é o ventilador. É ativado, por exemplo, ao ...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-notus-fiat-argo-cronos-1-0-1-3-1-8-flex-2017-2018-2019-3572"
+    }, {
+      "qualityScore" : 0.3,
+      "id" : "abdcb711-86f9-4dfd-8b84-55ca98420b08",
+      "preview" : "a liberação de calor do refrigerante quente. Como resultado, as temperaturas se igualam – o líquido de arrefecimento fica mais frio, enquanto o espaço ao redor do radiador se aquece. Um elemento muito importante que gara...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-notus-pajero-io-90-93-96-99-2001-2004-2007-2008-1373"
+    }, {
+      "qualityScore" : 0.3,
+      "id" : "34789a86-6ab4-4c23-a76a-4094082c446b",
+      "preview" : ", o momento do ar esfria os túbulos individuais, resultando na liberação de calor do refrigerante quente. Como resultado, as temperaturas se igualam – o líquido de arrefecimento fica mais frio, enquanto o espaço ao redor...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-notus-fiat-brava-1-6-1-8-2000-2001-2002-2003-1374"
+    }, {
+      "qualityScore" : 0.3,
+      "id" : "3d9b6182-89c3-41b9-8415-e1f77ec3d6a3",
+      "preview" : "rante quente. Como resultado, as temperaturas se igualam – o líquido de arrefecimento fica mais frio, enquanto o espaço ao redor do radiador se aquece. Um elemento muito importante que garante o correto funcionamento do ...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-notus-captiva-2008-2010-2012-2014-2016-2017-1380"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "78e72446-c54d-4316-99ba-0b1ec45cb66e",
+      "preview" : "s: Transmissão Manual, Com Ar Condicionado (sistema denso). Como funciona o radiador e o sistema de arrefecimento do carro? O princípio de um radiador de carro é relativamente simples. Ao dirigir, o momento do ar esfria ...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-notus-fiorino-grand-siena-palio-uno-mobi-1-0-1-4-2011-a-2018-3799"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "80244510-c93b-4fb5-9d0d-4072d3bbc929",
+      "preview" : "17, 2018; Observações: Somente com Ar Condicionado, transmissão Manual (Exceto Engate Rápido). Como funciona o radiador e o sistema de refrigeração do carro? O princípio de um radiador de carro é relativamente simples. A...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-notus-saveiro-g5-g6-g7-g8-2010-a-2022-5z0121253d-1386"
+    }, {
+      "qualityScore" : 0.18,
+      "id" : "27f78c30-4043-42d8-bfb0-6a42297560a1",
+      "preview" : "emperaturas se igualam – o líquido de arrefecimento fica mais frio, enquanto o espaço ao redor do radiador se aquece. Um elemento muito importante que garante o correto funcionamento do radiador é o ventilador. É ativado...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-notus-honda-fit-1-4-1-5-2003-2006-2008-automatico-3589"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "fd54dbe1-a0f2-45b1-b222-acb4a811afbe",
+      "preview" : "ações: Até agosto 2016, transmissão automática, com ar condicionado. Como funciona o radiador e o sistema de arrefecimento do carro? O princípio de um radiador de carro é relativamente simples. Ao dirigir, o momento do a...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-valeo-gm-cobalt-onix-prisma-spin-2012-a-2016-automatico-3390"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "86a4b426-79ec-464c-83b7-d35cc1aef5cb",
+      "preview" : "ndicionado. Como funciona o radiador e o sistema de arrefecimento do carro? O princípio de um radiador de carro é relativamente simples. Ao dirigir, o momento do ar esfria os túbulos individuais, resultando na liberação ...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-valeo-bmw-serie-3-323i-325i-328i-m3-1992-a-2000-automatico-3548"
+    }, {
+      "qualityScore" : 0.3,
+      "id" : "3edb9ee7-cd3d-4410-bb83-03e652f20604",
+      "preview" : "ncípio de um radiador de carro é relativamente simples. Ao dirigir, o momento do ar esfria os túbulos individuais, resultando na liberação de calor do refrigerante quente. Como resultado, as temperaturas se igualam – o l...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-hyundai-hb20-1-0-turbo-2020-2021-2022-2023-1437"
+    }, {
+      "qualityScore" : 0.3,
+      "id" : "631adbe8-7c88-46f1-8a3b-f3220107c26d",
+      "preview" : "Ao dirigir, o momento do ar esfria os túbulos individuais, resultando na liberação de calor do refrigerante quente. Como resultado, as temperaturas se igualam – o líquido de arrefecimento fica mais frio, enquanto o espaç...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-valeo-gm-corsa-classic-1-0-1-4-1-6-1994-a-2010-3488"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "27636590-fe71-45ca-80da-c7a4f46a066b",
+      "preview" : "ador e o sistema de arrefecimento do carro? O princípio de um radiador de carro é relativamente simples. Ao dirigir, o momento do ar esfria os túbulos individuais, resultando na liberação de calor do refrigerante quente....",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-valeo-vw-gol-saveiro-voyage-ap-1998-a-2008-sem-ar-3490"
+    }, {
+      "qualityScore" : 0.3,
+      "id" : "16472b75-1a2e-4054-9448-917cc297a5b1",
+      "preview" : "uais, resultando na liberação de calor do refrigerante quente. Como resultado, as temperaturas se igualam – o líquido de arrefecimento fica mais frio, enquanto o espaço ao redor do radiador se aquece. Um elemento muito i...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-valeo-vw-gol-e-parati-1-0-1998-a-2008-motor-automatico-sem-ar-3487"
+    } ],
+    "CART_CHECKOUT" : [ {
+      "qualityScore" : 0.2,
+      "id" : "f4d3ed08-4e1e-410b-9a8e-16364d71ada0",
+      "preview" : "Tecnologia ASIC (Application Specific Integrated Circuit): circuito integrado que torna o módulo mais resistente às interferências eletromagnéticas e evita disparos falsos. Controles remotos com Sistema Pósitron anticlon...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/alarme-positron-exact-com-chave-canivete-universal-1312"
+    } ],
+    "NOISE" : [ {
+      "qualityScore" : 0.33,
+      "id" : "bbffdf12-b1f7-43fc-9e73-fa9e1755f0c3",
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "1c9b0773-f0f3-4954-a24c-2b4491b4f787",
+      "preview" : "le Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos o...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "82a41347-9bd1-47c5-9012-884862e79096",
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/kit-grade-e-emblema-all-black-mercedes-glb-x247-2020-2022"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "eac5edfc-eb61-4c73-9367-bfa2ac6c1d13",
+      "preview" : "o Aérofólios Lateral Lip Condensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.c...",
+      "url" : "https://www.brazilautoparts.com.br/kit-grade-e-emblema-all-black-mercedes-glb-x247-2020-2022"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "ba2f4a10-598a-4cf5-8678-02b0d82e71a4",
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/kit-grade-mercedes-e-emblema-all-black-w206-classe-c-2022"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "1a9eb9fd-b38e-4fde-b6e1-c1a4316d1e4f",
+      "preview" : "condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS L...",
+      "url" : "https://www.brazilautoparts.com.br/kit-grade-mercedes-e-emblema-all-black-w206-classe-c-2022"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "f0f122d6-f1e8-4dd8-a017-4cd853995898",
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-2-gran-coupe-2023-f44-gtr-tricolor-2023"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "2ea88365-7a66-4b3b-9132-df307acfbefc",
+      "preview" : "tsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos os direitos reservados. 2026 Para continuar, informe seu e-mail Brazil Auto Parts...",
+      "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-2-gran-coupe-2023-f44-gtr-tricolor-2023"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "fb6e24a8-d887-43a5-8545-bb3f7c007886",
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/grade-mercedes-estilo-gtr-black-x247-glb-2020-2022"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "bc0e0093-68be-47d3-a1ec-06875b10513a",
+      "preview" : "to Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos os direitos reservados. 2026 Para continuar, info...",
+      "url" : "https://www.brazilautoparts.com.br/grade-mercedes-estilo-gtr-black-x247-glb-2020-2022"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "462dcbe7-fe91-4397-84a2-cf4d5a8938a5",
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-tricolor-haste-unica"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "0f5c5729-2f1c-40e9-857a-b5aae49e3cfc",
+      "preview" : "-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos os direitos reservados. 2026 Para continuar, informe seu e-mail Brazil A...",
+      "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-tricolor-haste-unica"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "2fccf18c-123b-470a-84bf-f4bdc294bcb1",
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/grade-diamond-mercedes-w205-classe-c180-c200-c250-2015-2018"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "02d80187-8397-4a37-a5c5-5facdbf8375c",
+      "preview" : "Dianteiro Front lip Faróis Lentes de Faróis Difusores de escapamento Aérofólios Lateral Lip Condensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99...",
+      "url" : "https://www.brazilautoparts.com.br/grade-diamond-mercedes-w205-classe-c180-c200-c250-2015-2018"
+    }, {
+      "qualityScore" : 0.33,
+      "id" : "c78ae452-d916-4240-839f-c97082514651",
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/grade-bmw-f44-2021-black-piano-haste-dupla"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "1bbfb63b-7d8c-42e2-a7ff-84b6a2a6aa2d",
+      "preview" : "E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos os direitos reservados. 2026 Para continuar, informe seu e-mail Brazil Auto Parts Fale Conosco Tel: (41)...",
+      "url" : "https://www.brazilautoparts.com.br/grade-bmw-f44-2021-black-piano-haste-dupla"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "816f4a41-728d-423b-b124-558d8890f357",
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/grade-mercedes-gtr-cromado-w177-classe-a-2019"
+    }, {
+      "qualityScore" : 0.2,
+      "id" : "d0236deb-692f-4fe9-91f1-e8c7eee8fe8f",
+      "preview" : "ra Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de escapamento Aérofólios Lateral Lip Condensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefon...",
+      "url" : "https://www.brazilautoparts.com.br/grade-mercedes-gtr-cromado-w177-classe-a-2019"
+    }, {
+      "qualityScore" : 0.33,
+      "id" : "3db38f8d-907a-4604-a813-0628f8296174",
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/grade-mercedes-gtr-cromado-x247-glb-2020-2022"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "968662c1-46b6-4b66-b094-bcf6b6b454ef",
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/logo-emblema-acrilico-all-black-mercedes-w177-2019-2020"
+    } ],
+    "UNKNOWN" : [ {
+      "qualityScore" : 0.0,
+      "id" : "63b55175-4263-4198-a731-eac00a2735f4",
+      "preview" : "níveis Alarme Moto Com Presença Universal Pósitron Duoblock Px 350 1 opções disponíveis Sinalizador Lanterna Delimitadora Led Lente Resistente 2 Led 5 opções disponíveis Alarme Positron DuoBlock Pro350 PROG8 Universal Mo...",
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "6fbcd9cf-0c12-4e60-8f31-9a28a12a31f7",
+      "preview" : "ca Completa Wega Ranger Xl Xls 2.2 3.2 1 opções disponíveis Kit Revisão Filtro Troca Completa Wega Ford Ecosport Ka New Fiesta 1.0 1.5 Manual 1 opções disponíveis Kit Revisão Filtro Troca Completa Wega Hb20 S 12v Turbo 1...",
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "20728829-79d7-4417-ae9d-a804654c1e1a",
+      "preview" : "ressor Ekstron Bongo K2500 Hr 2.5 8v D4bh - Euro 3 1 opções disponíveis Par Amortecedor Dianteiro Grand Siena Palio Furo Desalinhado 2011 a 2018 Cofap 1 opções disponíveis Par Amortecedor Dianteiro Traseiro Boxer Ducato ...",
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "e384bd01-9a56-4c1b-b15c-6e473b342148",
+      "preview" : "itan 150 Cb 600f Hornet Mte 1 opções disponíveis Par Amortecedor Original Cofap Honda Titan Fan Cg 150 160 1 opções disponíveis Colete Cinto Segurança Infantil Moto Criança Garupa Preto 1 opções disponíveis Colete Cinto ...",
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.28,
+      "id" : "13137810-925b-497a-a386-d7603b796547",
+      "preview" : "is Kit Embreagem Hyundai I30 2.0 16v Original 2009 Em Diante 1 opções disponíveis Compressor Classic Celta 2009 2010 2011 2012 2013 2014 2015 1 opções disponíveis Kit Do Amortecedor Dianteiro Voyage Gol G5 6 A3 Saveiro G...",
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "ceb56c9d-5ea1-47ba-b66d-26d047863c9e",
+      "preview" : "nto CONTROIL - C-3589 CILINDRO DE RODA CONTROIL - C-3589 Lançamento CONTROIL - C-2271 CILINDRO MESTRE DE FREIO CONTROIL - C-2271 Lançamento CONTROIL - C-1715 REPARO DO PISTÃO DA PINÇA CONTROIL - C-1715 Lançamento FREMAX ...",
+      "url" : "https://www.autoexperts.parts/"
+    }, {
+      "qualityScore" : 0.4,
+      "id" : "2ce90646-e366-44fd-9cb5-cd6bf52dc8a8",
+      "preview" : "Relação Transmissão Cofap Honda Cg 125 Titan 125 2009 A 2018 1 opções disponíveis Kit Relação Honda Cg 160 Cargo Fan Titan Start 2016 A 2022 1 opções disponíveis Filtro De Ar Moto Cg Titan Fan Start Cargo Nxr Bros Pop 10...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/kit-transmissao-honda-biz-100-c100-1998-a-2005-cobreq-3164"
+    }, {
+      "qualityScore" : 0.28,
+      "id" : "610b6e01-d513-465c-b5a9-8facf344e397",
+      "preview" : "veis Par Amortecedor Dianteiro Cofap Ecosport 2012 A 2021 1 opções disponíveis Par Bieleta Cobalt Spin Onix Sonic Tracker Astra Zafira Vectra 1 opções disponíveis Amortecedor Dianteiro Esquerdo Peugeot 208 1.0 1.6 2020 a...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/bico-injetor-bosch-original-q5-volkswagen-vw-golf-jetta-tiguan-2-0-tfsi-tsi-gasolina-3812"
+    }, {
+      "qualityScore" : 0.4,
+      "id" : "4c9b234b-71b1-48d3-8555-af835b43c209",
+      "preview" : "disponíveis Par Amortecedor Dianteiro Cofap Ecosport 2012 A 2021 1 opções disponíveis Par Bieleta Cobalt Spin Onix Sonic Tracker Astra Zafira Vectra 1 opções disponíveis Amortecedor Dianteiro Esquerdo Peugeot 208 1.0 1.6...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/kit-4-bicos-injetor-direta-original-bosch-q5-golf-gti-jetta-tiguan-allspace-2-0-gasolina-3815"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "12ece341-0367-401e-83e9-554913d433df",
+      "preview" : "(exclusividade Pósitron):dispara a sirene em caso de movimentação da motocicleta em qualquer direção (ignição desligada e alarme ligado) Controle por presença: Ao afastar o controle de presença da motocicleta, o alarme é...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/alarme-moto-com-presenca-universal-positron-duoblock-px-350-1315"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "56d4f37f-62f2-404a-97df-0057575ccea2",
+      "preview" : "ia do alarme, permite que ele seja instalado em 99% das motocicletas sem afetar seu funcionamento(1) Acompanha 2 controles DPN58 (2 botões) com função presença e sensor de movimento: Ao afastar o controle da motocicleta,...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/alarme-positron-duoblock-pro350-prog8-universal-moto-2044"
+    }, {
+      "qualityScore" : 0.1,
+      "id" : "ad6af6ca-47fd-461a-b5f2-fa7e9bc96792",
+      "preview" : "ções disponíveis Aditivo Limpa Bicos Injetores Koube Perfect Clean Dpf Filtro 1 opções disponíveis Aditivo Sintetico Koube Pronto Uso Azul 1l 1 opções disponíveis ADITIVO SINTETICO KOUBE PRONTO USO LARANJA 1L (13005) 1 o...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/aditivo-radiador-sintetico-pronto-uso-amarelo-koube-1l-2053"
+    }, {
+      "qualityScore" : 0.28,
+      "id" : "adf7c808-9392-4d7e-8f95-0efa7d3b7a5c",
+      "preview" : "ech Espelhamento Carplay Android Auto Com Ou Sem Fio 1 opções disponíveis Par Bandeja Superior Civic 1996 A 2001 Com Pivô 1 opções disponíveis Jogo De Tucho Std Vw Fusca Brasília Kombi Ar 1300 1500 1600 1 opções disponív...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/chave-de-seta-kostal-uno-2005-a-2010-119142660-com-limpador-3441"
+    }, {
+      "qualityScore" : 0.28,
+      "id" : "f4bfa0c2-6cef-4814-b53d-3f4b502bf659",
+      "preview" : "disponíveis Mp5 H-tech Espelhamento Carplay Android Auto Com Ou Sem Fio 1 opções disponíveis Par Bandeja Superior Civic 1996 A 2001 Com Pivô 1 opções disponíveis Jogo De Tucho Std Vw Fusca Brasília Kombi Ar 1300 1500 160...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/chave-seta-fiesta-2004-a-2014-sem-limpador-traseiro-kostal-1510531-3899"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "a1be1bdb-e06a-4553-bbf1-afdf7d6cddf0",
+      "preview" : "es disponíveis Amortecedor Dianteiro Esquerdo Peugeot 208 1.0 1.6 2020 a 2025 Cofap 1 opções disponíveis Kit 4 Amortecedor Turbogás Dianteiro Traseiro Ecosport 2012 A 2020 Cofap 1 opções disponíveis Kit 4 Amortecedor Dia...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/jogo-junta-cabecote-hyundai-tucson-i30-elantra-2-0-16v-g4gc-2145"
+    }, {
+      "qualityScore" : 0.3,
+      "id" : "a4f87a8c-8d28-44a2-801b-313aaba49652",
+      "preview" : "esistente a impactos e variações climáticas Mantém as características originais do veículo ITENS INCLUSOS: 01 Farol Lado Esquerdo (Motorista) Arteb H4 (Não acompanha lâmpada ou soquete — vendidos separadamente) OBSERVAÇÕ...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/farol-esquerdo-arteb-fiat-uno-mille-smart-duna-elba-fiorino-premio-1991-1992-1993-1994-1995-1996-1997-1998-1999-2000-2001-2002-2003-2004-3150"
+    }, {
+      "qualityScore" : 0.0,
+      "id" : "8ea3fbbf-93f2-4aa0-9b86-0c60544012e9",
+      "preview" : "squerdo (motorista) Recomendado substituir em pares para garantir simetria de iluminação. Kit 4 Piscas Seta Twiste Bros Xre300 Cg Titan Fan 125 Cb 300 1 opções disponíveis Par De Ultra Led Asx 70w 10000 Lúmens 6000k H27 ...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/farol-arteb-duplo-esquerdo-mbb-712-1620-710-715-812-814-2000-2001-2002-2003-2004-2005-2006-2007-2008-2009-2010-3155"
+    }, {
+      "qualityScore" : 0.3,
+      "id" : "d602cc3a-cea0-4fa8-8ad1-bcabfa8d9137",
+      "preview" : "ículo ITENS INCLUSOS: 01 Farol Lado Esquerdo (Motorista) Arteb H4 (Não acompanha lâmpada ou soquete — vendidos separadamente) OBSERVAÇÕES IMPORTANTES: Recomenda-se instalação por profissional especializado. Verifique a c...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/farol-arteb-esquerdo-celta-prisma-2006-2007-2008-2009-2010-2011-2012-2013-2014-2015-2016-3157"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "0ea716f6-de85-47cb-8cbc-539685e2b834",
+      "preview" : "ança Lado Motorista Logan Sandero 2007 A 2013 Com 1 opções disponíveis Par Amortecedor Dianteiro Cofap Astra 1998 A 2011 (kit363) 1 opções disponíveis Par Amortecedor Dianteiro Palio Way 1.0 Palio Rst G3 1.0 1 opções dis...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/pivo-bandeja-mercedes-benz-classa-a160-a190-1999-a-2004-1365"
+    }, {
+      "qualityScore" : 0.08,
+      "id" : "d362f6bd-645d-4444-ae13-96095ba684c0",
+      "preview" : "Sonic Tracker Astra Zafira Vectra 1 opções disponíveis Amortecedor Dianteiro Esquerdo Peugeot 208 1.0 1.6 2020 a 2025 Cofap 1 opções disponíveis Kit 4 Amortecedor Turbogás Dianteiro Traseiro Ecosport 2012 A 2020 Cofap 1 ...",
+      "url" : "https://www.rhinoautoparts.com.br/produto/radiador-notus-ford-fiesta-2012-2014-2016-2018-8v518005b-2187"
+    } ]
+  },
+  "qualityScoreHistogramBeforeFilter" : {
+    "0.0-0.2" : 292,
+    "0.2-0.4" : 425,
+    "0.4-0.6" : 331,
+    "0.6-0.8" : 191,
+    "0.8-1.0" : 13
+  },
+  "qualityScoreHistogramAfterFilter" : {
+    "0.0-0.2" : 193,
+    "0.2-0.4" : 395,
+    "0.4-0.6" : 331,
+    "0.6-0.8" : 191,
+    "0.8-1.0" : 13
+  },
+  "averageQualityScoreBeforeFilter" : 0.36674121405750454,
+  "averageQualityScoreAfterFilter" : 0.39878895814781484,
+  "averageQualityScoreProduct" : 0.4467432150313114,
+  "productRate" : 0.8530721282279609,
+  "topChunksHighQuality" : [ {
+    "preview" : "entilador Peças para Ônibus Lista de Desejos Início Emblemas Emblema Estrela Original Mercedes Classe Gla X156 2018-2020 Código: 08 Marca: Mercedes R$ 393,00 até 12x de R$ 43,30 Qtde: Comprar Estoque: Disponível Parcelas...",
+    "id" : "70869055-4c35-4740-b1d5-9be4fc2db177",
+    "qualityScore" : 0.9,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-gla-x156-2018-2020"
+  }, {
+    "preview" : "Ventilador Peças para Ônibus Lista de Desejos Início Emblemas Símbolo Original 3d Estrela Mercedes Classe C W204 2011-2014 Código: 003 Marca: Mercedes R$ 638,99 até 12x de R$ 70,40 Qtde: Comprar Estoque: Disponível Parce...",
+    "id" : "67b1e598-78f1-4ccf-b094-2a80aac59ac5",
+    "qualityScore" : 0.9,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/simbolo-original-3d-estrela-mercedes-classe-c-w204-2011-2014"
+  }, {
+    "preview" : "Ventilador Peças para Ônibus Lista de Desejos Início Emblemas Símbolo Original 3d Estrela Mercedes Classe A W176 2016-2018 Código: 006 Marca: Mercedes R$ 638,99 até 12x de R$ 70,40 Qtde: Comprar Estoque: Disponível Parce...",
+    "id" : "4294ef54-c8d5-4118-94a5-33c6a4c3488f",
+    "qualityScore" : 0.9,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/simbolo-original-3d-estrela-mercedes-classe-a-w176-2016-2018"
+  }, {
+    "preview" : "r Ventilador Peças para Ônibus Lista de Desejos Início Emblemas Símbolo Original 3d Estrela Mercedes Classe C W205 2015-2018 Código: 002 Marca: Brazil Auto Parts R$ 638,99 até 12x de R$ 70,40 Qtde: Comprar Estoque: Dispo...",
+    "id" : "302d2af0-a070-41c6-a893-15de5836c6f1",
+    "qualityScore" : 0.9,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/simbolo-original-3d-estrela-mercedes-classe-c-w205-2015-2018"
+  }, {
+    "preview" : "Ventilador Peças para Ônibus Lista de Desejos Início Emblemas Símbolo Original 3d Estrela Mercedes Classe A W176 2013-2015 Código: 004 Marca: Mercedes R$ 638,99 até 12x de R$ 70,40 Qtde: Comprar Estoque: Disponível Parce...",
+    "id" : "38a7fd9b-3cd0-46c9-93eb-dd9d1febcf5d",
+    "qualityScore" : 0.9,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/simbolo-original-3d-estrela-mercedes-classe-a-w176-2013-2015"
+  }, {
+    "preview" : "entilador Peças para Ônibus Lista de Desejos Início Emblemas Símbolo Emblema Acrílico Black Preto Mercedes Glb 2020 À2022 Código: 0011 Marca: Mercedes R$ 769,99 até 12x de R$ 84,84 Qtde: Comprar Estoque: Disponível Parce...",
+    "id" : "6fe09864-6657-4974-9ba0-8a03842f5ae6",
+    "qualityScore" : 0.8,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/simbolo-emblema-acrilico-black-preto-mercedes-glb-2020-a2022"
+  }, {
+    "preview" : "entilador Peças para Ônibus Lista de Desejos Início Emblemas Emblema Estrela Original Mercedes Classe A W176 2016 À 2018 Código: 05 Marca: Mercedes R$ 393,00 até 12x de R$ 43,30 Qtde: Comprar Estoque: Disponível Parcelas...",
+    "id" : "91bfc701-b76f-49fd-9006-37c942d7ab6a",
+    "qualityScore" : 0.8,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-a-w176-2016-a-2018"
+  }, {
+    "preview" : "entilador Peças para Ônibus Lista de Desejos Início Emblemas Logo Emblema Acrílico All Black Mercedes W177 2019 2020+ Código: 00012 Marca: Mercedes R$ 769,99 até 12x de R$ 84,84 Qtde: Comprar Estoque: Disponível Parcelas...",
+    "id" : "c2f911bb-537d-49e2-b98c-708b3c287950",
+    "qualityScore" : 0.8,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/logo-emblema-acrilico-all-black-mercedes-w177-2019-2020"
+  }, {
+    "preview" : "entilador Peças para Ônibus Lista de Desejos Início Emblemas Emblema Estrela Original Mercedes Classe A W176 2013 À 2015 Código: 04 Marca: Mercedes R$ 393,00 até 12x de R$ 43,30 Qtde: Comprar Estoque: Disponível Parcelas...",
+    "id" : "dc63717b-9768-4c38-86bc-bb6d4ae4ef07",
+    "qualityScore" : 0.8,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-a-w176-2013-a-2015"
+  }, {
+    "preview" : "Ventilador Peças para Ônibus Lista de Desejos Início Emblemas Emblema Estrela Original Mercedes Classe Glc 2016 À 2019 Código: 0015 Marca: Mercedes R$ 493,00 até 12x de R$ 54,32 Qtde: Comprar Estoque: Disponível Parcelas...",
+    "id" : "ca23c6bd-140b-4b80-a91c-92b505776459",
+    "qualityScore" : 0.8,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-glc-2016-a-2019"
+  }, {
+    "preview" : "entilador Peças para Ônibus Lista de Desejos Início Emblemas Símbolo Emblema Acrílico Cromado Mercedes Glb 2020 À 2022 Código: 0013 Marca: Mercedes R$ 769,99 até 12x de R$ 84,84 Qtde: Comprar Estoque: Disponível Parcelas...",
+    "id" : "f45fcd0e-5e43-4200-baa4-dd2f4cb2d910",
+    "qualityScore" : 0.8,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/simbolo-emblema-acrilico-cromado-mercedes-glb-2020-a-2022"
+  }, {
+    "preview" : "entilador Peças para Ônibus Lista de Desejos Início Emblemas Emblema Estrela Original Mercedes Classe C W205 2015 À 2018 Código: 02 Marca: Mercedes R$ 393,00 até 12x de R$ 43,30 Qtde: Comprar Estoque: Disponível Parcelas...",
+    "id" : "bd193ead-f92e-4aa1-b6a8-448c97fab0cf",
+    "qualityScore" : 0.8,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-c-w205-2015-a-2018"
+  }, {
+    "preview" : "ntilador Peças para Ônibus Lista de Desejos Início Emblemas Emblema Estrela Original Mercedes Classe Cla W117 2016 -2019 Código: 06 Marca: Mercedes R$ 393,00 até 12x de R$ 43,30 Qtde: Comprar Estoque: Disponível Parcelas...",
+    "id" : "96cf45d0-b2f3-4e7e-9767-dd3eb71cf0bc",
+    "qualityScore" : 0.8,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-cla-w117-2016-2019"
+  }, {
+    "preview" : "a qualquer divergência na sua entrega, favor, faça contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. Resolveremos com prioridade. • Troca ou devolução: nestes casos o produto deverá ser e...",
+    "id" : "2bc18806-165d-42bc-b8d0-319d13e1d547",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-gtr-cromado-x247-glb-2020-2022"
+  }, {
+    "preview" : "r Ventilador Peças para Ônibus Lista de Desejos Início Emblemas Emblema Logo Estrela Original Mercedes W204 2008 - 2014 Código: E03 Marca: Mercedes R$ 348,99 até 12x de R$ 38,45 Qtde: Comprar Estoque: Disponível Parcelas...",
+    "id" : "063d09b1-3d45-4dca-9063-59aef4c511ad",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/emblema-logo-estrela-original-mercedes-w204-2008-2014"
+  }, {
+    "preview" : "má instalação do produto. Problemas com seu produto? • Não abra reclamação! Caso ocorra qualquer divergência na sua entrega, favor, faça contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. ...",
+    "id" : "39306291-534d-4d0e-a203-1046ffdda58f",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/kit-grade-mercedes-e-emblema-all-black-w206-classe-c-2022"
+  }, {
+    "preview" : "ergência na sua entrega, favor, faça contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. Resolveremos com prioridade. • Troca ou devolução: nestes casos o produto deverá ser encaminhado na ...",
+    "id" : "fb6e59b0-4e5d-4c76-bf5b-0f5047f399a4",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-classe-a-w176-2016-2018-gtr-black"
+  }, {
+    "preview" : "ades originais de 2015 até 2018 A Brazil Auto Parts tem procedência e credibilidade no mercado, oferecendo sempre o melhor ao cliente final. Consultar disponibilidade e modelo no campo de perguntas. Produto original Merc...",
+    "id" : "0be4f2d1-2f84-4350-89f7-4ab2602ea918",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-c-w205-2015-a-2018"
+  }, {
+    "preview" : "a qualquer divergência na sua entrega, favor, faça contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. Resolveremos com prioridade. • Troca ou devolução: nestes casos o produto deverá ser e...",
+    "id" : "e2dcc5ea-4c7c-4f38-a19d-f28be9f00cd4",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-estilo-gtr-black-x247-glb-2020-2022"
+  }, {
+    "preview" : "Ventilador Peças para Ônibus Lista de Desejos Início Grades Frontais Grade Colmeia BLACK Estilo RS P/ Audi TT/TTRS 2015-2018 Código: GRD22 Marca: Audi R$ 4.480,00 até 12x de R$ 493,63 Qtde: Comprar Estoque: Disponível Pa...",
+    "id" : "39c47694-ba2b-425c-9cd3-ce4ed6deedf2",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-colmeia-black-estilo-rs-p-audi-ttttrs-2015-2018"
+  }, {
+    "preview" : "des originais de 2016 até 2018. A Brazil Auto Parts tem procedência e credibilidade no mercado, oferecendo sempre o melhor ao cliente final. Consultar disponibilidade e modelo no campo de perguntas. Produto original Merc...",
+    "id" : "7a6d4f7a-1855-4b8e-b340-a2684f32b89b",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-a-w176-2016-a-2018"
+  }, {
+    "preview" : "des originais de 2013 até 2015. A Brazil Auto Parts tem procedência e credibilidade no mercado, oferecendo sempre o melhor ao cliente final. Consultar disponibilidade e modelo no campo de perguntas. Produto original Merc...",
+    "id" : "6c134ff1-fa69-40ab-a3bd-1daeec47c483",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-a-w176-2013-a-2015"
+  }, {
+    "preview" : "a qualquer divergência na sua entrega, favor, faça contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. Resolveremos com prioridade. • Troca ou devolução: nestes casos o produto deverá ser e...",
+    "id" : "6162e6b9-132f-4b38-98d8-f2c5d552116e",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-diamond-black"
+  }, {
+    "preview" : "o abra reclamação! Caso ocorra qualquer divergência na sua entrega, favor, faça contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. Resolveremos com prioridade. • Troca ou devolução: nestes...",
+    "id" : "88f9a72f-8c08-4784-b873-1a31a306213f",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-tricolor-haste-dupla"
+  }, {
+    "preview" : "do, NÃO nos responsabilizamos por danos causados pela má instalação do produto. Problemas com seu produto? • Não abra reclamação! Caso ocorra qualquer divergência na sua entrega, favor, faça contato pelo campo de mensage...",
+    "id" : "63db77d8-b611-4e46-b8ed-3b826b0a715e",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/kit-grade-e-emblema-all-black-mercedes-glb-x247-2020-2022"
+  }, {
+    "preview" : "to? • Não abra reclamação! Caso ocorra qualquer divergência na sua entrega, favor, faça contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. Resolveremos com prioridade. • Troca ou devolução...",
+    "id" : "8890d5b4-7f8b-410b-b9fb-7cc72942b2ca",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-estilo-gtr-silver-classe-c-w206-2022"
+  }, {
+    "preview" : "do, NÃO nos responsabilizamos por danos causados pela má instalação do produto. Problemas com seu produto? • Não abra reclamação! Caso ocorra qualquer divergência na sua entrega, favor, faça contato pelo campo de mensage...",
+    "id" : "ea3a76e9-781d-4a48-8c9d-69eecd31da05",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-classe-c-w204-2008-2014-gtr-black"
+  }, {
+    "preview" : "Ventilador Peças para Ônibus Lista de Desejos Início Grades Frontais Grade Diamond Mercedes W205 Classe C180 C200 C250 2015-2018 Código: GRD03 Marca: Mercedes R$ 974,99 até 12x de R$ 107,43 Qtde: Comprar Estoque: Disponí...",
+    "id" : "d7bb8621-89f4-41bc-b211-afbdb14c0ac9",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-diamond-mercedes-w205-classe-c180-c200-c250-2015-2018"
+  }, {
+    "preview" : "ecomendamos que a instalação seja feita por um profissional especializado, NÃO nos responsabilizamos por danos causados pela má instalação do produto. Problemas com seu produto? • Não abra reclamação! Caso ocorra qualque...",
+    "id" : "e4d38a2e-e674-4baa-9d0f-a1858fda7541",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-diamond-mercedes-w205-classe-c180-c200-c250-2015-2018"
+  }, {
+    "preview" : "Mais Vendidos Lançamento Cinta Fita Airbag Original Toyota Hilux 2013/2015 Tiger R$ 48,46 ou 12x de R$ 5,56 com juros Cartão Visa Seja o primeiro a opinar Eu Quero! Lançamento Câmera De Ré Faaftech Conexão Original Argo ...",
+    "id" : "de803084-ba92-472d-9f54-a733e1cfb6ea",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.jalapaoautoparts.com.br/"
+  }, {
+    "preview" : "mento Par Alto Falante Jbl 5pol. Multisystem 5trms80 160wrms Par R$ 240,00 ou 12x de R$ 27,53 com juros Cartão Visa Seja o primeiro a opinar Eu Quero! Lançamento Par Alto Falantes Automotivo 4 Pol Triaxial 80W 4TRMS80 R$...",
+    "id" : "cd7eeadd-3b29-4cda-abba-5e80e5fe158d",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.jalapaoautoparts.com.br/"
+  }, {
+    "preview" : "mação! Caso ocorra qualquer divergência na sua entrega, favor, faça contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. Resolveremos com prioridade. • Troca ou devolução: nestes casos o pro...",
+    "id" : "a7b637c0-6e35-4b0e-bc6d-f26b173a73d3",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-estilo-gtr-black-classe-c-w206-2022"
+  }, {
+    "preview" : "u 12x de R$ 37,17 com juros Cartão Visa Seja o primeiro a opinar Eu Quero! Destaque CENTRAL MULTIMIDIA 2DIN JR8 DIAMOND X 7 POL 2 GB RAM X 32GB ROM R$ 995,00 ou 12x de R$ 114,15 com juros Cartão Visa Seja o primeiro a op...",
+    "id" : "21a32b37-6db0-4f85-8aac-5f5c4206387b",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.jalapaoautoparts.com.br/"
+  }, {
+    "preview" : "a contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. Resolveremos com prioridade. • Troca ou devolução: nestes casos o produto deverá ser encaminhado na embalagem original, sem indícios de...",
+    "id" : "9f9a0252-888b-48ab-b25d-6529c0643657",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-f44-2021-black-piano-haste-dupla"
+  }, {
+    "preview" : "ergência na sua entrega, favor, faça contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. Resolveremos com prioridade. • Troca ou devolução: nestes casos o produto deverá ser encaminhado na ...",
+    "id" : "9d485ca8-0fad-447a-a74e-38a8934c39db",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-diamond-silver"
+  }, {
+    "preview" : "ia na sua entrega, favor, faça contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. Resolveremos com prioridade. • Troca ou devolução: nestes casos o produto deverá ser encaminhado na embala...",
+    "id" : "6b82fbe8-87fe-4110-8d07-b061a6a55974",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-3-g20-g28-2019-2022-tricolor-haste-unica"
+  }, {
+    "preview" : "ntilador Peças para Ônibus Lista de Desejos Início Grades Frontais Grade BMW Serie 2 Gran Coupe 2023 F44 GTR TRICOLOR 2023 Código: GRD31 Marca: BMW R$ 849,00 até 12x de R$ 93,54 Qtde: Comprar Estoque: Disponível Parcelas...",
+    "id" : "72a7d6b7-9dbe-4d21-a275-9de3ba152d92",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-2-gran-coupe-2023-f44-gtr-tricolor-2023"
+  }, {
+    "preview" : "com seu produto? • Não abra reclamação! Caso ocorra qualquer divergência na sua entrega, favor, faça contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. Resolveremos com prioridade. • Troca...",
+    "id" : "e51471ec-439c-49d0-8f89-e8b92a2d50b9",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-gtr-cromado-mercedes-gle-w292-c292-2016-2019"
+  }, {
+    "preview" : ": 3 meses Importante: Recomendamos que a instalação seja feita por um profissional especializado, NÃO nos responsabilizamos por danos causados pela má instalação do produto. Problemas com seu produto? • Não abra reclamaç...",
+    "id" : "b5880048-2160-447f-9fa3-b3370f1cba13",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-gtr-cromado-w177-classe-a-2019"
+  }, {
+    "preview" : "na sua entrega, favor, faça contato pelo campo de mensagens de sua compra ou pelo campo de contato disponível. Resolveremos com prioridade. • Troca ou devolução: nestes casos o produto deverá ser encaminhado na embalagem...",
+    "id" : "8d84ac37-29ab-4194-a2ef-bdfd5f79d094",
+    "qualityScore" : 0.75,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-bmw-serie-2-gran-coupe-2023-f44-gtr-tricolor-2023"
+  }, {
+    "preview" : "6821.40.024 Sensor Sonda Lambda Biz 125 Cg Fan Titan 150 Cb 600f Hornet Mte Este anúncio contém: Fotos reais do produto; 01 (um) Sensor Lambda Moto; Marca: MTE-Thomson; Código: 6821.40.024; Aplicação: Montadora: Honda; V...",
+    "id" : "a008ef2d-ba83-4e15-b3ec-647993b601a3",
+    "qualityScore" : 0.65,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.rhinoautoparts.com.br/produto/sensor-sonda-lambda-biz-125-cg-fan-titan-150-cb-600f-hornet-mte-3307"
+  }, {
+    "preview" : "tor Ventilador Peças para Ônibus Lista de Desejos Início Kits Grade e Emblema Kit Grade Mercedes e Emblema All Black W206 Classe C 2022+ Código: KIT28 Marca: Brazil Auto Parts R$ 1.327,99 até 12x de R$ 146,32 Qtde: Compr...",
+    "id" : "83edc1e1-3b31-4d4c-9f56-b8c1e055279d",
+    "qualityScore" : 0.65,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/kit-grade-mercedes-e-emblema-all-black-w206-classe-c-2022"
+  }, {
+    "preview" : "6TA070A Radiador Valeo Vw Gol Saveiro Voyage Ap 1998 a 2008 Sem Ar Aplicavél nos seguintes veículos: Montadora: VW; Veículo: Gol; Motor:1.0 1.6, 1.8, 2.0; Ano de aplicação: 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002,...",
+    "id" : "673eb250-c40d-4642-9de8-e7178b66c33f",
+    "qualityScore" : 0.65,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.rhinoautoparts.com.br/produto/radiador-valeo-vw-gol-saveiro-voyage-ap-1998-a-2008-sem-ar-3490"
+  }, {
+    "preview" : "ntilador Peças para Ônibus Lista de Desejos Início Grades Frontais Grade Mercedes Classe C W204 2008 - 2014 GTR BLACK Código: GRD04 Marca: Mercedes R$ 893,00 até 12x de R$ 98,39 Qtde: Comprar Estoque: Disponível Parcelas...",
+    "id" : "46ff8fac-9a81-4947-820f-fdee9dbe9fd2",
+    "qualityScore" : 0.65,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-classe-c-w204-2008-2014-gtr-black"
+  }, {
+    "preview" : "6868.40.060 Sensor Sonda Lambda Fz25 Fazer Lander Ténéré Xtz Ys 2016 A 2021 Mte Este anúncio contém: Fotos reais do produto; 01 (um) Sensor Lambda Moto; Marca: MTE-Thomson; Código: 6868.40.060; Aplicação: Montadora: Yama...",
+    "id" : "0d18735b-774c-449e-9c8a-48a9b3c5ac74",
+    "qualityScore" : 0.65,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.rhinoautoparts.com.br/produto/sensor-sonda-lambda-fz25-fazer-lander-tenere-xtz-ys-2016-a-2021-mte-3298"
+  }, {
+    "preview" : "utomóvel os acessórios devem ser de qualidade e design únicos. A grade para Mercedes foi fabricada em ABS automotivo para garantir maior resistência e qualidade. Características: - Tipo: Grade Frontal - Modelo: Diamond -...",
+    "id" : "130ab0e6-4c2d-4a3c-b03c-05d8dbdf7bc8",
+    "qualityScore" : 0.65,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-diamond-mercedes-w205-classe-c180-c200-c250-2015-2018"
+  }, {
+    "preview" : "5450-5 Kit Amortecedor Dianteiro Completo City Fit 2003/2014 Recrin Este anúncio contém: 01 (um) Kit Amortecedor Dianteiro; Marca: Recrin; Código: 5450-5; Atenção: O Anúncio contém fotos reais do produto. Acompanha Certi...",
+    "id" : "4c263e50-e750-4666-88b9-a7fb637c4d7a",
+    "qualityScore" : 0.65,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.rhinoautoparts.com.br/produto/kit-amortecedor-dianteiro-completo-city-fit-2003-2014-recrin-3640"
+  }, {
+    "preview" : "entilador Peças para Ônibus Lista de Desejos Início Grades Frontais Grade Mercedes GTR Cromado X247 GLB 2020 - 2022 Código: GRD26 Marca: Mercedes R$ 1.799,00 até 12x de R$ 198,22 Qtde: Comprar Estoque: Disponível Parcela...",
+    "id" : "bc2a3997-3670-43b3-b683-c1723c2f65b6",
+    "qualityScore" : 0.65,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-gtr-cromado-x247-glb-2020-2022"
+  }, {
+    "preview" : "6TA088A Radiador Valeo Vw Gol e Parati 1.0 1998 A 2008 Motor Automatico Sem Ar Aplicável nos seguintes veículos: Montadora: Volkswagen; Veículo: Gol; Motor: 1.0; Ano de aplicação: 1997, 1998, 1999, 2000, 2001, 2002, 2003...",
+    "id" : "a723c9fc-bb35-4957-bc6e-ee7675fba52c",
+    "qualityScore" : 0.65,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.rhinoautoparts.com.br/produto/radiador-valeo-vw-gol-e-parati-1-0-1998-a-2008-motor-automatico-sem-ar-3487"
+  }, {
+    "preview" : "entilador Peças para Ônibus Lista de Desejos Início Grades Frontais Grade Mercedes Estilo GTR BLACK X247 GLB 2020 - 2022 Código: GRD25 Marca: Mercedes R$ 1.799,00 até 12x de R$ 198,22 Qtde: Comprar Estoque: Disponível Pa...",
+    "id" : "30709246-23aa-4f1e-9277-8e5013bf96bf",
+    "qualityScore" : 0.65,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brazilautoparts.com.br/grade-mercedes-estilo-gtr-black-x247-glb-2020-2022"
+  } ],
+  "topChunksLowQuality" : [ {
+    "preview" : "ue é o eixo do comando de válvulas? Pense em uma árvore, com seus galhos – ou suas raízes, se preferir. O eixo do comando de válvulas – também chamado de árvore de rames – tem essa configuração. Ele é um eixo, como diz o...",
+    "id" : "64c04fd8-e789-494a-a9ae-4ef8cd49281d",
+    "qualityScore" : 0.0,
+    "contentType" : "ARTICLE",
+    "url" : "https://www.rhinoautoparts.com.br/produto/kit-eixo-comando-tucho-balancim-fox-gol-1-0-8v-ea111-aj-1432"
+  }, {
+    "preview" : "ntilador Peças para Ônibus Página inicial Front lip Front lip Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Faróis Lentes de Faróis Difusores de escapamento Aér...",
+    "id" : "19fb0725-5700-4d5b-95c6-7b12fe324890",
+    "qualityScore" : 0.0,
+    "contentType" : "CATEGORY",
+    "url" : "https://www.brazilautoparts.com.br/front-lip"
+  }, {
+    "preview" : "am e saem as misturas gasosas. Existem as válvulas de admissão (os onde entram os gases) e as de escape (por onde a mistura gasosa sai). Cilindros – é onde estão as válvulas. Dentro de cada cilindro há uma variação de qu...",
+    "id" : "1a65477d-df4b-47c7-a9a1-16304f28f6d9",
+    "qualityScore" : 0.0,
+    "contentType" : "ARTICLE",
+    "url" : "https://www.rhinoautoparts.com.br/produto/eixo-comando-valvulas-astra-zafira-kadett-vectra-1-8-2-0-8v-2265"
+  }, {
+    "preview" : "odutos no carrinho Carrinho vazio R$ --PRODUTO_PRECO_DE-- R$ --PRODUTO_PRECO_POR-- --PRODUTO_NOME-- --PRODUTO_SKU-- --CARRINHO_QUANTIDADE-- produto no carrinho Total: R$ --CARRINHO_TOTAL_ITENS-- Ir para o carrinho Carreg...",
+    "id" : "3d01dc63-7df2-418b-862e-d3aa60d01f99",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/audi-22036683"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "13a44a86-c70f-4a93-a0cd-bfb3a9981a36",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/front-lip"
+  }, {
+    "preview" : "31254353 Óleo Lubrificante Motor Ipiranga 5w30 F1 Master Sintético 1l Ipiranga F1 Master Sintético 5W30 SN Óleo lubrificante 100% sintético. Sua formulação atua no controle sobre a formação de borra e o espessamento do ó...",
+    "id" : "8f116201-f23d-49f2-8640-5889a71d56f3",
+    "qualityScore" : 0.0,
+    "contentType" : "ARTICLE",
+    "url" : "https://www.rhinoautoparts.com.br/produto/oleo-lubrificante-motor-ipiranga-5w30-f1-master-sintetico-1l-1406"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "249aaad1-1fc9-4962-bbc5-24f94bdf6c20",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/difusores-de-escapamento"
+  }, {
+    "preview" : "es de Faróis Difusores de escapamento Aérofólios Lateral Lip Condensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0...",
+    "id" : "3eda83c4-a1d7-45ab-aad6-959179f7a290",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/para-choque-dianteiro"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "be1d5a88-2b1e-49fe-a5a5-a0326f38e6b6",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/audi-22036683"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "9f76bc5f-769f-4669-b164-34e48627276a",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/pecas-para-onibus"
+  }, {
+    "preview" : "Difusores de escapamento Aérofólios Lateral Lip Condensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: b...",
+    "id" : "af0edfcf-d65a-4c72-a441-8533cddb29f6",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/lentes-de-farois"
+  }, {
+    "preview" : "ra 1 opções disponíveis Amortecedor Dianteiro Esquerdo Peugeot 208 1.0 1.6 2020 a 2025 Cofap 1 opções disponíveis Kit 4 Amortecedor Turbogás Dianteiro Traseiro Ecosport 2012 A 2020 Cofap 1 opções disponíveis Kit 4 Amorte...",
+    "id" : "92f0a91c-b66d-432e-b28a-8bbdff6d5717",
+    "qualityScore" : 0.0,
+    "contentType" : "UNKNOWN",
+    "url" : "https://www.rhinoautoparts.com.br/produto/amortecedor-dianteiro-azera-2006-2007-2008-2009-a-11-kayaba-2248"
+  }, {
+    "preview" : "Ventilador Peças para Ônibus Página inicial Aérofólios Aérofólios Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de e...",
+    "id" : "62174015-e79a-4c60-8f52-340fed764ee9",
+    "qualityScore" : 0.0,
+    "contentType" : "CATEGORY",
+    "url" : "https://www.brazilautoparts.com.br/aerofolios"
+  }, {
+    "preview" : "Motor Ventilador Peças para Ônibus Página inicial Ar condicionado Condensadores Ar condicionado Compressores Condensadores Evaporadores Ferramentas e Acessórios Kits de Ar Condicionado Motor Ventilador Peças para Ônibus ...",
+    "id" : "92bca79f-ab23-4bad-b3b9-c6ecfa20c193",
+    "qualityScore" : 0.0,
+    "contentType" : "CATEGORY",
+    "url" : "https://www.brazilautoparts.com.br/condensadores"
+  }, {
+    "preview" : "ntilador Peças para Ônibus Página inicial Condensadores do Ar condicionado Condensadores do Ar condicionado Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front ...",
+    "id" : "a412c2fd-6848-4953-9d50-f7628c2c780c",
+    "qualityScore" : 0.0,
+    "contentType" : "CATEGORY",
+    "url" : "https://www.brazilautoparts.com.br/condensadores-do-ar-condicionado"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "a1532f69-99a7-415e-8862-4e08a3b1c1da",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/para-choque-dianteiro"
+  }, {
+    "preview" : "r Ventilador Peças para Ônibus Página inicial Para Choque Dianteiro Para Choque Dianteiro Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Front lip Faróis Lentes de Faróis Difusores de...",
+    "id" : "b8ae561f-33fe-4f26-b786-3fe4c1bc34c4",
+    "qualityScore" : 0.0,
+    "contentType" : "CATEGORY",
+    "url" : "https://www.brazilautoparts.com.br/para-choque-dianteiro"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "626c6a06-2e4c-4bb8-8ddf-3067b99d10e2",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/pecas-para-ar-condicionado-automotivo"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "7cd0af72-b110-4fc0-863d-82c182462a5d",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/kits-grade-e-emblema"
+  }, {
+    "preview" : "entilador Peças para Ônibus Página inicial Lateral Lip Lateral Lip Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de ...",
+    "id" : "207c91bb-7ddb-4d87-8275-793c08ed1bc7",
+    "qualityScore" : 0.0,
+    "contentType" : "CATEGORY",
+    "url" : "https://www.brazilautoparts.com.br/lateral-lip"
+  }, {
+    "preview" : "amento Aérofólios Lateral Lip Condensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gm...",
+    "id" : "ee4eb996-c321-427a-a3aa-9e442969a88d",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/lateral-lip"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "53117562-7823-421b-83fc-d8f4b27ce7d9",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/luzes-cortesia"
+  }, {
+    "preview" : "ntilador Peças para Ônibus Página inicial Lentes de Faróis Lentes de Faróis Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Difusores de escapame...",
+    "id" : "f30c8cbd-6d52-4751-8c5f-73d415238a4b",
+    "qualityScore" : 0.0,
+    "contentType" : "CATEGORY",
+    "url" : "https://www.brazilautoparts.com.br/lentes-de-farois"
+  }, {
+    "preview" : "Carrinho vazio R$ --PRODUTO_PRECO_DE-- R$ --PRODUTO_PRECO_POR-- --PRODUTO_NOME-- --PRODUTO_SKU-- --CARRINHO_QUANTIDADE-- produto no carrinho Total: R$ --CARRINHO_TOTAL_ITENS-- Ir para o carrinho Carregando conteúdo, agua...",
+    "id" : "720ad0da-43ff-4ba0-89f7-c6f35f9b8899",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-glc-2016-a-2019"
+  }, {
+    "preview" : "28138 Eixo Virabrequim Effa Towner Hafei Chana 1.0 8v F10a 2007 a 2020 Isapa Este anúncio contém: 01 (Um) Eixo Virabrequim; Marca: Frontier; Código: 28138; Acompanha Certificado de garantia e nota fiscal. Montadora: Effa...",
+    "id" : "48fd4a04-e947-4b6b-8a5e-91fd7fb24e19",
+    "qualityScore" : 0.0,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.rhinoautoparts.com.br/produto/eixo-virabrequim-effa-towner-hafei-chana-1-0-8v-f10a-2007-a-2020-isapa-3497"
+  }, {
+    "preview" : "ondensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos ...",
+    "id" : "3ab3edd3-738f-4b7a-ad93-5f528ae27e17",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/teste"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "2bc02fbd-ace0-4e75-ada3-2b8a2edde04c",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/aerofolios"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "811fafd2-3864-4d1e-9c6f-394d4d438ba7",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/emblema-logo-preto-grade-audi-a1-a3-a4-a5-s3-q3-q5"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "0393db1d-d699-4995-9668-b3ee49745ac2",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/simbolo-emblema-acrilico-black-preto-mercedes-glb-2020-a2022"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "4c8cd3f7-cdcd-4aa2-9705-5e7eb936316b",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/condensadores-do-ar-condicionado"
+  }, {
+    "preview" : "is Lentes de Faróis Difusores de escapamento Aérofólios Lateral Lip Condensadores do Ar condicionado Ar condicionado Conteúdo Fale Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) ...",
+    "id" : "6259408f-8716-443e-b0b8-e7f35a0d58b0",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/grade-colmeia-black-estilo-rs-p-audi-ttttrs-2015-2018"
+  }, {
+    "preview" : "-PRODUTO_NOME-- --PRODUTO_SKU-- --CARRINHO_QUANTIDADE-- produto no carrinho Total: R$ --CARRINHO_TOTAL_ITENS-- Ir para o carrinho Carregando conteúdo, aguarde... Fechar Fale Conosco Preencha o formulário abaixo. Favorito...",
+    "id" : "449941b3-e3e0-47ec-89de-138a1fabf175",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/emblema-logo-preto-grade-audi-a1-a3-a4-a5-s3-q3-q5"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "fddda68c-f439-464e-92fb-95b69fd79fe1",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/emblema-estrela-original-mercedes-classe-glc-2016-a-2019"
+  }, {
+    "preview" : "mentos agrícolas em geral Acesse Acessórios automotivos 25 anos de mercado + 4.500 itens no portfólio 21 filiais Acesse Autopeças para leves, pesados, motopeças e acessórios 84 anos de mercado + 55.000 itens no portfólio...",
+    "id" : "af83e604-6483-45b8-a98f-07d5235b4664",
+    "qualityScore" : 0.0,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brautoparts.com.br/"
+  }, {
+    "preview" : "2.900 pontos de vendas Consultoria de gestão Treinamentos Campanhas de marketing Acesse Portfólio de produtos para o segmento de autopeças e motopeças. 20 anos de mercado + 6.000 itens, em 61 linhas de produtos Qualidade...",
+    "id" : "51353483-c5a9-42af-a269-30495c99ebd0",
+    "qualityScore" : 0.0,
+    "contentType" : "PRODUCT",
+    "url" : "https://www.brautoparts.com.br/"
+  }, {
+    "preview" : "le Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos o...",
+    "id" : "1c9b0773-f0f3-4954-a24c-2b4491b4f787",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "3884cc43-ae9e-4393-883c-cb39aba4a6c7",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/simbolo-emblema-acrilico-cromado-mercedes-glb-2020-a-2022"
+  }, {
+    "preview" : "entilador Peças para Ônibus Página inicial Ar condicionado Ar condicionado Compressores Condensadores Evaporadores Ferramentas e Acessórios Kits de Ar Condicionado Motor Ventilador Peças para Ônibus Grades Frontais Kits ...",
+    "id" : "e5eaf40e-fdca-450a-adf2-c2fecdeabc72",
+    "qualityScore" : 0.0,
+    "contentType" : "CATEGORY",
+    "url" : "https://www.brazilautoparts.com.br/pecas-para-ar-condicionado-automotivo"
+  }, {
+    "preview" : "ades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de escapamento Aérofólios Lateral Lip Condensadores do Ar condicionado A...",
+    "id" : "920d034a-d645-4d98-b3a5-d7d212865dfd",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/pecas-para-ar-condicionado-automotivo"
+  }, {
+    "preview" : "ato com você! Obrigado! Categorias Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de escapamento Aérofólios Lateral L...",
+    "id" : "8828da34-d4a1-4888-8473-6af4a03c34b6",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/simbolo-emblema-acrilico-cromado-mercedes-glb-2020-a-2022"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "4b7d9855-8999-4358-8ea1-c0e02eba55c0",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/lateral-lip"
+  }, {
+    "preview" : "níveis Alarme Moto Com Presença Universal Pósitron Duoblock Px 350 1 opções disponíveis Sinalizador Lanterna Delimitadora Led Lente Resistente 2 Led 5 opções disponíveis Alarme Positron DuoBlock Pro350 PROG8 Universal Mo...",
+    "id" : "63b55175-4263-4198-a731-eac00a2735f4",
+    "qualityScore" : 0.0,
+    "contentType" : "UNKNOWN",
+    "url" : "https://www.rhinoautoparts.com.br/"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "ab9bf3f9-215a-4c14-af18-d3098ed85462",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/emblema-logo-cromado-grade-audi-a1-a3-a4-a5-s3-q3-q5"
+  }, {
+    "preview" : "or Ventilador Peças para Ônibus Página inicial Ar condicionado Peças para Ônibus Ar condicionado Compressores Condensadores Evaporadores Ferramentas e Acessórios Kits de Ar Condicionado Motor Ventilador Peças para Ônibus...",
+    "id" : "6f933de7-a0bd-4096-ba66-82ac7658f45c",
+    "qualityScore" : 0.0,
+    "contentType" : "CATEGORY",
+    "url" : "https://www.brazilautoparts.com.br/pecas-para-onibus"
+  }, {
+    "preview" : "Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de escapamento Aérofólios Lateral Lip Condensadores do Ar condicionado...",
+    "id" : "fe91af71-3999-410b-8679-65461f11e512",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/pecas-para-onibus"
+  }, {
+    "preview" : "or Ventilador Peças para Ônibus Página inicial Luzes Cortesia Luzes Cortesia Grades Frontais Kits Grade e Emblema Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de escap...",
+    "id" : "9aee78f2-d1ab-4775-a780-bacf3bc59403",
+    "qualityScore" : 0.0,
+    "contentType" : "CATEGORY",
+    "url" : "https://www.brazilautoparts.com.br/luzes-cortesia"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "9ef5dd2e-50cb-465b-9fa2-7c0a6802dac1",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/lentes-de-farois"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "7753f5c9-9d63-4f23-a973-d7f301cb349d",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/grade-colmeia-black-estilo-rs-p-audi-ttttrs-2015-2018"
+  }, {
+    "preview" : "você! Obrigado! Categorias Grades Frontais Kits Grade e Emblema Luzes Cortesia Mercedes Benz Emblemas Audi BMW Para Choque Dianteiro Front lip Faróis Lentes de Faróis Difusores de escapamento Aérofólios Lateral Lip Conde...",
+    "id" : "4798f013-26d2-4f20-90a3-d0f6e657f80d",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/simbolo-emblema-acrilico-black-preto-mercedes-glb-2020-a2022"
+  }, {
+    "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+    "id" : "71e0f712-abff-45aa-aa2b-94bd3fce35c0",
+    "qualityScore" : 0.0,
+    "contentType" : "NOISE",
+    "url" : "https://www.brazilautoparts.com.br/grades-frontais"
+  } ],
+  "topRemovedReasons" : {
+    "content_type_noise" : 111,
+    "semantic_duplicate_local_url_run" : 18
+  },
+  "brandCoverage" : [ {
+    "rateWithinProduct" : 0.3747390396659708,
+    "brand" : "peugeot",
+    "chunks" : 359
+  }, {
+    "rateWithinProduct" : 0.32045929018789143,
+    "brand" : "bmw",
+    "chunks" : 307
+  }, {
+    "rateWithinProduct" : 0.2818371607515658,
+    "brand" : "honda",
+    "chunks" : 270
+  }, {
+    "rateWithinProduct" : 0.15866388308977036,
+    "brand" : "mercedes",
+    "chunks" : 152
+  }, {
+    "rateWithinProduct" : 0.11064718162839249,
+    "brand" : "volkswagen",
+    "chunks" : 106
+  }, {
+    "rateWithinProduct" : 0.07306889352818371,
+    "brand" : "audi",
+    "chunks" : 70
+  }, {
+    "rateWithinProduct" : 0.06784968684759916,
+    "brand" : "fiat",
+    "chunks" : 65
+  }, {
+    "rateWithinProduct" : 0.05845511482254697,
+    "brand" : "ford",
+    "chunks" : 56
+  }, {
+    "rateWithinProduct" : 0.05741127348643006,
+    "brand" : "renault",
+    "chunks" : 55
+  }, {
+    "rateWithinProduct" : 0.03653444676409186,
+    "brand" : "toyota",
+    "chunks" : 35
+  }, {
+    "rateWithinProduct" : 0.03549060542797495,
+    "brand" : "hyundai",
+    "chunks" : 34
+  }, {
+    "rateWithinProduct" : 0.031315240083507306,
+    "brand" : "kia",
+    "chunks" : 30
+  }, {
+    "rateWithinProduct" : 0.030271398747390398,
+    "brand" : "chevrolet",
+    "chunks" : 29
+  }, {
+    "rateWithinProduct" : 0.022964509394572025,
+    "brand" : "citroen",
+    "chunks" : 22
+  }, {
+    "rateWithinProduct" : 0.022964509394572025,
+    "brand" : "mitsubishi",
+    "chunks" : 22
+  }, {
+    "rateWithinProduct" : 0.014613778705636743,
+    "brand" : "nissan",
+    "chunks" : 14
+  }, {
+    "rateWithinProduct" : 0.007306889352818371,
+    "brand" : "volvo",
+    "chunks" : 7
+  }, {
+    "rateWithinProduct" : 0.006263048016701462,
+    "brand" : "land rover",
+    "chunks" : 6
+  }, {
+    "rateWithinProduct" : 0.005219206680584551,
+    "brand" : "jeep",
+    "chunks" : 5
+  }, {
+    "rateWithinProduct" : 0.0010438413361169101,
+    "brand" : "subaru",
+    "chunks" : 1
+  } ],
+  "signalsCoverage" : {
+    "productRowsWithBrandOrYear" : 912,
+    "coverage" : 0.9382716049382716,
+    "productRows" : 972
+  },
+  "gate" : {
+    "metrics" : {
+      "totalRows" : 1123,
+      "noiseRows" : 0,
+      "noiseRate" : 0.0,
+      "placeholderRows" : 0,
+      "placeholderRate" : 0.0,
+      "averageScore" : 0.39878895814781484,
+      "uniqueUrls" : 498,
+      "thresholds" : {
+        "maxNoiseRate" : 0.2,
+        "minAverageScore" : 0.35,
+        "maxPlaceholderRate" : 0.05,
+        "minUniqueUrls" : 349,
+        "failOnLowUniqueUrls" : false,
+        "minGoldenF1Brand" : 0.7,
+        "maxGoldenFalsePositiveRateBrand" : 0.35,
+        "minGoldenAccuracyContentType" : 0.85,
+        "minGoldenCoverage" : 0.9
+      },
+      "goldenEvaluationEnabled" : true,
+      "goldenMetrics" : {
+        "f1Brand" : 0.912280701754386,
+        "falsePositiveRateBrand" : 0.03333333333333333,
+        "accuracyContentType" : 1.0,
+        "coverage" : 1.0
+      }
+    },
+    "failures" : [ ],
+    "passed" : true,
+    "warnings" : [ ]
+  },
+  "goldenEvaluation" : {
+    "matchedExamples" : 60,
+    "metrics" : {
+      "precisionBrand" : 0.9629629629629629,
+      "recallBrand" : 0.8666666666666667,
+      "f1Brand" : 0.912280701754386,
+      "falsePositiveRateBrand" : 0.03333333333333333,
+      "precisionYear" : 0.775,
+      "recallYear" : 1.0,
+      "f1Year" : 0.8732394366197184,
+      "precisionPart" : 0.7346938775510204,
+      "recallPart" : 1.0,
+      "f1Part" : 0.8470588235294119,
+      "accuracyContentType" : 1.0,
+      "coverage" : 1.0
+    },
+    "goldenExamples" : 60,
+    "missingExamples" : 0
+  }
+}

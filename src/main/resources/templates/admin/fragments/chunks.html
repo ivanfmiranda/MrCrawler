@@ -1,0 +1,25 @@
+<div th:fragment="content" xmlns:th="http://www.thymeleaf.org">
+    <div class="table-responsive">
+        <table class="table table-sm align-middle mb-0">
+            <thead>
+            <tr>
+                <th>URL</th>
+                <th>Title</th>
+                <th>Chunk</th>
+                <th>At</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:if="${#lists.isEmpty(chunks)}">
+                <td colspan="4" class="text-muted">No chunks available.</td>
+            </tr>
+            <tr th:each="c : ${chunks}">
+                <td><code th:text="${c.url}">url</code></td>
+                <td th:text="${c.title}">title</td>
+                <td th:text="${#strings.abbreviate(c.chunkText, 200)}">chunk</td>
+                <td th:text="${c.createdAt}">-</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

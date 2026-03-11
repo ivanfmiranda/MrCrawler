@@ -1,0 +1,8 @@
+<div th:fragment="content"
+     class="alert alert-secondary py-2 px-3 mb-3 small d-flex flex-wrap gap-3 align-items-center"
+     role="status">
+    <div><strong>INSTANCE:</strong> <span th:text="${instanceInfo.instanceName}">engine-a</span></div>
+    <div><strong>PORT:</strong> <span th:text="${instanceInfo.port}">8080</span></div>
+    <div><strong>DB:</strong> <span th:text="${instanceInfo.databaseName}">autocrawler_db_engine_a</span></div>
+    <div><strong>BUILD:</strong> <code th:text="${instanceInfo.buildHashShort()}">unknown</code></div>
+</div>

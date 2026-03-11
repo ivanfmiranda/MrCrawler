@@ -1,0 +1,215 @@
+{
+  "generatedAt" : "2026-02-25T17:47:33.509316500Z",
+  "inputPath" : "datasets\\samples\\pipeline-sample-v0001.jsonl",
+  "totalLines" : 40,
+  "parsedLines" : 40,
+  "invalidLines" : 0,
+  "uniqueUrls" : 7,
+  "chunkLength" : {
+    "avg" : 886.05,
+    "max" : 900,
+    "min" : 471
+  },
+  "chunkLengthDistribution" : {
+    "0-119" : 0,
+    "120-239" : 0,
+    "240-399" : 0,
+    "400-799" : 1,
+    "800-1199" : 39,
+    "1200+" : 0
+  },
+  "topFieldsPresent" : {
+    "chunk" : 40,
+    "dataset" : 40,
+    "datasetVersion" : 40,
+    "id" : 40,
+    "runId" : 40,
+    "terms" : 40,
+    "title" : 40,
+    "ts" : 40,
+    "url" : 40
+  },
+  "topTerms" : {
+    "mercedes" : 19,
+    "audi" : 10,
+    "amortecedor" : 9,
+    "ano" : 7,
+    "bmw" : 7,
+    "gol" : 6,
+    "marca" : 6,
+    "ford" : 5,
+    "corolla" : 4,
+    "honda" : 4,
+    "motor" : 4,
+    "palio" : 4,
+    "vin" : 4,
+    "embreagem" : 3,
+    "hyundai" : 3,
+    "radiador" : 3,
+    "renault" : 3,
+    "sku" : 3,
+    "chevrolet" : 2,
+    "civic" : 2,
+    "disco de freio" : 2,
+    "freio" : 2,
+    "modelo" : 2,
+    "ranger" : 2,
+    "toyota" : 2,
+    "volkswagen" : 2,
+    "duster" : 1,
+    "fiat" : 1,
+    "hb20" : 1,
+    "hilux" : 1,
+    "motor de partida" : 1,
+    "pastilha de freio" : 1,
+    "uno" : 1
+  },
+  "topTokens" : {
+    "mais" : 236,
+    "detalhes" : 228,
+    "12x" : 141,
+    "ate" : 117,
+    "mercedes" : 103,
+    "opcoes" : 89,
+    "disponiveis" : 87,
+    "classe" : 66,
+    "grade" : 65,
+    "emblema" : 63,
+    "original" : 57,
+    "estrela" : 48,
+    "com" : 47,
+    "para" : 43,
+    "black" : 41,
+    "2022" : 38,
+    "2019" : 34,
+    "2016" : 28,
+    "2020" : 27,
+    "2018" : 26,
+    "kit" : 26,
+    "simbolo" : 26,
+    "w176" : 26,
+    "2015" : 25,
+    "393" : 25,
+    "gtr" : 25,
+    "cartao" : 24,
+    "juros" : 24,
+    "opinar" : 24,
+    "primeiro" : 24,
+    "quero" : 24,
+    "seja" : 24,
+    "visa" : 24,
+    "bmw" : 19,
+    "glb" : 19,
+    "par" : 19,
+    "produto" : 19,
+    "638" : 18,
+    "carrinho" : 18,
+    "dianteiro" : 18,
+    "mercado" : 18,
+    "2014" : 17,
+    "amortecedor" : 17,
+    "acesse" : 15,
+    "lancamento" : 15,
+    "produtos" : 15,
+    "2008" : 14,
+    "2013" : 14,
+    "serie" : 14,
+    "w204" : 14,
+    "769" : 13,
+    "799" : 13,
+    "acrilico" : 13,
+    "anos" : 13,
+    "g20" : 13,
+    "g28" : 13,
+    "radiador" : 13,
+    "2017" : 12,
+    "completa" : 12,
+    "destaque" : 12
+  },
+  "suspicious" : {
+    "samples" : [ {
+      "reasons" : [ "template_placeholder" ],
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "ntilador Peças para Ônibus Lançamentos Emblema Estrela Original Mercedes Classe C W205 2015 À 2018 02 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais detalhes Símbolo Original 3d Estrela Mercedes Classe A W176 2016-2018...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "etalhes Mais detalhes Emblema Estrela Original Mercedes Classe A W176 2013 À 2015 04 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais detalhes Emblema Estrela Original Mercedes Classe A W176 2016 À 2018 05 R$ 393,00 até ...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "talhes Grade Mercedes Classe A W176 2016 - 2018 GTR Black GRD06 R$ 599,00 até 12x de R$ 66,00 Mais detalhes Mais detalhes Grade Mercedes Classe C W204 2008 - 2014 GTR BLACK GRD04 R$ 893,00 até 12x de R$ 98,39 Mais detalh...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "amond Silver GRD09 R$ 799,00 até 12x de R$ 88,03 Mais detalhes Mais detalhes Grade Colmeia BLACK Estilo RS P/ Audi TT/TTRS 2015-2018 GRD22 R$ 4.480,00 até 12x de R$ 493,63 Mais detalhes Mais detalhes Mais Vendidos Emblem...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "2020 À 2022 0013 R$ 769,99 até 12x de R$ 84,84 Mais detalhes Mais detalhes Símbolo Emblema Acrílico Black Preto Mercedes Glb 2020 À2022 0011 R$ 769,99 até 12x de R$ 84,84 Mais detalhes Mais detalhes Emblema Estrela Origi...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "5 004 R$ 638,99 até 12x de R$ 70,40 Mais detalhes Mais detalhes Emblema Estrela Original Mercedes Classe Gla X156 2018-2020 08 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais detalhes Grade Mercedes Classe A W176 2016 -...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "s detalhes Mais detalhes Grade Bmw Série 3 G20 G28 2019 - 2022 Diamond Black GRD10 R$ 799,00 até 12x de R$ 88,03 Mais detalhes Mais detalhes Grade Bmw Série 3 G20 G28 2019 - 2022 Diamond Silver GRD09 R$ 799,00 até 12x de...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "e Bmw Série 3 G20 G28 2019 - 2022 Diamond Silver GRD09 R$ 799,00 até 12x de R$ 88,03 Mais detalhes Mais detalhes Grade BMW Série 3 G20 G28 2019 - 2022 Tricolor Haste Dupla GRD07 R$ 879,99 até 12x de R$ 96,96 Mais detalhe...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "GLE W292 C292 2016 - 2019 GRD12 R$ 899,00 até 12x de R$ 99,05 Mais detalhes Mais detalhes Grade Mercedes Classe A W176 2016 - 2018 GTR Black GRD06 R$ 599,00 até 12x de R$ 66,00 Mais detalhes Mais detalhes Grade Mercedes ...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "R$ 198,22 Mais detalhes Mais detalhes Kit Grade e Emblema All Black Mercedes GLB X247 2020 - 2022 KIT25 R$ 2.251,21 até 12x de R$ 248,05 Mais detalhes Mais detalhes Kit Grade Mercedes e Emblema All Black W206 Classe C 20...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "2016 À 2018 05 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais detalhes Emblema Estrela Original Mercedes Classe C W205 2015 À 2018 02 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais detalhes Emblema Estrela Original M...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "12x de R$ 99,05 Mais detalhes Mais detalhes Grade Mercedes Classe A W176 2016 - 2018 GTR Black GRD06 R$ 599,00 até 12x de R$ 66,00 Mais detalhes Mais detalhes Grade Mercedes Classe C W204 2008 - 2014 GTR BLACK GRD04 R$ 8...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "blema Acrílico All Black Mercedes W177 2019 2020+ 00012 R$ 769,99 até 12x de R$ 84,84 Mais detalhes Mais detalhes Símbolo Emblema Acrílico Black Preto Mercedes Glb 2020 À2022 0011 R$ 769,99 até 12x de R$ 84,84 Mais detal...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "la Original Mercedes Classe A W176 2013 À 2015 04 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais detalhes Emblema Estrela Original Mercedes Classe A W176 2016 À 2018 05 R$ 393,00 até 12x de R$ 43,30 Mais detalhes Mais ...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "A3 A4 A5 S3 Q3 Q5 0018 R$ 119,90 até 12x de R$ 13,21 Mais detalhes Mais detalhes Emblema Logo Estrela Original Mercedes W204 2008 - 2014 E03 R$ 348,99 até 12x de R$ 38,45 Mais detalhes Mais detalhes Emblema Logo Preto Gr...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "template_placeholder" ],
+      "preview" : "le Conosco Política de Trocas e Devoluções Contato Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 E-mail: brazilautoparts6@gmail.com Social Pague com Selos BRAZIL AUTO PARTS LTDA - CNPJ: 44.317.664/0001-54 © Todos o...",
+      "url" : "https://www.brazilautoparts.com.br/"
+    }, {
+      "reasons" : [ "repetitive" ],
+      "preview" : "2015 A 2022 1 opções disponíveis Kit Amortecedor Completo Traseiro Dianteiro Jumper Ducato Boxer 1 opções disponíveis Pneu Traseiro Maggion 130/70-17 Aro 17 para Fazer 250, CBX 250 Twister com Câmara 1 opções disponíveis...",
+      "url" : "https://www.rhinoautoparts.com.br/"
+    }, {
+      "reasons" : [ "template_placeholder" ],
+      "preview" : "Fale Conosco Telefone: (41) 99870-0369 Whatsapp: (41) 99870-0369 Olá, Minha conta Meus pedidos Meus favoritos Sair Bem-vindo, identifique-se para fazer pedidos Meus Pedidos Minha Conta 0 Meu Carrinho Produtos adicionados...",
+      "url" : "https://www.brazilautoparts.com.br/kit-grade-e-emblema-all-black-mercedes-glb-x247-2020-2022"
+    } ],
+    "byReason" : {
+      "repetitive" : 16,
+      "template_placeholder" : 3
+    },
+    "chunks" : 19,
+    "rate" : 0.475
+  },
+  "invalidSamples" : [ ]
+}

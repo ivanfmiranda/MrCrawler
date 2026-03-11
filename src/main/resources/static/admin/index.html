@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crawler Admin Ops</title>
+    <style>
+        :root {
+            --bg: #0b1220;
+            --panel: #121b2e;
+            --panel-alt: #0f1729;
+            --text: #e6edf7;
+            --muted: #95a6c7;
+            --ok: #22c55e;
+            --warn: #f59e0b;
+            --bad: #ef4444;
+            --line: #23324f;
+        }
+        body {
+            margin: 0;
+            background: radial-gradient(circle at top left, #16213b, #0b1220 45%);
+            color: var(--text);
+            font-family: "Segoe UI", Tahoma, sans-serif;
+        }
+        .wrap {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 18px;
+        }
+        .row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        .card {
+            background: linear-gradient(160deg, var(--panel), var(--panel-alt));
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 12px;
+        }
+        h1, h2 {
+            margin: 0 0 10px 0;
+            font-weight: 600;
+        }
+        h1 { font-size: 22px; }
+        h2 { font-size: 15px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+        .tiny { color: var(--muted); font-size: 12px; }
+        input, select, button, textarea {
+            width: 100%;
+            background: #0c1526;
+            color: var(--text);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 8px;
+            margin-top: 6px;
+            box-sizing: border-box;
+        }
+        button {
+            cursor: pointer;
+            background: #1d4ed8;
+            border-color: #2b5ed5;
+            font-weight: 600;
+        }
+        button.secondary {
+            background: #334155;
+            border-color: #475569;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+        th, td {
+            text-align: left;
+            border-bottom: 1px solid var(--line);
+            padding: 7px 6px;
+            vertical-align: top;
+        }
+        th { color: var(--muted); font-weight: 600; }
+        .ok { color: var(--ok); }
+        .warn { color: var(--warn); }
+        .bad { color: var(--bad); }
+        .mono { font-family: Consolas, "Courier New", monospace; word-break: break-all; }
+        .grid-two {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+        @media (max-width: 980px) {
+            .grid-two { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <div class="card">
+        <h1>Admin Ops Dashboard</h1>
+        <div class="row">
+            <div>
+                <label class="tiny">X-Admin-Token</label>
+                <input id="adminToken" type="password" placeholder="admin token">
+            </div>
+            <div>
+                <label class="tiny">Dataset (for diff)</label>
+                <input id="diffDataset" type="text" placeholder="dataset name">
+            </div>
+            <div>
+                <label class="tiny">From Version</label>
+                <input id="diffFrom" type="number" min="1" placeholder="optional">
+            </div>
+            <div>
+                <label class="tiny">To Version</label>
+                <input id="diffTo" type="number" min="1" placeholder="optional">
+            </div>
+        </div>
+        <div class="row">
+            <div><button onclick="refreshAll()">Refresh Everything</button></div>
+            <div><button class="secondary" onclick="loadDiff()">Load Diff</button></div>
+            <div><button class="secondary" onclick="loadDeadLetter()">Refresh DLQ</button></div>
+            <div><button class="secondary" onclick="loadRuns()">Refresh Runs</button></div>
+        </div>
+        <div id="message" class="tiny"></div>
+    </div>
+
+    <div class="row" id="summaryCards"></div>
+
+    <div class="grid-two">
+        <div class="card">
+            <h2>Dataset Status</h2>
+            <table id="datasetStatusTable">
+                <thead><tr><th>Dataset</th><th>Latest</th><th>Published</th><th>Publish</th><th>Freshness(h)</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+        <div class="card">
+            <h2>Dead Letter Queue</h2>
+            <table id="dlqTable">
+                <thead><tr><th>Job</th><th>Type</th><th>Status</th><th>Error</th><th>Action</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="grid-two">
+        <div class="card">
+            <h2>Runs</h2>
+            <table id="runsTable">
+                <thead><tr><th>Run</th><th>Dataset</th><th>Status</th><th>Pages</th><th>Chunks</th><th>Events</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+        <div class="card">
+            <h2>Run Events</h2>
+            <div class="tiny">Click "Events" on a run.</div>
+            <table id="eventsTable">
+                <thead><tr><th>At</th><th>Level</th><th>Code</th><th>Message</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="grid-two">
+        <div class="card">
+            <h2>Diff / Publish</h2>
+            <pre id="diffOutput" class="mono tiny"></pre>
+        </div>
+        <div class="card">
+            <h2>Source Onboarding Preview</h2>
+            <label class="tiny">Host</label>
+            <input id="onboardHost" type="text" placeholder="example.com">
+            <label class="tiny">sourceTermsUrl</label>
+            <input id="onboardTerms" type="text" placeholder="https://example.com/terms">
+            <label class="tiny">tosUrl</label>
+            <input id="onboardTos" type="text" placeholder="https://example.com/tos">
+            <label class="tiny">sourceAttribution</label>
+            <input id="onboardAttr" type="text" placeholder="example.com">
+            <label class="tiny">legalBasis</label>
+            <input id="onboardLegal" type="text" placeholder="contract">
+            <button onclick="previewOnboarding()">Preview</button>
+            <pre id="onboardOutput" class="mono tiny"></pre>
+        </div>
+    </div>
+</div>
+
+<script>
+    const tokenInput = document.getElementById("adminToken");
+    const msg = document.getElementById("message");
+    tokenInput.value = localStorage.getItem("admin_token") || "";
+    tokenInput.addEventListener("change", () => localStorage.setItem("admin_token", tokenInput.value));
+
+    async function adminFetch(url, options = {}) {
+        const headers = Object.assign({}, options.headers || {}, {"X-Admin-Token": tokenInput.value || ""});
+        const res = await fetch(url, {...options, headers});
+        const body = await res.text();
+        if (!res.ok) {
+            throw new Error(body || ("HTTP " + res.status));
+        }
+        if (!body) return null;
+        try { return JSON.parse(body); } catch (_) { return body; }
+    }
+
+    function setMessage(text, bad = false) {
+        msg.textContent = text || "";
+        msg.className = bad ? "tiny bad" : "tiny";
+    }
+
+    function esc(v) {
+        return (v ?? "").toString().replace(/[<>&]/g, (c) => ({'<':'&lt;','>':'&gt;','&':'&amp;'}[c]));
+    }
+
+    async function refreshAll() {
+        try {
+            setMessage("Loading...");
+            await Promise.all([loadSummary(), loadDatasetStatus(), loadDeadLetter(), loadRuns()]);
+            setMessage("Updated.");
+        } catch (e) {
+            setMessage(e.message, true);
+        }
+    }
+
+    async function loadSummary() {
+        const s = await adminFetch("/admin/ops/summary");
+        const cards = [
+            ["Datasets", s.datasets],
+            ["Runs Total", s.runsTotal],
+            ["Runs Running", s.runsRunning],
+            ["Runs Failed", s.runsFailed],
+            ["Queue Queued", s.queueQueued],
+            ["Queue Running", s.queueRunning],
+            ["Queue Dead Letter", s.queueDeadLetter],
+            ["Queue Failed", s.queueFailed]
+        ];
+        const host = document.getElementById("summaryCards");
+        host.innerHTML = cards.map(([k, v]) => `<div class="card"><h2>${esc(k)}</h2><div style="font-size:26px">${esc(v)}</div></div>`).join("");
+    }
+
+    async function loadDatasetStatus() {
+        const rows = await adminFetch("/admin/ops/datasets/status?limit=100");
+        const body = document.querySelector("#datasetStatusTable tbody");
+        body.innerHTML = rows.map(r => {
+            const cls = r.publishStatus === "PUBLISHED" ? "ok" : (r.publishStatus === "REJECTED" ? "bad" : "warn");
+            return `<tr>
+                <td class="mono">${esc(r.datasetName)}</td>
+                <td>${esc(r.latestVersion)}</td>
+                <td>${esc(r.latestPublishedVersion)}</td>
+                <td class="${cls}">${esc(r.publishStatus)}</td>
+                <td>${esc(r.freshnessHours)}</td>
+            </tr>`;
+        }).join("");
+    }
+
+    async function loadDeadLetter() {
+        const rows = await adminFetch("/admin/ops/queue/dead-letter?limit=100");
+        const body = document.querySelector("#dlqTable tbody");
+        body.innerHTML = rows.map(r => `<tr>
+            <td class="mono">${esc(r.jobId)}</td>
+            <td>${esc(r.jobType)}</td>
+            <td class="${r.status === "DEAD_LETTER" ? "bad" : "warn"}">${esc(r.status)}</td>
+            <td>${esc(r.error || "")}</td>
+            <td><button onclick="requeue('${esc(r.jobId)}')">Requeue</button></td>
+        </tr>`).join("");
+    }
+
+    async function requeue(jobId) {
+        try {
+            await adminFetch(`/queue/jobs/${encodeURIComponent(jobId)}/requeue`, {method: "POST"});
+            setMessage(`Requeued ${jobId}`);
+            await loadDeadLetter();
+        } catch (e) {
+            setMessage(e.message, true);
+        }
+    }
+
+    async function loadRuns() {
+        const runs = await adminFetch("/admin/ops/runs?limit=100");
+        const body = document.querySelector("#runsTable tbody");
+        body.innerHTML = runs.map(r => `<tr>
+            <td class="mono">${esc(r.runId)}</td>
+            <td class="mono">${esc(r.datasetName)} v${esc(r.datasetVersion)}</td>
+            <td>${esc(r.status)}</td>
+            <td>${esc(r.pagesFetched)}</td>
+            <td>${esc(r.chunksWritten)}</td>
+            <td><button onclick="loadEvents('${esc(r.runId)}')">Events</button></td>
+        </tr>`).join("");
+    }
+
+    async function loadEvents(runId) {
+        try {
+            const events = await adminFetch(`/admin/ops/runs/${encodeURIComponent(runId)}/events?limit=300`);
+            const body = document.querySelector("#eventsTable tbody");
+            body.innerHTML = events.map(e => `<tr>
+                <td>${esc(e.createdAt)}</td>
+                <td>${esc(e.level)}</td>
+                <td>${esc(e.code)}</td>
+                <td>${esc(e.message)}</td>
+            </tr>`).join("");
+        } catch (e) {
+            setMessage(e.message, true);
+        }
+    }
+
+    async function loadDiff() {
+        const dataset = (document.getElementById("diffDataset").value || "").trim();
+        if (!dataset) {
+            setMessage("Dataset is required for diff.", true);
+            return;
+        }
+        const from = (document.getElementById("diffFrom").value || "").trim();
+        const to = (document.getElementById("diffTo").value || "").trim();
+        const qs = new URLSearchParams({sampleLimit: "30", publishedOnly: "true"});
+        if (from) qs.set("from", from);
+        if (to) qs.set("to", to);
+        try {
+            const out = await adminFetch(`/datasets/${encodeURIComponent(dataset)}/changes?${qs.toString()}`);
+            document.getElementById("diffOutput").textContent = JSON.stringify(out, null, 2);
+        } catch (e) {
+            document.getElementById("diffOutput").textContent = e.message;
+            setMessage(e.message, true);
+        }
+    }
+
+    async function previewOnboarding() {
+        const body = {
+            host: (document.getElementById("onboardHost").value || "").trim(),
+            sourceTermsUrl: (document.getElementById("onboardTerms").value || "").trim() || null,
+            tosUrl: (document.getElementById("onboardTos").value || "").trim() || null,
+            sourceAttribution: (document.getElementById("onboardAttr").value || "").trim() || null,
+            legalBasis: (document.getElementById("onboardLegal").value || "").trim() || null,
+            allowCrawl: true,
+            requireRobots: true
+        };
+        try {
+            const out = await adminFetch("/compliance/onboarding/preview", {
+                method: "POST",
+                headers: {"Content-Type": "application/json"},
+                body: JSON.stringify(body)
+            });
+            document.getElementById("onboardOutput").textContent = JSON.stringify(out, null, 2);
+        } catch (e) {
+            document.getElementById("onboardOutput").textContent = e.message;
+            setMessage(e.message, true);
+        }
+    }
+
+    refreshAll();
+</script>
+</body>
+</html>

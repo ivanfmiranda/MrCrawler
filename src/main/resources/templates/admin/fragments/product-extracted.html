@@ -1,0 +1,34 @@
+<div th:fragment="content" xmlns:th="http://www.thymeleaf.org">
+    <div class="table-responsive">
+        <table class="table table-sm align-middle mb-0">
+            <thead>
+            <tr>
+                <th>URL</th>
+                <th>Title</th>
+                <th>Brand</th>
+                <th>Score</th>
+                <th>Ready</th>
+                <th>Codes</th>
+                <th>Evidence</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:if="${#lists.isEmpty(products)}">
+                <td colspan="7" class="text-muted">No product extraction report found for this run.</td>
+            </tr>
+            <tr th:each="p : ${products}">
+                <td><code th:text="${p.url}">url</code></td>
+                <td th:text="${#strings.abbreviate(p.title, 90)}">title</td>
+                <td th:text="${p.brand}">brand</td>
+                <td th:text="${#numbers.formatDecimal(p.qualityScore, 1, 3)}">0.000</td>
+                <td>
+                    <span class="badge" th:classappend="${p.readyMarketplaceMl} ? ' text-bg-success' : ' text-bg-secondary'"
+                          th:text="${p.readyMarketplaceMl} ? 'yes' : 'no'">no</span>
+                </td>
+                <td th:text="${p.codesCount}">0</td>
+                <td th:text="${p.evidenceCount}">0</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
