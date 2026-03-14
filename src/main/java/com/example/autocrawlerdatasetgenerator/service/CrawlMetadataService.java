@@ -432,6 +432,41 @@ public class CrawlMetadataService {
         }
     }
 
+    public Map<String, Long> runStats(String runId) {
+        if (!enabled) {
+            return Map.of();
+        }
+        UUID runUuid = parseRunId(runId);
+        if (runUuid == null) {
+            return Map.of();
+        }
+        try (Connection conn = openConnection()) {
+            ensureSchema(conn);
+            String sql = "select stats_json from crawl_run where run_id = ?";
+            try (PreparedStatement ps = conn.prepareStatement(sql)) {
+                ps.setObject(1, runUuid);
+                try (ResultSet rs = ps.executeQuery()) {
+                    if (!rs.next()) {
+                        return Map.of();
+                    }
+                    String statsJson = rs.getString("stats_json");
+                    if (statsJson == null || statsJson.isBlank()) {
+                        return Map.of();
+                    }
+                    Map<String, Long> out = new LinkedHashMap<>();
+                    mapper.readTree(statsJson).fields().forEachRemaining(entry -> {
+                        if (entry.getValue() != null && entry.getValue().canConvertToLong()) {
+                            out.put(entry.getKey(), entry.getValue().asLong());
+                        }
+                    });
+                    return out;
+                }
+            }
+        } catch (Exception ignored) {
+            return Map.of();
+        }
+    }
+
     public Optional<RunControlStatus> getRunControlStatus(String runId) {
         if (!enabled) {
             return Optional.empty();

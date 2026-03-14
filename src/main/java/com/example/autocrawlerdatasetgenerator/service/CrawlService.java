@@ -241,6 +241,12 @@ public class CrawlService {
                 terminalReason = "INVALID_SEEDS";
                 return CrawlResult.error(0, 0, outputPath, "No valid crawl seeds after canonicalization.", stats.toMap());
             }
+            List<String> disallowedHosts = disallowedHosts(seeds, canonicalizer);
+            if (!disallowedHosts.isEmpty()) {
+                terminalReason = "BLOCKED_HOSTS";
+                error = "Host(s) blocked by source registry: " + String.join(", ", disallowedHosts);
+                return CrawlResult.error(0, 0, outputPath, error, stats.toMap());
+            }
             seedCount = seeds.size();
 
             if (runContext == null) {
@@ -377,17 +383,22 @@ public class CrawlService {
                     try {
                         String url = item.url();
                         String host = canonicalizer.hostOf(url);
+                        boolean outsideHostScope = !isHostAllowed(url, allowedHosts, request.isSameHostOnly(), canonicalizer);
+                        boolean outsidePathScope = !scopePolicy.isAllowed(url);
+                        boolean hostLimitExceeded = isHostLimitExceededBeforeFetch(request, host, item.depth(), hostPages, hostBytes);
 
-                        if (!isHostAllowed(url, allowedHosts, request.isSameHostOnly(), canonicalizer)
-                                || !scopePolicy.isAllowed(url)
-                                || isHostLimitExceededBeforeFetch(request, host, item.depth(), hostPages, hostBytes)) {
+                        if (outsideHostScope || outsidePathScope || hostLimitExceeded) {
                             stats.incrementSkippedScope();
+                            if (hostLimitExceeded) {
+                                stats.incrementSkippedLimits();
+                            }
                             metrics.incrementCounter("crawler.urls.skipped.scope.total");
                             continue;
                         }
 
                         if (!sourceRegistryService.isHostAllowed(host)) {
                             stats.incrementSkippedScope();
+                            stats.incrementSkippedCompliance();
                             metrics.incrementCounter("crawler.urls.skipped.compliance.total");
                             continue;
                         }
@@ -401,6 +412,7 @@ public class CrawlService {
                         }
                         if (requireRobots && !robotsPolicy.isAllowed(url)) {
                             stats.incrementSkippedScope();
+                            stats.incrementSkippedRobots();
                             metrics.incrementCounter("crawler.urls.skipped.robots.total");
                             continue;
                         }
@@ -420,6 +432,7 @@ public class CrawlService {
                         }
                         if (!scopePolicy.tryAcquireBucket(url)) {
                             stats.incrementSkippedScope();
+                            stats.incrementSkippedBucket();
                             metrics.incrementCounter("crawler.urls.skipped.bucket.total");
                             continue;
                         }
@@ -440,6 +453,7 @@ public class CrawlService {
 
                         if (isHostByteLimitExceededAfterFetch(request, host, hostBytes)) {
                             stats.incrementSkippedScope();
+                            stats.incrementSkippedLimits();
                             metrics.incrementCounter("crawler.urls.skipped.host-limit.total");
                             metadataService.recordPage(runContext, new CrawlPageRecord(
                                     url, fetch.statusCode(), true, fetch.latencyMs(), fetch.responseBytes(),
@@ -661,6 +675,22 @@ public class CrawlService {
                         pagesFetched,
                         chunksWritten,
                         outputPath,
+                        stats.toMap(),
+                        runContext.runId(),
+                        runContext.datasetName(),
+                        runContext.datasetVersion()
+                );
+            }
+
+            if (chunksWritten <= 0) {
+                terminalState = TerminalState.FAILED;
+                terminalReason = "ZERO_OUTPUT";
+                error = buildZeroOutputError(stats.toMap(), productDetailMode);
+                return CrawlResult.error(
+                        pagesFetched,
+                        chunksWritten,
+                        outputPath,
+                        error,
                         stats.toMap(),
                         runContext.runId(),
                         runContext.datasetName(),
@@ -986,12 +1016,19 @@ public class CrawlService {
             }
             String url = candidate.canonicalUrl();
             String host = canonicalizer.hostOf(url);
-            if (!isHostAllowed(url, allowedHosts, request.isSameHostOnly(), canonicalizer)
-                    || !scopePolicy.isAllowed(url)
-                    || isHostLimitExceededBeforeFetch(request, host, 0, hostPages, hostBytes)) {
+            boolean outsideHostScope = !isHostAllowed(url, allowedHosts, request.isSameHostOnly(), canonicalizer);
+            boolean outsidePathScope = !scopePolicy.isAllowed(url);
+            boolean hostLimitExceeded = isHostLimitExceededBeforeFetch(request, host, 0, hostPages, hostBytes);
+            if (outsideHostScope || outsidePathScope || hostLimitExceeded) {
+                stats.incrementSkippedScope();
+                if (hostLimitExceeded) {
+                    stats.incrementSkippedLimits();
+                }
                 continue;
             }
             if (!sourceRegistryService.isHostAllowed(host)) {
+                stats.incrementSkippedScope();
+                stats.incrementSkippedCompliance();
                 continue;
             }
 
@@ -1003,6 +1040,8 @@ public class CrawlService {
                 politeness.setHostDelayOverride(url, robotsPolicy.crawlDelayMs());
             }
             if (requireRobots && !robotsPolicy.isAllowed(url)) {
+                stats.incrementSkippedScope();
+                stats.incrementSkippedRobots();
                 continue;
             }
 
@@ -1012,6 +1051,8 @@ public class CrawlService {
                 continue;
             }
             if (isHostByteLimitExceededAfterFetch(request, host, hostBytes)) {
+                stats.incrementSkippedScope();
+                stats.incrementSkippedLimits();
                 continue;
             }
             hostPages.merge(host, 1, Integer::sum);
@@ -1057,8 +1098,13 @@ public class CrawlService {
                 sample.put("url", row.path("url").asText(""));
                 sample.put("title", row.path("title").asText(""));
                 sample.put("brand", row.path("brand").asText(""));
+                sample.put("priceText", buildPriceText(row.path("price")));
                 sample.put("qualityScore", row.path("qualityScore").asDouble(0d));
                 sample.put("readyMarketplaceMl", row.path("ready").path("marketplaceMl").asBoolean(false));
+                sample.put("highConfidenceJsonLd", row.path("ready").path("highConfidenceJsonLd").asBoolean(false));
+                sample.put("hasUsefulCode", row.path("ready").path("hasUsefulCode").asBoolean(false));
+                sample.put("hasThreeDimensions", row.path("ready").path("hasThreeDimensions").asBoolean(false));
+                sample.put("imageCount", row.path("images").size());
                 sample.put("codesCount", row.path("signals").path("codes").size());
                 sample.put("evidenceCount", row.path("evidence").size());
                 samples.add(sample);
@@ -1757,6 +1803,53 @@ public class CrawlService {
             }
         }
         return hosts;
+    }
+
+    private List<String> disallowedHosts(Set<String> seeds, UrlCanonicalizer canonicalizer) {
+        if (seeds == null || seeds.isEmpty()) {
+            return List.of();
+        }
+        LinkedHashSet<String> out = new LinkedHashSet<>();
+        for (String seed : seeds) {
+            String host = canonicalizer.hostOf(seed);
+            if (!host.isBlank() && !sourceRegistryService.isHostAllowed(host)) {
+                out.add(host);
+            }
+        }
+        return new ArrayList<>(out);
+    }
+
+    private String buildZeroOutputError(Map<String, Long> stats, boolean productDetailMode) {
+        long fetchedOk = stats == null ? 0L : stats.getOrDefault("fetchedOk", 0L);
+        long skippedCompliance = stats == null ? 0L : stats.getOrDefault("skippedCompliance", 0L);
+        long skippedRobots = stats == null ? 0L : stats.getOrDefault("skippedRobots", 0L);
+        long skippedScope = stats == null ? 0L : stats.getOrDefault("skippedScope", 0L);
+        long skippedLimits = stats == null ? 0L : stats.getOrDefault("skippedLimits", 0L);
+        if (fetchedOk <= 0 && skippedCompliance > 0) {
+            return "Run ended with zero output because all candidate URLs were blocked by source registry compliance.";
+        }
+        if (fetchedOk <= 0 && skippedRobots > 0) {
+            return "Run ended with zero output because robots policy blocked all candidate URLs.";
+        }
+        if (fetchedOk <= 0 && (skippedScope > 0 || skippedLimits > 0)) {
+            return "Run ended with zero output because scope or host limits filtered every candidate URL.";
+        }
+        if (productDetailMode) {
+            return "Run ended with zero output because no viable product detail pages produced catalog rows.";
+        }
+        return "Run ended with zero output because no eligible content produced dataset chunks.";
+    }
+
+    private static String buildPriceText(com.fasterxml.jackson.databind.JsonNode priceNode) {
+        if (priceNode == null || !priceNode.isObject()) {
+            return "";
+        }
+        String value = priceNode.path("value").asText("").trim();
+        String currency = priceNode.path("currency").asText("").trim();
+        if (value.isBlank()) {
+            return "";
+        }
+        return currency.isBlank() ? value : value + " " + currency;
     }
 
     private static String normalizeChunk(String chunk) {

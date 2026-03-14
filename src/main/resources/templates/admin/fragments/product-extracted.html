@@ -6,25 +6,44 @@
                 <th>URL</th>
                 <th>Title</th>
                 <th>Brand</th>
+                <th>Price</th>
                 <th>Score</th>
                 <th>Ready</th>
+                <th>JSON-LD</th>
+                <th>3D</th>
+                <th>Useful Code</th>
+                <th>Images</th>
                 <th>Codes</th>
                 <th>Evidence</th>
             </tr>
             </thead>
             <tbody>
             <tr th:if="${#lists.isEmpty(products)}">
-                <td colspan="7" class="text-muted">No product extraction report found for this run.</td>
+                <td colspan="12" class="text-muted">No product extraction report found for this run.</td>
             </tr>
             <tr th:each="p : ${products}">
                 <td><code th:text="${p.url}">url</code></td>
                 <td th:text="${#strings.abbreviate(p.title, 90)}">title</td>
                 <td th:text="${p.brand}">brand</td>
+                <td th:text="${p.priceText}">price</td>
                 <td th:text="${#numbers.formatDecimal(p.qualityScore, 1, 3)}">0.000</td>
                 <td>
                     <span class="badge" th:classappend="${p.readyMarketplaceMl} ? ' text-bg-success' : ' text-bg-secondary'"
                           th:text="${p.readyMarketplaceMl} ? 'yes' : 'no'">no</span>
                 </td>
+                <td>
+                    <span class="badge" th:classappend="${p.highConfidenceJsonLd} ? ' text-bg-success' : ' text-bg-secondary'"
+                          th:text="${p.highConfidenceJsonLd} ? 'strong' : 'weak'">weak</span>
+                </td>
+                <td>
+                    <span class="badge" th:classappend="${p.hasThreeDimensions} ? ' text-bg-success' : ' text-bg-secondary'"
+                          th:text="${p.hasThreeDimensions} ? 'yes' : 'no'">no</span>
+                </td>
+                <td>
+                    <span class="badge" th:classappend="${p.hasUsefulCode} ? ' text-bg-success' : ' text-bg-secondary'"
+                          th:text="${p.hasUsefulCode} ? 'yes' : 'no'">no</span>
+                </td>
+                <td th:text="${p.imageCount}">0</td>
                 <td th:text="${p.codesCount}">0</td>
                 <td th:text="${p.evidenceCount}">0</td>
             </tr>

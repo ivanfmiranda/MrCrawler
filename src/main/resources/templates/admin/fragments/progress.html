@@ -35,5 +35,31 @@
         <div class="col-12" th:if="${live != null and live.error != null}">
             <div class="alert alert-warning py-1 mb-0" th:text="${live.error}">error</div>
         </div>
+        <div class="col-12" th:if="${(live == null or live.error == null) and run.error != null and !#strings.isEmpty(run.error)}">
+            <div class="alert alert-warning py-1 mb-0" th:text="${run.error}">error</div>
+        </div>
+        <div class="col-12" th:if="${stats != null and !#maps.isEmpty(stats)}">
+            <div class="border rounded p-2 bg-light">
+                <div class="fw-semibold mb-1">Viability Ledger</div>
+                <div class="row g-2">
+                    <div class="col-6 col-lg-3">
+                        <div><strong>Compliance</strong></div>
+                        <div th:text="${stats['skippedCompliance'] ?: 0}">0</div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div><strong>Robots</strong></div>
+                        <div th:text="${stats['skippedRobots'] ?: 0}">0</div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div><strong>Scope/Bucket</strong></div>
+                        <div th:text="${(stats['skippedScope'] ?: 0) + (stats['skippedBucket'] ?: 0)}">0</div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div><strong>Host Limits</strong></div>
+                        <div th:text="${stats['skippedLimits'] ?: 0}">0</div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 </div>

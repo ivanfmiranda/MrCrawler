@@ -9,7 +9,7 @@ services:
       POSTGRES_USER: crawler
       POSTGRES_PASSWORD: crawler
     ports:
-      - "5432:5432"
+      - "15432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
 
@@ -29,10 +29,12 @@ services:
       CRAWLER_ACCESS_CONTROL_ENABLED: "true"
       CRAWLER_ACCESS_CONTROL_ADMIN_TOKEN: change-me-admin-token
       CRAWLER_PORTAL_ENABLED: "true"
+      CRAWLER_PORTAL_MAGIC_LINK_BASE_URL: "https://crawler.ivanfelix.dev/portal"
+      CRAWLER_PORTAL_DEV_RETURN_MAGIC_LINK: "true"
       CRAWLER_RAW_STORAGE_DIR: /data/raw-pages
       CRAWLER_EXPORT_DIR: /data/exports
     ports:
-      - "8080:8080"
+      - "18080:8080"
     volumes:
       - crawler_data:/data
 
@@ -54,7 +56,7 @@ services:
       CRAWLER_RAW_STORAGE_DIR: /data/raw-pages
       CRAWLER_EXPORT_DIR: /data/exports
     ports:
-      - "8081:8081"
+      - "18081:8081"
     volumes:
       - crawler_data:/data
 
@@ -67,7 +69,7 @@ services:
       - ./ops/prometheus.yml:/etc/prometheus/prometheus.yml:ro
       - ./ops/prometheus-alerts.yml:/etc/prometheus/alerts.yml:ro
     ports:
-      - "9090:9090"
+      - "19090:9090"
     command:
       - "--config.file=/etc/prometheus/prometheus.yml"
 
@@ -77,7 +79,7 @@ services:
     depends_on:
       - prometheus
     ports:
-      - "3000:3000"
+      - "13000:3000"
 
 volumes:
   pgdata:

@@ -19,8 +19,9 @@ import java.util.regex.Pattern;
 public final class ProductUrlDiscoveryService {
     private static final double MIN_ACCEPT_SCORE = 0.50d;
     private static final Pattern PRICE_PATTERN = Pattern.compile("(?i)R\\$\\s*\\d|\\d{1,3}(?:\\.\\d{3})*,\\d{2}");
+    private static final Pattern OEM_PART_SLUG_PATTERN = Pattern.compile(".*/oem-parts/[^/?#]*[a-z0-9]{4,}[^/?#]*$");
     private static final Set<String> PRODUCT_URL_HINTS = Set.of(
-            "/produto", "/product", "/p/", "/item", "sku=", "/loja/", "/peca", "/autopeca", "/dp/"
+            "/produto", "/product", "/p/", "/item", "sku=", "/loja/", "/peca", "/autopeca", "/dp/", "/oem-parts/", "/p-sale-"
     );
     private static final Set<String> CATEGORY_URL_HINTS = Set.of(
             "/categoria", "/categorias", "/departamento", "/busca", "/search", "/catalog", "/tag/", "/marcas"
@@ -163,9 +164,19 @@ public final class ProductUrlDiscoveryService {
             reasons.add("url_primary_signal");
         }
 
+        if (OEM_PART_SLUG_PATTERN.matcher(url).matches()) {
+            score += 0.30d;
+            reasons.add("oem_parts_slug");
+        }
+
         if (isLikelyProductTitle(text)) {
             score += 0.10d;
             reasons.add("anchor_title_like");
+        }
+
+        if (isLikelyCategoryPath(url)) {
+            score -= 0.20d;
+            reasons.add("category_path_shape");
         }
 
         if (text.isBlank() && (anchor == null || anchor.childrenSize() == 0)) {
@@ -209,6 +220,25 @@ public final class ProductUrlDiscoveryService {
 
     private static double round3(double value) {
         return Math.round(value * 1000d) / 1000d;
+    }
+
+    private static boolean isLikelyCategoryPath(String url) {
+        if (url == null || url.isBlank()) {
+            return false;
+        }
+        int schemeIdx = url.indexOf("://");
+        int pathIdx = schemeIdx >= 0 ? url.indexOf('/', schemeIdx + 3) : url.indexOf('/');
+        if (pathIdx < 0 || pathIdx >= url.length() - 1) {
+            return false;
+        }
+        String path = url.substring(pathIdx);
+        if (path.startsWith("/oem-parts/") || path.startsWith("/p-sale-")) {
+            return false;
+        }
+        if (path.indexOf('/', 1) >= 0) {
+            return false;
+        }
+        return path.matches("/[a-z0-9-]{3,40}");
     }
 
     private static boolean isLikelyProductTitle(String normalizedText) {

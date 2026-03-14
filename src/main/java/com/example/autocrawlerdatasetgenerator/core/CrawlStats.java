@@ -13,6 +13,10 @@ public class CrawlStats {
     private final LongAdder fetchedFail = new LongAdder();
     private final LongAdder skippedVisited = new LongAdder();
     private final LongAdder skippedScope = new LongAdder();
+    private final LongAdder skippedCompliance = new LongAdder();
+    private final LongAdder skippedRobots = new LongAdder();
+    private final LongAdder skippedBucket = new LongAdder();
+    private final LongAdder skippedLimits = new LongAdder();
     private final LongAdder skippedAsset = new LongAdder();
     private final LongAdder skippedDupeContent = new LongAdder();
     private final LongAdder extractedPagesWithText = new LongAdder();
@@ -66,6 +70,22 @@ public class CrawlStats {
         }
     }
 
+    public void incrementSkippedCompliance() {
+        skippedCompliance.increment();
+    }
+
+    public void incrementSkippedRobots() {
+        skippedRobots.increment();
+    }
+
+    public void incrementSkippedBucket() {
+        skippedBucket.increment();
+    }
+
+    public void incrementSkippedLimits() {
+        skippedLimits.increment();
+    }
+
     public void incrementSkippedAsset() {
         skippedAsset.increment();
     }
@@ -111,6 +131,10 @@ public class CrawlStats {
         out.put("fetchedFail", fetchedFail.sum());
         out.put("skippedVisited", skippedVisited.sum());
         out.put("skippedScope", skippedScope.sum());
+        out.put("skippedCompliance", skippedCompliance.sum());
+        out.put("skippedRobots", skippedRobots.sum());
+        out.put("skippedBucket", skippedBucket.sum());
+        out.put("skippedLimits", skippedLimits.sum());
         out.put("skippedAsset", skippedAsset.sum());
         out.put("skippedDupeContent", skippedDupeContent.sum());
         out.put("extractedPagesWithText", extractedPagesWithText.sum());

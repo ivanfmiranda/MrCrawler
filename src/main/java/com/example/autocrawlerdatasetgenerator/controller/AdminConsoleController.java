@@ -18,6 +18,7 @@ import com.example.autocrawlerdatasetgenerator.model.RunChunkSample;
 import com.example.autocrawlerdatasetgenerator.model.RunFailureSample;
 import com.example.autocrawlerdatasetgenerator.model.RunControlActionResult;
 import com.example.autocrawlerdatasetgenerator.model.RunControlStatusResult;
+import com.example.autocrawlerdatasetgenerator.core.ScopePolicy;
 import com.example.autocrawlerdatasetgenerator.core.UrlCanonicalizer;
 import com.example.autocrawlerdatasetgenerator.normalization.core.pipeline.NormalizationInput;
 import com.example.autocrawlerdatasetgenerator.normalization.core.pipeline.NormalizationRunExecution;
@@ -34,6 +35,7 @@ import com.example.autocrawlerdatasetgenerator.service.CrawlMetadataService;
 import com.example.autocrawlerdatasetgenerator.service.DatasetExportService;
 import com.example.autocrawlerdatasetgenerator.service.NormalizationRunService;
 import com.example.autocrawlerdatasetgenerator.service.RunControlService;
+import com.example.autocrawlerdatasetgenerator.service.SourceRegistryService;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -51,6 +53,7 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.ResponseBody;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
+import java.net.URI;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.LinkedHashMap;
@@ -76,6 +79,7 @@ public class AdminConsoleController {
     private final DatasetExportService exportService;
     private final NormalizationRunService normalizationRunService;
     private final AdminTermBankService termBankService;
+    private final SourceRegistryService sourceRegistryService;
     private final ObjectMapper mapper = new ObjectMapper();
 
     public AdminConsoleController(
@@ -89,7 +93,8 @@ public class AdminConsoleController {
             RunControlService runControlService,
             DatasetExportService exportService,
             NormalizationRunService normalizationRunService,
-            AdminTermBankService termBankService
+            AdminTermBankService termBankService,
+            SourceRegistryService sourceRegistryService
     ) {
         this.adminOpsService = adminOpsService;
         this.metadataService = metadataService;
@@ -102,6 +107,7 @@ public class AdminConsoleController {
         this.exportService = exportService;
         this.normalizationRunService = normalizationRunService;
         this.termBankService = termBankService;
+        this.sourceRegistryService = sourceRegistryService;
     }
 
     @ModelAttribute("instanceInfo")
@@ -168,6 +174,7 @@ public class AdminConsoleController {
         model.addAttribute("runId", runId);
         model.addAttribute("run", run);
         model.addAttribute("live", liveOpt.orElse(null));
+        model.addAttribute("stats", metadataService.runStats(runId));
         model.addAttribute("control", control);
         model.addAttribute("requestJson", requestJson);
         model.addAttribute("started", started);
@@ -183,6 +190,7 @@ public class AdminConsoleController {
         CrawlRunSummary run = runOpt.orElseGet(() -> liveFallback(runId, liveOpt.orElse(null)));
         model.addAttribute("run", run);
         model.addAttribute("live", liveOpt.orElse(null));
+        model.addAttribute("stats", metadataService.runStats(runId));
         return "admin/fragments/progress :: content";
     }
 
@@ -279,6 +287,8 @@ public class AdminConsoleController {
                     .orElseGet(AdminCrawlForm::new);
             model.addAttribute("form", form);
         }
+        AdminCrawlForm currentForm = (AdminCrawlForm) model.getAttribute("form");
+        addCrawlReadinessModel(currentForm, model);
         model.addAttribute("crawlConfigs", crawlConfigService.listConfigs());
         model.addAttribute("termBankTerms", termBankService.listTerms(500));
         model.addAttribute("selectedConfigId", selectedConfigId);
@@ -363,6 +373,35 @@ public class AdminConsoleController {
         }
 
         CrawlRequest request = toRequest(form, terms, seedValidation.validSeeds());
+        RequestOptimization optimization = optimizeRequest(request);
+        request = optimization.request();
+        List<String> blockedHosts = blockedSeedHosts(request.getSeeds());
+        if (!blockedHosts.isEmpty()) {
+            log.warn("[crawl-request-rejected] reason=BLOCKED_HOST dataset={} blockedHosts={}", safe(request.getDatasetName()), blockedHosts);
+            redirectAttributes.addFlashAttribute(
+                    "error",
+                    "Run inviavel neste ambiente. Hosts bloqueados pelo source registry: "
+                            + String.join(", ", blockedHosts)
+                            + ". Faça onboarding em /compliance/sources antes de iniciar."
+            );
+            redirectAttributes.addFlashAttribute("form", form);
+            return "redirect:/admin/crawl";
+        }
+        if (!optimization.removedSeeds().isEmpty()) {
+            log.info(
+                    "[crawl-request-normalized] dataset={} removedSeeds={} sample={}",
+                    safe(request.getDatasetName()),
+                    optimization.removedSeeds().size(),
+                    String.join(", ", optimization.removedSeeds().stream().limit(3).toList())
+            );
+        }
+        if (!optimization.adjustments().isEmpty()) {
+            log.info(
+                    "[crawl-request-adjusted] dataset={} adjustments={}",
+                    safe(request.getDatasetName()),
+                    String.join(" | ", optimization.adjustments())
+            );
+        }
         AdminCrawlRunnerService.StartResult started = crawlRunnerService.startAsync(request);
         log.info(
                 "[crawl-scheduled] launchId={} runId={} dispatchId={} dataset={} mode={} seeds={} terms={}",
@@ -421,6 +460,55 @@ public class AdminConsoleController {
                 false
         );
         return "redirect:/admin/runs/" + runId + "?export=" + export.exportId();
+    }
+
+    private void addCrawlReadinessModel(AdminCrawlForm form, Model model) {
+        List<String> seeds = parseList(form == null ? "" : form.getSeeds());
+        SeedValidation validation = validateSeeds(seeds);
+        List<String> validSeeds = validation.validSeeds();
+        List<String> blockedHosts = blockedSeedHosts(validSeeds);
+        List<String> allowedHosts = allowedSeedHosts(validSeeds, blockedHosts);
+        model.addAttribute("readinessValidSeeds", validSeeds.size());
+        model.addAttribute("readinessInvalidSeeds", validation.invalidSeeds().size());
+        model.addAttribute("readinessBlockedHosts", blockedHosts);
+        model.addAttribute("readinessAllowedHosts", allowedHosts);
+        model.addAttribute("readinessStrictCompliance", sourceRegistryService.isEnabled() && sourceRegistryService.isStrictMode());
+        model.addAttribute("readinessReady", !validSeeds.isEmpty() && blockedHosts.isEmpty());
+    }
+
+    private List<String> blockedSeedHosts(List<String> seeds) {
+        if (seeds == null || seeds.isEmpty()) {
+            return List.of();
+        }
+        LinkedHashSet<String> blocked = new LinkedHashSet<>();
+        for (String seed : seeds) {
+            String host = hostOf(seed);
+            if (!host.isBlank() && !sourceRegistryService.isHostAllowed(host)) {
+                blocked.add(host);
+            }
+        }
+        return new ArrayList<>(blocked);
+    }
+
+    private List<String> allowedSeedHosts(List<String> seeds, List<String> blockedHosts) {
+        LinkedHashSet<String> allowed = new LinkedHashSet<>();
+        Set<String> blocked = new LinkedHashSet<>(blockedHosts == null ? List.of() : blockedHosts);
+        for (String seed : seeds) {
+            String host = hostOf(seed);
+            if (!host.isBlank() && !blocked.contains(host)) {
+                allowed.add(host);
+            }
+        }
+        return new ArrayList<>(allowed);
+    }
+
+    private static String hostOf(String rawUrl) {
+        try {
+            URI uri = URI.create(safe(rawUrl));
+            return safe(uri.getHost()).toLowerCase(Locale.ROOT);
+        } catch (Exception e) {
+            return "";
+        }
     }
 
     @GetMapping("/datasets")
@@ -631,6 +719,75 @@ public class AdminConsoleController {
         }
         String normalizedKey = sanitizePathSegment(datasetKey.isBlank() ? "dataset-default" : datasetKey);
         return ".crawler-state/datasets/" + normalizedKey;
+    }
+
+    private static RequestOptimization optimizeRequest(CrawlRequest request) {
+        if (request == null) {
+            return new RequestOptimization(null, List.of(), List.of());
+        }
+
+        List<String> removedSeeds = new ArrayList<>();
+        List<String> adjustments = new ArrayList<>();
+        List<String> normalizedSeeds = normalizeExecutableSeeds(request, removedSeeds);
+        if (!normalizedSeeds.isEmpty() && normalizedSeeds.size() != request.getSeeds().size()) {
+            request.setSeeds(normalizedSeeds);
+            adjustments.add("Removed seeds that were outside executable scope after canonicalization");
+        }
+
+        if (request.getCrawlMode() == CrawlMode.PRODUCT_DETAIL) {
+            if (request.isUseSitemaps()) {
+                request.setUseSitemaps(false);
+                adjustments.add("Disabled sitemap discovery for PRODUCT_DETAIL runs");
+            }
+            if (request.getSeeds() != null && request.getSeeds().size() > 1) {
+                if (request.isResumeCrawl()) {
+                    request.setResumeCrawl(false);
+                    adjustments.add("Disabled resumeCrawl for multi-seed PRODUCT_DETAIL");
+                }
+                String namespace = safeDefault(request.getStateNamespaceMode(), "DATASET").toUpperCase(Locale.ROOT);
+                if (!"SEED_HASH".equals(namespace)) {
+                    request.setStateNamespaceMode("SEED_HASH");
+                    adjustments.add("Switched state namespace to SEED_HASH for multi-seed PRODUCT_DETAIL");
+                }
+                request.setStateDir(".crawler-state/jobs/" + compactHash(String.join("|", request.getSeeds())));
+                adjustments.add("Isolated state directory for this multi-seed PRODUCT_DETAIL run");
+            }
+        }
+
+        return new RequestOptimization(request, removedSeeds, adjustments);
+    }
+
+    private static List<String> normalizeExecutableSeeds(CrawlRequest request, List<String> removedSeeds) {
+        if (request == null || request.getSeeds() == null || request.getSeeds().isEmpty()) {
+            return List.of();
+        }
+
+        UrlCanonicalizer canonicalizer = new UrlCanonicalizer(
+                request.getAllowedQueryParameters(),
+                request.isDropQueryParameters()
+        );
+        ScopePolicy scopePolicy = new ScopePolicy(
+                request.getAllowedPathPrefixes(),
+                request.getBlockedPathContains(),
+                request.getBlockedPathPrefixes(),
+                request.getBlockedPathRegexes(),
+                request.getPathBucketLimits()
+        );
+
+        Set<String> executableSeeds = new LinkedHashSet<>();
+        for (String seed : request.getSeeds()) {
+            String raw = safe(seed);
+            if (raw.isBlank()) {
+                continue;
+            }
+            String canonical = canonicalizer.canonicalize(raw);
+            if (canonical.isBlank() || !scopePolicy.isAllowed(canonical)) {
+                removedSeeds.add(raw);
+                continue;
+            }
+            executableSeeds.add(canonical);
+        }
+        return new ArrayList<>(executableSeeds);
     }
 
     private static String compactHash(String value) {
@@ -968,6 +1125,13 @@ public class AdminConsoleController {
     private record SeedValidation(
             List<String> validSeeds,
             List<String> invalidSeeds
+    ) {
+    }
+
+    private record RequestOptimization(
+            CrawlRequest request,
+            List<String> removedSeeds,
+            List<String> adjustments
     ) {
     }
 

@@ -576,8 +576,13 @@ public class AdminArtifactViewService {
                     text(node.path("url")),
                     text(node.path("title")),
                     text(node.path("brand")),
+                    text(node.path("priceText")),
                     doubleValue(node.path("qualityScore"), 0d),
                     boolValue(node.path("readyMarketplaceMl"), false),
+                    boolValue(node.path("highConfidenceJsonLd"), false),
+                    boolValue(node.path("hasUsefulCode"), false),
+                    boolValue(node.path("hasThreeDimensions"), false),
+                    intValue(node.path("imageCount"), 0),
                     intValue(node.path("codesCount"), 0),
                     intValue(node.path("evidenceCount"), 0)
             ));

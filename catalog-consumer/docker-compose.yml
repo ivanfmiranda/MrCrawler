@@ -10,7 +10,7 @@ services:
     ports:
       - "5434:5432"
     volumes:
-      - catalog_consumer_pgdata:/var/lib/postgresql/data
+      - catalog_consumer_pgdata_v16:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U catalog -d catalog_consumer"]
       interval: 10s
@@ -28,10 +28,10 @@ services:
       SPRING_DATASOURCE_PASSWORD: catalog
       CATALOG_SERVER_PORT: 8082
     ports:
-      - "8082:8082"
+      - "${CATALOG_CONSUMER_HOST_PORT:-18182}:8082"
     depends_on:
       postgres:
         condition: service_healthy
 
 volumes:
-  catalog_consumer_pgdata:
+  catalog_consumer_pgdata_v16:
